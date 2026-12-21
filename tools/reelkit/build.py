@@ -125,4 +125,11 @@ D=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=
 d=os.path.dirname(out_path) or '.'
 subprocess.run(['python3',P('piano.py'),f'{D:.3f}'],cwd=d,check=True); tick_wav(cuts+[TOT],D,os.path.join(d,'tick.wav'))
 subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-filter_complex','[1:a]volume=0.8[m];[2:a]volume=0.3[t];[m][t]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5[a]','-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
-os.remove(tmp); print('done',out_path,round(D,2))
+os.remove(tmp)
+# also a <3 MB copy (he asked 21 Dec): 2-pass x264 to ~2.75 MB
+small=out_path[:-4]+'_3MB.mp4'; vb=int(2.75*8*1024*1024/D/1000-96)
+subprocess.run(['ffmpeg','-v','error','-y','-i',out_path,'-c:v','libx264','-preset','slow','-b:v',f'{vb}k','-pass','1','-passlogfile',small+'.log','-an','-f','null','/dev/null'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i',out_path,'-c:v','libx264','-preset','slow','-b:v',f'{vb}k','-pass','2','-passlogfile',small+'.log','-c:a','aac','-b:a','96k','-movflags','+faststart',small],check=True)
+for f in os.listdir(d):
+    if f.startswith(os.path.basename(small)+'.log'): os.remove(os.path.join(d,f))
+print('done',out_path,round(D,2),'small',small,os.path.getsize(small))
