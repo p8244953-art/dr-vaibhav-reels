@@ -1,0 +1,38 @@
+# Daily product reels for Dr. Vaibhav Moghariya (3 a day, he posts them himself)
+
+Dr. Vaibhav Moghariya, skin & hair doctor, Sparsh Skin Clinic, Surendranagar (📞 95123 00444). Instagram @dr_vaibhav_moghariya.
+He asked (21 Dec 2026): "always trending reel check karna is tarah ki, phir banana, daily 3 reel banana hai, pehle puri insta ki aisi reel check karna aur 500k+ view wali hi lena daily". He posts them himself; you only make them.
+Reply to him in Hinglish (Roman Hindi + English). NEVER use the word "dermatologist" anywhere (video, caption, hashtags). Never speak/print the clinic address except via the end card (already in the builder).
+
+## 1. Find 3 trending topics (Claude in Chrome, his own Chrome with his Instagram login)
+Open these Instagram reels grids (https://www.instagram.com/<handle>/reels/), scroll 3-5 screens, read the view count on each tile:
+doctorshailya, drjaishreesharad, dr.renitarajan, dr.manasishirolikar, muskclinic, draanchalmd, docvls, drniveditadadu, dr.sarin.jushya, and also Instagram search "dermatologist recommended products" / "skin doctor top 5 products".
+Keep ONLY reels of the **"Top N products / product list" format** (doctor intro + one product per slide + use instructions) with **500K+ views**. Never invent view counts; if a page does not load, skip it.
+Pick 3 different skin/hair conditions from them (e.g. dry skin, pigmentation, dandruff, hair fall, sensitive skin, acne marks, under-eye, lips, body acne) that are NOT already in log.json "made" in the last 30 days. Use the topic idea only, never copy their wording or their exact product list.
+
+## 2. Choose products (3-4 per reel)
+Only over-the-counter cosmetic/skincare products widely sold in India (face wash, serum, moisturiser, sunscreen, shampoo, lip balm, body wash...). NEVER prescription drugs, steroid creams, antibiotics, isotretinoin, tretinoin, hydroquinone, oral pills or supplements with doses. No "cure", "100%", "permanent" claims. Prefer reputable brands with honest ingredient labels (Minimalist, Re'equil, Cetaphil, CeraVe, La Roche-Posay, Bioderma, Sebamed, Neutrogena, The Derma Co, Simple, etc.); reuse photos already in products/ when they fit.
+Each product: category (Face Wash/Serum/...), 3 short check lines in Hinglish-Devanagari style like "Niacinamide 5%", "सुबह 2-3 बूँद", "Oil control, pores कम दिखें" (ingredient, when/how, why). Keep each line under ~28 characters.
+Also note each product's Nykaa product URL (for the LINK DM).
+
+## 3. Get the ORIGINAL product photo (he wants real packs, not drawings)
+images.pexels.com and direct image downloads are blocked in the workspace, so use Chrome screenshots:
+1. On nykaa.com find the product page; with javascript_tool read `[...document.querySelectorAll('img')].map(i=>i.src).filter(s=>/catalog\/product/.test(s))` and pick the clean pack shot (navigate to each candidate and screenshot at scale 0.3 to look).
+2. Navigate the tab to that image URL, then javascript_tool:
+   `const i=document.querySelector('img'); document.body.style.margin='0'; document.body.style.background='#fff'; i.style.cssText='position:fixed;left:-500px;top:0px;height:1266px;width:1266px;max-width:none'`
+   (viewport is 1366x633, so the 1000px image is shown at 2x in two tiles). Screenshot with save_to_disk:true, **scale:1**. Then set `i.style.top='-633px'` and screenshot again (save_to_disk, scale 1). Adjust `left` so the pack sits left of x≈640 (the mouse cursor is drawn at ~x683,y327 — keep the crop away from it or paint it white).
+3. In bash stitch: paste tile1 at y=0 and tile2 at y=633 on a 1366x1266 white canvas, crop tightly around the pack, save to tools/reelkit/products/<brand_product>.png. Look at the crop with Read before using it.
+Close the tabs you opened.
+
+## 4. Build each reel
+Write a config JSON (see build.py docstring; example in the git history / log) and run `python3 tools/reelkit/build.py cfg.json` (needs: pip install --break-system-packages cairocffi opencv-python-headless pillow numpy scipy). First run with still times (e.g. `... cfg.json 1.5 4.4 7.0 15.0`) and LOOK at the stills, then run without times.
+- Intro clip from assets/raw_vaibhav.mp4: use ss 9.4 dur 3.0 with heading "top" (his finger points UP there). His rule: hand UP → heading on top; hand DOWN/pointing down → heading at bottom. CTA clip ss 13.4 dur 2.8 heading "bottom".
+- title1 "<Condition> के लिए", title2 "Top N Products". CTA line "Products के Link चाहिए?", keyword "LINK".
+- PIP clips: vary per product (2.0, 5.5, 17.2, 20.5, 22.0).
+Output: tools/reelkit/out/YYYY-MM-DD_<topic>.mp4 (~16-22 s incl. end card with address).
+
+## 5. Deliver
+- git add the new products/*.png, out/*.mp4, log.json; commit as p8244953-art (`git -c user.name="p8244953-art" -c user.email="p8244953-art@users.noreply.github.com"`), push with `-c push.negotiate=true`.
+- Send each mp4 to him (SendUserFile) and one Hinglish message (SendUserMessage) per reel with: topic + which trending reel inspired it (account, views), ready-to-paste Instagram caption (Devanagari Hindi + English words, numbered products with how to use, "💬 Products के link चाहिए? Comment करो "LINK"", "👉 problem zyada ho to skin doctor ko dikhayein", "📍 Sparsh Skin Clinic, Surendranagar | 📞 95123 00444", 8-10 hashtags without #dermatologist), and the DM text with the Nykaa links ("Namaste 🙏 <topic> ke products ke link: 1️⃣ ... ").
+- Append each reel to log.json "made".
+Do NOT post anything anywhere and do not touch the Zapier posting workflow — he posts these himself.
