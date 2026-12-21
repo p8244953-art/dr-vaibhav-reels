@@ -132,4 +132,8 @@ subprocess.run(['ffmpeg','-v','error','-y','-i',out_path,'-c:v','libx264','-pres
 subprocess.run(['ffmpeg','-v','error','-y','-i',out_path,'-c:v','libx264','-preset','slow','-b:v',f'{vb}k','-pass','2','-passlogfile',small+'.log','-c:a','aac','-b:a','96k','-movflags','+faststart',small],check=True)
 for f in os.listdir(d):
     if f.startswith(os.path.basename(small)+'.log'): os.remove(os.path.join(d,f))
+# cover (1080x1920 frame with title) + YouTube thumb 1280x720
+cov=out_path[:-4]+'_cover.jpg'; subprocess.run(['ffmpeg','-v','error','-y','-ss','1.6','-i',out_path,'-frames:v','1','-q:v','3',cov],check=True)
+c=Image.open(cov).convert('RGB'); bg=c.resize((1280,2276)).crop((0,778,1280,1498)).filter(ImageFilter.GaussianBlur(25)); bg.paste(c.resize((405,720)),(60,0))
+ph=Image.open(P(PR[0]['photo'])).convert('RGB'); s_=600/ph.height; ph=ph.resize((int(ph.width*s_),600)); ImageDraw.Draw(bg).rounded_rectangle((520,50,1220,670),40,fill='white'); bg.paste(ph,(870-ph.width//2,60)); bg.save(out_path[:-4]+'_yt.jpg',quality=90)
 print('done',out_path,round(D,2),'small',small,os.path.getsize(small))
