@@ -1,15 +1,28 @@
 {
-    "made": [
-        {
-            "date": "2026-12-21",
-            "topic": "Oily skin top 4 products",
-            "keyword": "LINK",
-            "products": [
-                "minimalist_salicylic_lha_cleanser",
-                "minimalist_niacinamide_5_serum",
-                "minimalist_vitamin_b5_moisturizer",
-                "reequil_oilfree_aquagel_spf50"
-            ]
-        }
-    ]
+  "made": [
+    {
+      "date": "2026-12-21",
+      "topic": "Oily skin top 4 products",
+      "keyword": "LINK",
+      "products": [
+        "minimalist_salicylic_lha_cleanser",
+        "minimalist_niacinamide_5_serum",
+        "minimalist_vitamin_b5_moisturizer",
+        "reequil_oilfree_aquagel_spf50"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "Shaadi se pehle top 4 products",
+      "keyword": "LINK",
+      "inspired_by": "@doctorshailya 'Shaadi aa rahi hai? 5 skincare products' ~1M views",
+      "products": [
+        "cetaphil_gentle_skin_cleanser",
+        "minimalist_vitamin_c_10_serum",
+        "cetaphil_moisturising_cream",
+        "reequil_oilfree_aquagel_spf50"
+      ],
+      "file": "out/2026-12-21_Shaadi_Top4_Products.mp4"
+    }
+  ]
 }

@@ -1,0 +1,7 @@
+{"out":"out/2026-12-21_Shaadi_Top4_Products.mp4","title1":"शादी से पहले","title2":"Top 4 Products",
+"intro":{"ss":9.4,"dur":3.0,"heading":"top"},
+"products":[{"cat":"Face Wash","photo":"products/cetaphil_gentle_skin_cleanser.png","checks":["Gentle, soap-free cleanser","सुबह और रात","Skin रूखी नहीं होती"],"pip":22.0},
+{"cat":"Serum","photo":"products/minimalist_vitamin_c_10_serum.png","checks":["Vitamin C 10%","सुबह 2-3 बूँद","Dullness कम, glow ज़्यादा"],"pip":6.5},
+{"cat":"Moisturiser","photo":"products/cetaphil_moisturising_cream.png","checks":["Dry / normal skin के लिए","रात को अच्छे से लगाओ","Skin soft और smooth"],"pip":18.5},
+{"cat":"Sunscreen","photo":"products/reequil_oilfree_aquagel_spf50.png","checks":["SPF 50, हल्का gel","हर सुबह, 2-3 घंटे में दोबारा","Tanning से बचाव"],"pip":3.5}],
+"cta":{"ss":13.4,"dur":2.8,"line":"Products के Link चाहिए?","keyword":"LINK","heading":"bottom"}}
