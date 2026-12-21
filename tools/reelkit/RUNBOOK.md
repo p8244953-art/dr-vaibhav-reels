@@ -47,4 +47,9 @@ Output: tools/reelkit/out/YYYY-MM-DD_<topic>.mp4 (~16-22 s incl. end card with a
   - YouTube title (max ~70 characters, Hindi + English keywords, ends with #shorts), e.g. "Oily Skin के लिए Top 4 Products | Skin Doctor की List #shorts"
   - YouTube description: 2-3 line summary with the numbered products and how to use, "Products के link description/pinned comment में" is NOT allowed to promise unless links are included — so put the same product links (one per line) directly in the description, then "Pimples या दाग ज़्यादा हों तो skin doctor को दिखाएं", "📍 Sparsh Skin Clinic, Surendranagar | 📞 95123 00444", then 3-5 hashtags (#shorts first; never #dermatologist). YouTube has no DM, so never write "Comment LINK" in the YouTube text.
 - Append each reel to log.json "made".
-Do NOT post anything anywhere and do not touch the Zapier posting workflow — he posts these himself.
+## 6. Auto-post queue (from 21 Dec he wants the 3 daily reels posted automatically, 3 a day)
+Do NOT post anything yourself and do not touch the Zapier workflow. Instead add each new reel to tools/reelkit/queue.json; the Zapier workflow reads it at 12:15, 16:15 and 20:15 IST and posts to Instagram + Facebook + YouTube.
+- Key = "YYYY-MM-DDTHH" (IST), HH one of 12, 16, 20. Take the earliest FREE future slots (not already in queue.json, and later than now + 1 hour). Slots 2026-12-22T12/T19/T20 and 2026-12-23T12/T19/T20 are blocked (older reels post then) — on 22 and 23 Dec only hour 16 is free.
+- Value: {"title", "video": raw.githubusercontent URL of the FULL-quality mp4 in tools/reelkit/out/, "cover": ..._cover.jpg URL, "ytThumb": ..._yt.jpg URL, "ytTitle", "caption" (Instagram/Facebook caption), "ytDescription" (YouTube description with links)}. URL prefix: https://raw.githubusercontent.com/p8244953-art/dr-vaibhav-reels/main/tools/reelkit/out/
+- Validate the JSON (python -m json.tool), push, then curl the raw queue.json and the video URL to confirm 200.
+- In the message to him say which reel posts at which date/time. Comment replies are OFF (he turned them off 21 Dec): remind him to DM the LINK commenters himself with the DM text.
