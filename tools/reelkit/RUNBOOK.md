@@ -4,7 +4,17 @@ Dr. Vaibhav Moghariya, skin & hair doctor, Sparsh Skin Clinic, Surendranagar (ðŸ
 He asked (21 Dec 2026): "always trending reel check karna is tarah ki, phir banana, daily 3 reel banana hai, pehle puri insta ki aisi reel check karna aur 500k+ view wali hi lena daily". He posts them himself; you only make them.
 Reply to him in Hinglish (Roman Hindi + English). NEVER use the word "dermatologist" anywhere (video, caption, hashtags). Never speak/print the clinic address except via the end card (already in the builder).
 
-## 1. Find 3 trending topics (Claude in Chrome, his own Chrome with his Instagram login)
+## 0. Cloud mode (his laptop is usually OFF at 6 AM)
+This runs at ~6 AM IST, often with his laptop off, so Claude in Chrome is usually NOT available. Then:
+- Trending check: use WebSearch (several searches, current month) for viral Indian skin-doctor "top products" reels / topics (e.g. "doctorshailya reel", "dermatologist top 5 products reel India viral", Instagram/YouTube Shorts pages). Only call something 500K+ if a source shows that number; otherwise pick conditions that are seasonal and proven (the list below) and say honestly in the message that live view counts could not be checked.
+- Product photos without Chrome, in this order:
+  a) `curl -s "https://www.nykaa.com/search/result/?q=<query>"` and image URLs `https://images-static.nykaa.com/media/catalog/product/...jpg` (works only if he allowed nykaa.com in Claude settings; if the proxy says 403, skip),
+  b) brand Shopify stores via cdn.shopify.com (reachable): find the product handle with WebSearch, then `curl -s https://cdn.shopify.com/...` image URLs taken from WebFetch of the product page or `<brand-site>/products/<handle>.json` if that host is allowed,
+  c) reuse photos already in products/ (never draw or invent a pack, never use a photo of a different product).
+  Crop/clean the pack on white with PIL and LOOK at it before use.
+Seasonal topic pool when trending data is missing: dry skin (winter), chapped lips, dandruff, hair fall, pigmentation/tanning, under-eye dark circles, sensitive skin, body acne, cracked heels, oily scalp, acne marks, wedding glow, men's skincare, kids/baby skin (gentle only).
+
+## 1. Find 3 trending topics (Claude in Chrome, his own Chrome with his Instagram login â€” only when available)
 Open these Instagram reels grids (https://www.instagram.com/<handle>/reels/), scroll 3-5 screens, read the view count on each tile:
 doctorshailya, drjaishreesharad, dr.renitarajan, dr.manasishirolikar, muskclinic, draanchalmd, docvls, drniveditadadu, dr.sarin.jushya, and also Instagram search "dermatologist recommended products" / "skin doctor top 5 products".
 Keep ONLY reels of the **"Top N products / product list" format** (doctor intro + one product per slide + use instructions) with **500K+ views**. Never invent view counts; if a page does not load, skip it.
