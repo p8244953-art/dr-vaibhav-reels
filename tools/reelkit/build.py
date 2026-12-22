@@ -91,7 +91,7 @@ def tick_wav(cuts,dur,path):
 I=C['intro']; PR=C['products']; CT=C['cta']; SD=2.6; NS=len(PR)
 TOT=I['dur']+SD*NS+CT['dur']; cuts=[I['dur']+SD*i for i in range(NS+1)]
 tc=title_card(C['title1'],C['title2']); c1=pill(CT['line'],F(FB,60),(255,255,255,255),(18,18,22,235)); c2=cta_card(CT['keyword'])
-def ypos(where,h): return 30 if where=='top' else 1300
+def ypos(where,h): return 200 if where=='top' else 1300  # top kept below Instagram's 'Reels / Friends' bar (he asked 22 Dec)
 intro=rawclip(I['ss'],I['dur']); cta=rawclip(CT['ss'],CT['dur']); slides=[slide(i+1,p) for i,p in enumerate(PR)]; pipc=[rawclip(p.get('pip',2.0+i*3.5),SD) for i,p in enumerate(PR)]
 out_path=P(C['out']); tmp=out_path+'.video.mp4'
 enc=None if STILLS else subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','24000/1001','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',tmp],stdin=subprocess.PIPE)
@@ -107,7 +107,7 @@ for n in range(int(TOT*FPS)):
         if a>0: im.alpha_composite(pf,(W-pf.width-30,1000))
     else:
         tt=t-I['dur']-SD*NS; bot=CT.get('heading','bottom')=='bottom'
-        y1,y2,hdy=(1260,1420,110) if bot else (60,220,1720)
+        y1,y2,hdy=(1260,1420,110) if bot else (200,360,1720)
         im=anim(Image.fromarray(cta[min(int(tt*FPS),len(cta)-1)]).convert('RGBA'),[(HANDLE,W//2-HANDLE.width//2,hdy,0,'fade'),(c1,W//2-c1.width//2,y1,0.1,'up'),(c2,W//2-c2.width//2,y2,0.4,'pop')],tt)
     out=np.array(im.convert('RGB')); dl=min(abs(t-c) for c in cuts)
     if dl<0.2: out=leak(out,1-dl/0.2)

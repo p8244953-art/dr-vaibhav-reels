@@ -72,3 +72,6 @@ Do NOT post anything yourself and do not touch the Zapier workflow. Instead add 
 ## 7. Krosspost auto-DM for EVERY reel (he asked 22 Dec: "ab har reel me ye Karna hai")
 - When you make a reel with a Comment keyword, append an entry to tools/reelkit/dms.json → reels[]: {"match": <start of caption first line>, "keywords": [...], "dm": <full DM text>}. LINK reels: keywords ["LINK","links","लिंक"], DM = "Namaste 🙏 <topic> ke products ke link:" + numbered Nykaa links + clinic line. RECIPE reels: keywords ["RECIPE","recipe"], DM = the simple recipe/how-to.
 - The "Krosspost auto-DM" scheduled task (needs his computer + Chrome) applies these on krosspost.ai/auto-responder after each reel goes live: Individual tab → select the post → ENABLE INSTAGRAM AUTOMATION → FINISH/EDIT SETUP → keywords, 3 comment replies, delay 5 s (max), Ask users to follow first ON with the follow_first texts, Primary DM text → Publish. Then set "status": "done <date>" in dms.json and push.
+
+## 8. Safe zone (he asked 22 Dec 10:48)
+Instagram's "Reels / Friends" bar covers the top ~170 px of the video. Nothing important above y=190 (1080x1920): top headings start at y=200 (build.py ypos). Check the first still for this before rendering.
