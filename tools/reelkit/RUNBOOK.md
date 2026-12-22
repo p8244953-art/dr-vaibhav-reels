@@ -14,13 +14,23 @@ This runs at ~6 AM IST, often with his laptop off, so Claude in Chrome is usuall
   Crop/clean the pack on white with PIL and LOOK at it before use.
 Seasonal topic pool when trending data is missing: dry skin (winter), chapped lips, dandruff, hair fall, pigmentation/tanning, under-eye dark circles, sensitive skin, body acne, cracked heels, oily scalp, acne marks, wedding glow, men's skincare, kids/baby skin (gentle only).
 
-## 1. Find 3 trending topics (Claude in Chrome, his own Chrome with his Instagram login — only when available)
+## 1. Find 6 trending topics (Claude in Chrome, his own Chrome with his Instagram login — only when available)
 Open these Instagram reels grids (https://www.instagram.com/<handle>/reels/), scroll 3-5 screens, read the view count on each tile:
-doctorshailya, drjaishreesharad, dr.renitarajan, dr.manasishirolikar, muskclinic, draanchalmd, docvls, drniveditadadu, dr.sarin.jushya, and also Instagram search "dermatologist recommended products" / "skin doctor top 5 products".
+doctorshailya, drjaishreesharad, dr.renitarajan, dr.manasishirolikar, muskclinic, draanchalmd, docvls, drniveditadadu, dr.sarin.jushya, and also Instagram search "doctor recommended products" / "skin doctor top 5 products" / "doctor recommended lipstick" / "makeup tips by doctor".
 Keep ONLY reels of the **"Top N products / product list" format** (doctor intro + one product per slide + use instructions) with **500K+ views**. Never invent view counts; if a page does not load, skip it.
-Pick 5 different skin/hair conditions (3 product reels + 2 home remedy reels, see 1b) from them (e.g. dry skin, pigmentation, dandruff, hair fall, sensitive skin, acne marks, under-eye, lips, body acne) that are NOT already in log.json "made" in the last 30 days. Use the topic idea only, never copy their wording or their exact product list.
+Pick 6 topics per the daily mix in 1b (2 hair, 2 skin, 2 cosmetic) from them (e.g. dry skin, pigmentation, dandruff, hair fall, sensitive skin, acne marks, under-eye, lips, body acne) that are NOT already in log.json "made" in the last 30 days. Use the topic idea only, never copy their wording or their exact product list.
 
-## 1b. Daily mix (he asked 21 Dec, raised to 5/day on 22 Dec): of the 5 reels, 3 are "Top N Products" and 2 are HOME REMEDY / food reels
+## 1b. Daily mix (he asked 22 Dec 10:35: "roj ki 6 reel"): 6 reels every day, exactly this mix
+1. HAIR – products: "Top N Products" for a hair problem (dandruff, hair fall, frizz/dry hair, oily scalp, split ends): shampoo, conditioner, hair serum, scalp serum (OTC only; no minoxidil, no ketoconazole/other medicated shampoos, no supplements). CTA "LINK".
+2. HAIR – home remedy: food / kitchen items for hair (see rules below). CTA "RECIPE".
+3. SKIN – products: "Top N Products" for a skin problem (dry skin, oily skin, pigmentation/tanning, acne marks, dull skin, under-eye, lips, body acne). CTA "LINK".
+4. SKIN – home remedy: food / mild topical for skin (rules below). CTA "RECIPE".
+5. COSMETIC – lipstick: "Doctor की पसंद" style, e.g. "होंठ काले न हों, ऐसी Lipstick कैसे चुनें" / "Top 3 Lipsticks जो होंठ dry न करें": moisturising/SPF lipsticks, lip balm under lipstick, gentle lip makeup remover. Each slide = one real product + 3 lines (shade/finish or key ingredient, how to use, why it suits lips). CTA "LINK".
+6. COSMETIC – makeup: e.g. "Pimple-prone skin के लिए makeup", "Doctor की बताई makeup kit": non-comedogenic primer/foundation/compact, micellar water or makeup remover, makeup with SPF, brushes hygiene. CTA "LINK".
+Cosmetic reels are skin-safety advice from a doctor, not an advertisement: always several brands, honest lines (no "best ever", no price push, no discount/coupon), one safety tip in the caption (patch test, remove makeup before sleeping, don't share lipsticks, check expiry). Spread brands (Maybelline, Lakmé, Sugar, Nykaa Cosmetics, L'Oréal, Swiss Beauty, Faces Canada, Nivea, Cetaphil, Bioderma, Simple, etc.).
+Never write the word "dermatologist" anywhere (titles, slides, thumbnails, captions, hashtags, YouTube text, DMs); say "skin doctor" or "doctor".
+Order in the queue each day: alternate so two of the same kind are never back to back (e.g. skin product, hair remedy, lipstick, hair product, skin remedy, makeup).
+
 Home remedy reel = same builder, title like "Hair Fall के लिए" / "रोज़ खाओ ये 4 चीज़ें", each slide one food or kitchen item with 3 lines (what, how much / how, why), e.g. amla, pumpkin seeds, flax seeds, soaked almonds, curd, aloe vera gel, coconut oil (for dry skin/lips only).
 Safety: prefer things to EAT (diet). Topical home remedies only if mild and widely safe (aloe vera gel, coconut oil, ghee on lips, rose water) and always add "पहले patch test करो". NEVER: lemon, baking soda, toothpaste, raw garlic/onion on skin, kerosene, bleach, turmeric pastes on open skin, anything on wounds, anything for babies' skin, supplements with doses, claims to cure. Add the line "Problem ज़्यादा हो तो skin doctor को दिखाओ" in the caption. CTA keyword for these: "RECIPE" (CTA line "पूरी जानकारी चाहिए?") and the DM text gives the simple recipe/how-to.
 Photos for food items: real photos only. Use a frame grab from a Pexels video (videos.pexels.com is reachable; find the video id with WebSearch "pexels video <item>", download the mp4, take a clean frame with ffmpeg, crop to the item) or a Chrome screenshot when Chrome is available. Never AI/drawn images.
@@ -54,7 +64,7 @@ Output: tools/reelkit/out/YYYY-MM-DD_<topic>.mp4 (~16-22 s incl. end card with a
 - Append each reel to log.json "made".
 ## 6. Auto-post queue (from 21 Dec he wants the 3 daily reels posted automatically, 3 a day)
 Do NOT post anything yourself and do not touch the Zapier workflow. Instead add each new reel to tools/reelkit/queue.json; the Zapier workflow reads it at 12:15, 16:15 and 20:15 IST and posts to Instagram + Facebook + YouTube.
-- Key = "YYYY-MM-DDTHH" (IST), HH one of 10, 12, 16, 18, 20 (5 posts a day). Take the earliest FREE future slots (not already in queue.json, and later than now + 1 hour). Every queued reel now lives in queue.json (incl. 22T19 and 23T19 at hour 19); never put two reels in one slot.
+- Key = "YYYY-MM-DDTHH" (IST), HH one of 10, 12, 14, 16, 18, 20 (6 posts a day). Take the earliest FREE future slots (not already in queue.json, and later than now + 1 hour). Every queued reel now lives in queue.json (incl. 22T19 and 23T19 at hour 19); never put two reels in one slot.
 - Value: {"title", "video": raw.githubusercontent URL of the FULL-quality mp4 in tools/reelkit/out/, "cover": ..._cover.jpg URL, "ytThumb": ..._yt.jpg URL, "ytTitle", "caption" (Instagram/Facebook caption), "ytDescription" (YouTube description with links)}. URL prefix: https://raw.githubusercontent.com/p8244953-art/dr-vaibhav-reels/main/tools/reelkit/out/
 - Validate the JSON (python -m json.tool), push, then curl the raw queue.json and the video URL to confirm 200.
 - In the message to him say which reel posts at which date/time. Comment replies are OFF (he turned them off 21 Dec): remind him to DM the LINK commenters himself with the DM text.
