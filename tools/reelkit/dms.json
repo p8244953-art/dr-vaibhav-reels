@@ -1,0 +1,90 @@
+{
+ "_note": "Krosspost auto-DM rules. match = start of the Instagram caption's first line. Every reel: follow-first ON, comment-reply delay 5s (Krosspost max), 3 comment replies.",
+ "follow_first": {
+  "opener": "Comment ke liye thank you 🙏 Neeche button dabayein 👇",
+  "button": "Link bhejo 👉",
+  "follow_msg": "Bas ek step baaki hai 😊 Pehle @dr_vaibhav_moghariya ko follow karein, phir \"Follow kar liya ✅\" button dabayein, message turant aa jayega 🙏",
+  "visit_button": "Follow karein",
+  "confirm_button": "Follow kar liya ✅"
+ },
+ "comment_replies": [
+  "Aapke DM mein bhej diya hai 🙏 Message requests bhi check kar lena",
+  "DM check karo, sab bhej diya hai 😊",
+  "DM mein mil gaya hoga 🙏 Follow kar lena aise tips ke liye"
+ ],
+ "reels": [
+  {
+   "match": "शादी से पहले skin glow",
+   "keywords": [
+    "LINK",
+    "links",
+    "लिंक"
+   ],
+   "status": "done 2026-12-22",
+   "dm": "Namaste 🙏 Shaadi se pehle ke products ke link:\n1️⃣ Face Wash: https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n2️⃣ Serum: https://www.nykaa.com/minimalist-10percent-vitamin-c-serum-for-face-for-illuminating-skin-for-beginners/p/15022070\n3️⃣ Moisturiser: https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  },
+  {
+   "match": "Skin glow के लिए महंगा product नहीं",
+   "keywords": [
+    "SKIN GLOW",
+    "skinglow",
+    "glow"
+   ],
+   "dm": "Namaste 🙏 Ye rahi aapki basic Skin Glow routine:\n☀️ Subah: gentle face wash → moisturizer → SPF 30+ sunscreen (dhoop mein ho to har 2-3 ghante mein dobara)\n🌙 Raat: chehre ki dhool/makeup saaf → gentle face wash → moisturizer\n💧 Din mein 2-3 litre paani, 7-8 ghante neend, fruits aur sabzi\n❌ Roz scrub, nimbu, bleach ya har hafte naya product mat lagao\n👉 Aapki skin type ke hisaab se sahi routine ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  },
+  {
+   "match": "झाइयाँ एक तरह की नहीं होतीं",
+   "keywords": [
+    "PIGMENT",
+    "pigmentation",
+    "झाइयाँ"
+   ],
+   "dm": "Namaste 🙏 Ye rahi aapki Pigmentation checklist:\n1️⃣ Dhoop wali jhaiyaan: gaal aur naak pe, dhoop mein badhti hain. Roz SPF 30+ sunscreen, har 2-3 ghante mein dobara.\n2️⃣ Hormones wali: dono gaal pe ek jaisi, pregnancy ya pills ke baad. Khud se cream mat lagao, doctor se plan banwao.\n3️⃣ Pimple ke baad ke daag: pimple wali jagah pe. Pimple mat phodo, pehle pimples control karo.\n❌ Steroid wali \"fairness cream\", nimbu, bleach ya ghar ke nuskhe chehre pe mat lagao, isse jhaiyaan aur gehri ho sakti hain.\n👉 Sahi pehchaan aur ilaaj ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  },
+  {
+   "match": "Pimples के लिए महंगा नहीं, सही treatment",
+   "keywords": [
+    "PIMPLES",
+    "pimple",
+    "pimples"
+   ],
+   "dm": "Namaste 🙏 Pimples ke liye zaroori baatein:\n1️⃣ Din mein 2 baar gentle face wash, zyada nahi\n2️⃣ Pimple ko phodo ya chhedo mat, daag aur gaddhe reh sakte hain\n3️⃣ Oil-free moisturizer aur sunscreen lagao\n4️⃣ Takiye ka cover aur phone screen saaf rakho, baar-baar chehra mat chhuo\n❌ Doston ke kehne pe ya bina salah ke koi cream/dawai mat lagao, khaaskar steroid wali\n👉 Har pimple ka type alag hota hai, sahi treatment ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  },
+  {
+   "match": "Oily skin के लिए मेरे Top 4 products",
+   "keywords": [
+    "LINK",
+    "links",
+    "लिंक"
+   ],
+   "dm": "Namaste 🙏 Oily skin ke products ke link:\n1️⃣ Face Wash: https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641\n2️⃣ Serum: https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n3️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  },
+  {
+   "match": "सर्दी में skin रूखी और खिंची-खिंची",
+   "keywords": [
+    "LINK",
+    "links",
+    "लिंक"
+   ],
+   "dm": "Namaste 🙏 Sardi mein dry skin ke products ke link:\n1️⃣ Face Wash: https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n2️⃣ Moisturiser: https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n3️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  },
+  {
+   "match": "Skin dull और थकी-थकी",
+   "keywords": [
+    "LINK",
+    "links",
+    "लिंक"
+   ],
+   "dm": "Namaste 🙏 Dull skin ke products ke link:\n1️⃣ Morning Serum: https://www.nykaa.com/minimalist-10percent-vitamin-c-serum-for-face-for-illuminating-skin-for-beginners/p/15022070\n2️⃣ Night Serum: https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n3️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  },
+  {
+   "match": "Boys, skincare complicated नहीं है",
+   "keywords": [
+    "LINK",
+    "links",
+    "लिंक"
+   ],
+   "dm": "Namaste 🙏 Boys skincare ke products ke link:\n1️⃣ Face Wash: https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641\n2️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n3️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  }
+ ]
+}
