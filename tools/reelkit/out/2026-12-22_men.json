@@ -1,0 +1,6 @@
+{"out":"out/2026-12-22_MenSkincare_Top3_Products.mp4","title1":"Men's Skin के लिए","title2":"Top 3 Products",
+"intro":{"ss":9.4,"dur":3.0,"heading":"top"},
+"products":[{"cat":"Face Wash","photo":"products/minimalist_salicylic_lha_cleanser.png","checks":["Salicylic Acid 2%","सुबह-शाम, 30 sec massage","Oil और pores control"],"pip":20.5},
+{"cat":"Moisturiser","photo":"products/minimalist_vitamin_b5_moisturizer.png","checks":["Oil-free, हल्का texture","Shave के बाद भी लगाओ","Skin calm और hydrated"],"pip":17.2},
+{"cat":"Sunscreen","photo":"products/reequil_oilfree_aquagel_spf50.png","checks":["Non-sticky, SPF 50","Bike पर निकलने से पहले","Tanning से बचाव"],"pip":2.0}],
+"cta":{"ss":13.4,"dur":2.8,"line":"Products के Link चाहिए?","keyword":"LINK","heading":"bottom"}}

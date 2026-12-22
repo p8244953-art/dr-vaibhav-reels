@@ -1,0 +1,7 @@
+{"out":"out/2026-12-22_DullSkin_Top4_Products.mp4","title1":"Dull Skin के लिए","title2":"Top 4 Products",
+"intro":{"ss":9.4,"dur":3.0,"heading":"top"},
+"products":[{"cat":"Morning Serum","photo":"products/minimalist_vitamin_c_10_serum.png","checks":["Vitamin C 10%","सुबह 2-3 बूँद","Skin tone even दिखे"],"pip":17.2},
+{"cat":"Night Serum","photo":"products/minimalist_niacinamide_5_serum.png","checks":["Niacinamide 5%","रात को 2-3 बूँद","दाग-धब्बे हल्के दिखें"],"pip":2.0},
+{"cat":"Moisturiser","photo":"products/minimalist_vitamin_b5_moisturizer.png","checks":["Vitamin B5 10%","Serum के बाद हल्की layer","Skin barrier मज़बूत"],"pip":22.0},
+{"cat":"Sunscreen","photo":"products/reequil_oilfree_aquagel_spf50.png","checks":["SPF 50, oil-free gel","हर 2-3 घंटे में दोबारा","Tanning से बचाव"],"pip":5.5}],
+"cta":{"ss":13.4,"dur":2.8,"line":"Products के Link चाहिए?","keyword":"LINK","heading":"bottom"}}

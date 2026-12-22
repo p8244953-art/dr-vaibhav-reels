@@ -1,0 +1,6 @@
+{"out":"out/2026-12-22_WinterDrySkin_Top3_Products.mp4","title1":"Winter Dry Skin के लिए","title2":"Top 3 Products",
+"intro":{"ss":9.4,"dur":3.0,"heading":"top"},
+"products":[{"cat":"Face Wash","photo":"products/cetaphil_gentle_skin_cleanser.png","checks":["Soap-free, gentle cleanser","गुनगुने पानी से, दिन में 2 बार","Skin खिंची-खिंची नहीं लगती"],"pip":2.0},
+{"cat":"Moisturiser","photo":"products/cetaphil_moisturising_cream.png","checks":["Glycerin + Vitamin B5","नहाने के तुरंत बाद लगाओ","Moisture lock, skin soft"],"pip":20.5},
+{"cat":"Sunscreen","photo":"products/reequil_oilfree_aquagel_spf50.png","checks":["SPF 50, हल्का gel","सर्दी में भी हर सुबह","धूप से dryness कम"],"pip":5.5}],
+"cta":{"ss":13.4,"dur":2.8,"line":"Products के Link चाहिए?","keyword":"LINK","heading":"bottom"}}
