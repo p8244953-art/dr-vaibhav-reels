@@ -75,3 +75,4 @@ Do NOT post anything yourself and do not touch the Zapier workflow. Instead add 
 
 ## 8. Safe zone (he asked 22 Dec 10:48)
 Instagram's "Reels / Friends" bar covers the top ~170 px of the video. Nothing important above y=190 (1080x1920): top headings start at y=200 (build.py ypos). Check the first still for this before rendering.
+- Thumbnails (cover + YouTube) use a calm frame with his hand DOWN (thumb.py default thumb_ss=5.5). Never the raised-hand frame (he asked 22 Dec 10:52).

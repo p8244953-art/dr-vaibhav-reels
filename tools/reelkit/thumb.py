@@ -27,7 +27,7 @@ def main(cfg_path,out=None):
     cond=C.get('thumb_text') or C['title1'].replace(' के लिए','').strip()
     if not cond.endswith('?') and 'से पहले' not in cond: cond+='?'
     sub=C['title2']; prods=[p['photo'] for p in C['products']]
-    fr=frame(C['intro']['ss']+1.2).convert('RGBA')
+    fr=frame(C.get('thumb_ss',5.5)).convert('RGBA')  # calm frame, hand down (he asked 22 Dec: no raised hand in thumbnails)
     # --- cover 1080x1920
     cv=fr.copy(); g=np.zeros((1920,1080,4),np.uint8); g[:,:,3]=(np.clip((np.arange(1920)-700)/900,0,1)*200).astype(np.uint8)[:,None]; cv.alpha_composite(Image.fromarray(g,'RGBA'))
     shadow_text(cv,(540,1000),cond.upper() if cond.isascii() else cond,fit(cond.upper() if cond.isascii() else cond,150,1000),YEL+(255,),sw=10)
