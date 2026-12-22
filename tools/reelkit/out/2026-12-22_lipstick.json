@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-22_Lipstick_Doctor_Top3.mp4",
+ "title1": "Lipstick से होंठ Dry?",
+ "title2": "Doctor के 3 Picks",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "SPF Lip Tint",
+   "photo": "products/lakme_9to5_hya_lipstain_spf15.png",
+   "checks": [
+    "SPF 15 + Hyaluronic Acid",
+    "दिन में, धूप से पहले",
+    "होंठ काले होने से बचाव"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Matte Lipstick",
+   "photo": "products/lakme_9to5_primer_matte_lipstick.png",
+   "checks": [
+    "Priming matte formula",
+    "पहले lip balm, फिर lipstick",
+    "एक coat काफी"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Remover",
+   "photo": "products/cetaphil_gentle_skin_cleanser.png",
+   "checks": [
+    "Soap-free, gentle",
+    "रात को cotton से साफ",
+    "होंठ रगड़ो मत"
+   ],
+   "pip": 22.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Lipstick से होंठ Dry?"
+}

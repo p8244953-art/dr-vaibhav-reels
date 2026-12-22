@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-22_FrizzyHair_Top3_Products.mp4",
+ "title1": "Frizzy Dry Hair के लिए",
+ "title2": "Top 3 Products",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Shampoo",
+   "photo": "products/bareanatomy_antifrizz_shampoo.png",
+   "checks": [
+    "Sulphate-free, Rice Protein",
+    "हफ्ते में 2-3 बार",
+    "Frizz कम, बाल soft"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Leave-in",
+   "photo": "products/bareanatomy_antifrizz_leavein.png",
+   "checks": [
+    "Hyaluronic Acid + Fatty Acids",
+    "गीले बालों की लंबाई पे",
+    "Rinse नहीं करना"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Hair Serum",
+   "photo": "products/bareanatomy_smoothing_serum.png",
+   "checks": [
+    "Omega 3, 6, 9",
+    "2-3 pump, सिर्फ ends पे",
+    "Scalp पे मत लगाना"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Frizzy Hair?"
+}

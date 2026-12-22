@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-22_HairFall_Food_Top3.mp4",
+ "title1": "Hair Fall के लिए",
+ "title2": "रोज़ खाओ ये 3 चीज़ें",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "बादाम",
+   "photo": "products/food_almonds.png",
+   "checks": [
+    "5-6 भीगे बादाम, सुबह",
+    "Vitamin E + Protein",
+    "बालों को अंदर से ताकत"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "अंडे",
+   "photo": "products/food_eggs.png",
+   "checks": [
+    "1-2 उबले अंडे रोज़",
+    "Protein + Biotin",
+    "Veg हो तो दाल, पनीर"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Pumpkin Seeds",
+   "photo": "products/food_pumpkin_seeds.png",
+   "checks": [
+    "1 चम्मच, बिना ज़्यादा नमक",
+    "Zinc + Iron",
+    "Salad या snack में"
+   ],
+   "pip": 22.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Hair Fall?"
+}

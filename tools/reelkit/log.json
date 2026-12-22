@@ -63,6 +63,84 @@
    ],
    "file": "out/2026-12-22_MenSkincare_Top3_Products.mp4",
    "queued": "2026-12-24T16"
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Frizzy dry hair top 3 products (HAIR product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "bareanatomy_antifrizz_shampoo",
+    "bareanatomy_antifrizz_leavein",
+    "bareanatomy_smoothing_serum"
+   ],
+   "file": "out/2026-12-22_FrizzyHair_Top3_Products.mp4",
+   "queued": "2026-12-22T14"
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Winter skin foods: gajar, papita, akhrot (SKIN home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "food_carrots",
+    "food_papaya",
+    "food_walnuts"
+   ],
+   "file": "out/2026-12-22_WinterGlow_Food_Top3.mp4",
+   "queued": "2026-12-22T18"
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Lipstick se hoth dry - doctor ke 3 picks (COSMETIC lipstick)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "lakme_9to5_hya_lipstain_spf15",
+    "lakme_9to5_primer_matte_lipstick",
+    "cetaphil_gentle_skin_cleanser"
+   ],
+   "file": "out/2026-12-22_Lipstick_Doctor_Top3.mp4",
+   "queued": "2026-12-22T20"
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Hair fall foods: badam, ande, pumpkin seeds (HAIR home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "food_almonds",
+    "food_eggs",
+    "food_pumpkin_seeds"
+   ],
+   "file": "out/2026-12-22_HairFall_Food_Top3.mp4",
+   "queued": "2026-12-23T10"
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Cracked heels top 2 products (SKIN product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "chemistatplay_urea20_foot_rollon",
+    "cetaphil_moisturising_cream"
+   ],
+   "file": "out/2026-12-22_CrackedHeels_Top2_Products.mp4",
+   "queued": "2026-12-23T14"
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "Oily skin makeup kit top 4 (COSMETIC makeup)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "reequil_oilfree_aquagel_spf50",
+    "lakme_unreal_blur_primer",
+    "lakme_sun_expert_spf40_compact",
+    "cetaphil_gentle_skin_cleanser"
+   ],
+   "file": "out/2026-12-22_OilySkin_Makeup_Top4.mp4",
+   "queued": "2026-12-23T16"
   }
  ]
 }

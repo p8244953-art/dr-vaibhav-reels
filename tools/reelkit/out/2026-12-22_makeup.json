@@ -1,0 +1,60 @@
+{
+ "out": "out/2026-12-22_OilySkin_Makeup_Top4.mp4",
+ "title1": "Oily Skin पे Makeup?",
+ "title2": "Doctor की Kit",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Sunscreen",
+   "photo": "products/reequil_oilfree_aquagel_spf50.png",
+   "checks": [
+    "Oil-free gel, SPF 50",
+    "Makeup से पहले, step 1",
+    "धूप + दाग से बचाव"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Primer",
+   "photo": "products/lakme_unreal_blur_primer.png",
+   "checks": [
+    "Matte, pores blur",
+    "मटर जितना, T-zone पे",
+    "Oil कम दिखे"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "SPF Compact",
+   "photo": "products/lakme_sun_expert_spf40_compact.png",
+   "checks": [
+    "SPF 40 PA+++, matte",
+    "दोपहर में touch-up",
+    "Sunscreen की जगह नहीं"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Remover",
+   "photo": "products/cetaphil_gentle_skin_cleanser.png",
+   "checks": [
+    "Soap-free cleanser",
+    "सोने से पहले makeup साफ",
+    "Pimples का risk कम"
+   ],
+   "pip": 17.2
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Oily Skin पे Makeup?"
+}

@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-22_WinterGlow_Food_Top3.mp4",
+ "title1": "Winter Skin के लिए",
+ "title2": "रोज़ खाओ ये 3 चीज़ें",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "गाजर",
+   "photo": "products/food_carrots.png",
+   "checks": [
+    "1 गाजर रोज़, salad में",
+    "Beta-carotene (Vit A)",
+    "Skin healthy, कम dull"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "पपीता",
+   "photo": "products/food_papaya.png",
+   "checks": [
+    "1 कटोरी, दिन में",
+    "Vitamin C + A",
+    "Skin repair में मदद"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "अखरोट",
+   "photo": "products/food_walnuts.png",
+   "checks": [
+    "2-3 अखरोट रोज़",
+    "Omega-3 fats",
+    "Dry skin में नमी"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Winter Glow?"
+}

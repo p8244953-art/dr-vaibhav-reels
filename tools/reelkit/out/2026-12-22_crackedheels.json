@@ -1,0 +1,40 @@
+{
+ "out": "out/2026-12-22_CrackedHeels_Top2_Products.mp4",
+ "title1": "फटी एड़ियों के लिए",
+ "title2": "Top 2 Products",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Foot Roll-On",
+   "photo": "products/chemistatplay_urea20_foot_rollon.png",
+   "checks": [
+    "20% Urea + AHA + BHA",
+    "नहाने के बाद एड़ियों पे",
+    "सख़्त, फटी skin soft"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Moisturiser",
+   "photo": "products/cetaphil_moisturising_cream.png",
+   "checks": [
+    "Thick, Glycerin वाली cream",
+    "रात को, फिर cotton socks",
+    "Moisture रात भर lock"
+   ],
+   "pip": 17.2
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "फटी एड़ियाँ?"
+}
