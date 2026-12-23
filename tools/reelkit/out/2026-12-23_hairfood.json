@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-23_HairFood_Top3.mp4",
+ "title1": "मज़बूत बालों के लिए",
+ "title2": "रोज़ खाओ ये 3 चीज़ें",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "अलसी (Flax Seeds)",
+   "photo": "products/food_flax_seeds.png",
+   "checks": [
+    "1 चम्मच भुनी, पिसी",
+    "Omega-3 + Protein",
+    "दही या रोटी में मिलाओ"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "राजमा / दाल",
+   "photo": "products/food_rajma.png",
+   "checks": [
+    "1 कटोरी, रोज़ एक बार",
+    "Protein + Iron",
+    "बालों की जड़ों को ताकत"
+   ],
+   "pip": 22.0
+  },
+  {
+   "cat": "दही",
+   "photo": "products/food_dahi.png",
+   "checks": [
+    "1 कटोरी, दोपहर में",
+    "Protein + Calcium",
+    "घर का ताज़ा दही"
+   ],
+   "pip": 17.2
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "मज़बूत बाल?"
+}

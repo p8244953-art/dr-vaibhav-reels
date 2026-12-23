@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-23_Lipstick_DarkLips_Top3.mp4",
+ "title1": "होंठ काले न हों",
+ "title2": "Lipstick के 3 Steps",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Lip Balm SPF 30",
+   "photo": "products/minimalist_lip_balm_spf30.png",
+   "checks": [
+    "SPF 30 + Ceramide",
+    "Lipstick से पहले",
+    "Base smooth बने"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "SPF Lip Tint",
+   "photo": "products/lakme_9to5_hya_lipstain_spf15.png",
+   "checks": [
+    "SPF 15 + Hyaluronic",
+    "दिन में, धूप में",
+    "हल्का, dry न करे"
+   ],
+   "pip": 22.0
+  },
+  {
+   "cat": "Micellar Water",
+   "photo": "products/swissbeauty_biphased_micellar_water.png",
+   "checks": [
+    "Aloe + Vitamin E",
+    "रात को cotton से",
+    "रगड़ो मत, 10 sec रखो"
+   ],
+   "pip": 2.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "काले होंठ?"
+}

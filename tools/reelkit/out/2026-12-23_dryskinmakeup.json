@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-23_DrySkin_Makeup_Top3.mp4",
+ "title1": "Dry Skin पे Makeup?",
+ "title2": "Doctor की Kit",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Moisturiser",
+   "photo": "products/cetaphil_moisturising_cream.png",
+   "checks": [
+    "Rich cream, dry skin",
+    "Makeup से 5 min पहले",
+    "Patchy base नहीं"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Hydrating Primer",
+   "photo": "products/swissbeauty_select_high_on_moisture_primer.png",
+   "checks": [
+    "Hyaluronic Acid",
+    "मटर जितना, पूरे face",
+    "Dewy, smooth finish"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Sunscreen",
+   "photo": "products/reequil_oilfree_aquagel_spf50.png",
+   "checks": [
+    "SPF 50 PA++++",
+    "Primer से पहले",
+    "धूप से बचाव ज़रूरी"
+   ],
+   "pip": 20.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Dry Skin पे Makeup?"
+}

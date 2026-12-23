@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-23_Dandruff_Top3_Products.mp4",
+ "title1": "Dandruff के लिए",
+ "title2": "Top 3 Products",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Shampoo",
+   "photo": "products/bareanatomy_antidandruff_shampoo.png",
+   "checks": [
+    "Salicylic + Piroctone",
+    "हफ्ते में 2-3 बार",
+    "Scalp पे 3-5 min रखो"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Shampoo (Option 2)",
+   "photo": "products/minimalist_antidandruff_shampoo.png",
+   "checks": [
+    "Fragrance-free formula",
+    "Sensitive scalp के लिए",
+    "सिर्फ scalp पे लगाओ"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Conditioner",
+   "photo": "products/bareanatomy_antidandruff_conditioner.png",
+   "checks": [
+    "Salicylic + Rosemary",
+    "सिर्फ बालों की लंबाई पे",
+    "2 min बाद धो लो"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Dandruff?"
+}

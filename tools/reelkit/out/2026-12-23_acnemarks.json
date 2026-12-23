@@ -1,0 +1,60 @@
+{
+ "out": "out/2026-12-23_AcneMarks_Top4_Products.mp4",
+ "title1": "Pimple के दाग के लिए",
+ "title2": "Top 4 Products",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Face Wash",
+   "photo": "products/minimalist_salicylic_lha_cleanser.png",
+   "checks": [
+    "Salicylic Acid 2%",
+    "सुबह-शाम, 30 sec",
+    "नए pimples कम"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Serum (सुबह)",
+   "photo": "products/minimalist_vitamin_c_10_serum.png",
+   "checks": [
+    "Vitamin C 10%",
+    "सुबह 2-3 बूँद",
+    "दाग हल्के दिखें"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Serum (रात)",
+   "photo": "products/minimalist_niacinamide_5_serum.png",
+   "checks": [
+    "Niacinamide 5%",
+    "रात को 2-3 बूँद",
+    "Skin tone even"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Sunscreen",
+   "photo": "products/reequil_oilfree_aquagel_spf50.png",
+   "checks": [
+    "SPF 50, oil-free gel",
+    "हर 3 घंटे में दोबारा",
+    "धूप से दाग गहरे न हों"
+   ],
+   "pip": 17.2
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Pimple के दाग?"
+}

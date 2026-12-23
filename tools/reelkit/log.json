@@ -141,6 +141,84 @@
    ],
    "file": "out/2026-12-22_OilySkin_Makeup_Top4.mp4",
    "queued": "2026-12-23T16"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Strong hair foods: alsi, rajma/dal, dahi (HAIR home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "food_flax_seeds",
+    "food_rajma",
+    "food_dahi"
+   ],
+   "file": "out/2026-12-23_HairFood_Top3.mp4",
+   "queued": "2026-12-23T18"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Hoth kaale na hon - lipstick ke 3 steps (COSMETIC lipstick)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "minimalist_lip_balm_spf30",
+    "lakme_9to5_hya_lipstain_spf15",
+    "swissbeauty_biphased_micellar_water"
+   ],
+   "file": "out/2026-12-23_Lipstick_DarkLips_Top3.mp4",
+   "queued": "2026-12-23T20"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Winter dandruff top 3 products (HAIR product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "bareanatomy_antidandruff_shampoo",
+    "minimalist_antidandruff_shampoo",
+    "bareanatomy_antidandruff_conditioner"
+   ],
+   "file": "out/2026-12-23_Dandruff_Top3_Products.mp4",
+   "queued": "2026-12-24T10"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Winter dry skin: aloe vera gel + oats pack (SKIN home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "food_aloe_vera_leaf",
+    "food_oats"
+   ],
+   "file": "out/2026-12-23_DrySkin_HomeRemedy_Top2.mp4",
+   "queued": "2026-12-24T14"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Dry skin makeup kit top 3 (COSMETIC makeup)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "cetaphil_moisturising_cream",
+    "swissbeauty_select_high_on_moisture_primer",
+    "reequil_oilfree_aquagel_spf50"
+   ],
+   "file": "out/2026-12-23_DrySkin_Makeup_Top3.mp4",
+   "queued": "2026-12-24T18"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Pimple ke daag (acne marks) top 4 products (SKIN product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "minimalist_salicylic_lha_cleanser",
+    "minimalist_vitamin_c_10_serum",
+    "minimalist_niacinamide_5_serum",
+    "reequil_oilfree_aquagel_spf50"
+   ],
+   "file": "out/2026-12-23_AcneMarks_Top4_Products.mp4",
+   "queued": "2026-12-24T20"
   }
  ]
 }
