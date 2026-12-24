@@ -1,0 +1,14 @@
+{
+ "out": "out/2026-12-24_Shaadi_MakeupKit_Top4.mp4",
+ "title1": "शादी में जाना है?",
+ "title2": "Makeup Kit Top 4",
+ "intro": {"ss": 9.4, "dur": 3.0, "heading": "top"},
+ "products": [
+  {"cat": "Primer", "photo": "products/swissbeauty_select_high_on_moisture_primer.png", "checks": ["Hydrating primer", "Foundation से पहले, मटर जितना", "Makeup patchy नहीं"], "pip": 2.0},
+  {"cat": "SPF Compact", "photo": "products/lakme_sun_expert_spf40_compact.png", "checks": ["SPF 40 compact", "Touch-up में भी काम आए", "दिन की धूप से बचाव"], "pip": 5.5},
+  {"cat": "Lipstick", "photo": "products/lakme_9to5_primer_matte_lipstick.png", "checks": ["Primer वाली matte", "पहले lip balm, फिर 1 coat", "होंठ कम dry हों"], "pip": 17.2},
+  {"cat": "Makeup Remover", "photo": "products/swissbeauty_biphased_micellar_water.png", "checks": ["Bi-phased micellar water", "रात को cotton से हटाओ", "Makeup लगाकर मत सोना"], "pip": 20.5}
+ ],
+ "cta": {"ss": 13.4, "dur": 2.8, "line": "Products के Link चाहिए?", "keyword": "LINK", "heading": "bottom"},
+ "thumb_text": "शादी Makeup?"
+}
