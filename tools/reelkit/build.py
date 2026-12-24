@@ -123,7 +123,12 @@ for _ in range(int(1.5*FPS)): enc.stdin.write(last.tobytes())
 enc.stdin.close(); enc.wait()
 D=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',tmp]))
 d=os.path.dirname(out_path) or '.'
-subprocess.run(['python3',P('piano.py'),f'{D:.3f}'],cwd=d,check=True); tick_wav(cuts+[TOT],D,os.path.join(d,'tick.wav'))
+song=C.get('music')  # optional own/royalty-free song (assets/music/*.mp3), else synth piano
+if song:
+    subprocess.run(['ffmpeg','-v','error','-y','-stream_loop','-1','-i',P(song),'-t',f'{D:.3f}','-af',f'afade=t=in:d=0.3,afade=t=out:st={max(D-1.5,0):.3f}:d=1.5','-ar','48000','-ac','2',os.path.join(d,'piano.wav')],check=True)
+else:
+    subprocess.run(['python3',P('piano.py'),f'{D:.3f}'],cwd=d,check=True)
+tick_wav(cuts+[TOT],D,os.path.join(d,'tick.wav'))
 subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-filter_complex','[1:a]volume=0.8[m];[2:a]volume=0.3[t];[m][t]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5[a]','-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
 os.remove(tmp)
 # also a <3 MB copy (he asked 21 Dec): 2-pass x264 to ~2.75 MB
