@@ -80,3 +80,6 @@ Instagram's "Reels / Friends" bar covers the top ~170 px of the video. Nothing i
 
 ## 9. YouTube only 2 reels/day (he asked 24 Dec 13:04)
 YouTube blocked Zapier uploads ("exceeded the number of videos they may upload" / 429) after ~11 uploads on 22 Dec. The workflow now uploads to YouTube ONLY at the 14:15 and 20:15 IST slots (YT_HOURS = [14, 20]); other slots post to Instagram + Facebook only. So put the strongest "Top N Products" reel of the day (Shaadi-style hook, it got 21K) at 14 and 20. A queue entry with "yt": true forces YouTube at another hour (don't exceed 2/day).
+
+## 10. Music (he asked 24 Dec 19:30-19:40)
+build.py now puts one of 5 OWN songs (made on ElevenLabs, no copyright) under every reel instead of the synth piano: tools/reelkit/assets/music/bw1..bw5 (romantic pop, party dance, Punjabi groove, chill pop, wedding celebration), rotating so two reels in a row never share a song (assets/music/last.txt). He rejected sad / bhajan-like music (assets/music/rejected/, never use). Do not set "music" in configs unless he asks for a specific song.
