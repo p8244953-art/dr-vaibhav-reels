@@ -123,7 +123,16 @@ for _ in range(int(1.5*FPS)): enc.stdin.write(last.tobytes())
 enc.stdin.close(); enc.wait()
 D=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',tmp]))
 d=os.path.dirname(out_path) or '.'
-song=C.get('music')  # optional own/royalty-free song (assets/music/*.mp3), else synth piano
+song=C.get('music')  # own songs (ElevenLabs, he asked 24 Dec: 5 modern Bollywood pop songs (not sad, not bhajan-like), a different one in every reel)
+if not song:
+    import glob, zlib
+    SONGS=sorted(glob.glob(P('assets/music/bw*.mp3')))
+    if SONGS:
+        # rotate: next song after the one used by the previous reel (assets/music/last.txt)
+        lastf=P('assets/music/last.txt'); last=open(lastf).read().strip() if os.path.exists(lastf) else ''
+        names=[os.path.basename(x) for x in SONGS]
+        i=(names.index(last)+1)%len(SONGS) if last in names else zlib.crc32(C['out'].encode())%len(SONGS)
+        song=SONGS[i]; open(lastf,'w').write(names[i])
 if song:
     subprocess.run(['ffmpeg','-v','error','-y','-stream_loop','-1','-i',P(song),'-t',f'{D:.3f}','-af',f'afade=t=in:d=0.3,afade=t=out:st={max(D-1.5,0):.3f}:d=1.5','-ar','48000','-ac','2',os.path.join(d,'piano.wav')],check=True)
 else:
