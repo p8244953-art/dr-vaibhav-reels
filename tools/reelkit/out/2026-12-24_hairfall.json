@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-24_HairFall_Top3_Products.mp4",
+ "title1": "Hair Fall के लिए",
+ "title2": "Top 3 Products",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Scalp Serum",
+   "photo": "products/minimalist_hair_growth_actives_18.png",
+   "checks": [
+    "Capixyl + Redensyl",
+    "रात को scalp पे 1 ml",
+    "Hair fall में मदद"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Shampoo",
+   "photo": "products/minimalist_antidandruff_shampoo.png",
+   "checks": [
+    "रूसी हो तो ये लो",
+    "हफ्ते में 2-3 बार",
+    "Scalp साफ, खुजली कम"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Leave-in",
+   "photo": "products/bareanatomy_antifrizz_leavein.png",
+   "checks": [
+    "Leave-in conditioner",
+    "Shampoo के बाद सिरों पे",
+    "बाल कम टूटें"
+   ],
+   "pip": 22.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Hair Fall?"
+}

@@ -219,6 +219,83 @@
    ],
    "file": "out/2026-12-23_AcneMarks_Top4_Products.mp4",
    "queued": "2026-12-24T20"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Dry frizzy hair: aloe vera gel + dahi mask (HAIR home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "food_aloe_vera_leaf",
+    "food_dahi"
+   ],
+   "file": "out/2026-12-24_DryHair_HomeRemedy_Top2.mp4",
+   "queued": "2026-12-25T10"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Sensitive skin top 3 products (SKIN product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "cetaphil_gentle_skin_cleanser",
+    "cetaphil_moisturising_cream",
+    "reequil_oilfree_aquagel_spf50"
+   ],
+   "file": "out/2026-12-24_SensitiveSkin_Top3_Products.mp4",
+   "queued": "2026-12-25T12"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Lipstick long wear + soft lips - 3 steps (COSMETIC lipstick)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "minimalist_lip_balm_spf30",
+    "lakme_9to5_primer_matte_lipstick",
+    "swissbeauty_biphased_micellar_water"
+   ],
+   "file": "out/2026-12-24_Lipstick_LongWear_3Steps.mp4",
+   "queued": "2026-12-25T14"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Hair fall top 3 products (HAIR product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "minimalist_hair_growth_actives_18",
+    "minimalist_antidandruff_shampoo",
+    "bareanatomy_antifrizz_leavein"
+   ],
+   "file": "out/2026-12-24_HairFall_Top3_Products.mp4",
+   "queued": "2026-12-25T16"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Pimple-prone skin foods: pumpkin seeds, alsi, gajar (SKIN home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "food_pumpkin_seeds",
+    "food_flax_seeds",
+    "food_carrots"
+   ],
+   "file": "out/2026-12-24_PimpleSkin_Foods_Top3.mp4",
+   "queued": "2026-12-25T18"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "Makeup removal - 3 steps (COSMETIC makeup)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "swissbeauty_biphased_micellar_water",
+    "cetaphil_gentle_skin_cleanser",
+    "minimalist_vitamin_b5_moisturizer"
+   ],
+   "file": "out/2026-12-24_MakeupRemoval_3Steps.mp4",
+   "queued": "2026-12-25T20"
   }
  ]
 }

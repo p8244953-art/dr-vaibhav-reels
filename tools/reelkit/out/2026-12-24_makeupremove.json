@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-24_MakeupRemoval_3Steps.mp4",
+ "title1": "Makeup हटाने का सही तरीका",
+ "title2": "3 Steps",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Step 1: Remover",
+   "photo": "products/swissbeauty_biphased_micellar_water.png",
+   "checks": [
+    "Bi-phased micellar",
+    "Cotton पे, 10 sec दबाओ",
+    "Waterproof makeup भी"
+   ],
+   "pip": 22.0
+  },
+  {
+   "cat": "Step 2: Face Wash",
+   "photo": "products/cetaphil_gentle_skin_cleanser.png",
+   "checks": [
+    "Soap-free cleanser",
+    "फिर हल्के हाथ से धोओ",
+    "बचा makeup भी साफ"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Step 3: Moisturizer",
+   "photo": "products/minimalist_vitamin_b5_moisturizer.png",
+   "checks": [
+    "Vitamin B5 10%",
+    "रात को पतली परत",
+    "Skin dry न हो"
+   ],
+   "pip": 17.2
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Makeup कैसे हटाएं?"
+}

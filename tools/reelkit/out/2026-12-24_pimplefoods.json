@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-24_PimpleSkin_Foods_Top3.mp4",
+ "title1": "Pimple-Prone Skin के लिए",
+ "title2": "खाओ ये 3 चीज़ें",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Pumpkin Seeds",
+   "photo": "products/food_pumpkin_seeds.png",
+   "checks": [
+    "Zinc से भरपूर",
+    "रोज़ 1 चम्मच",
+    "Skin को support"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Alsi (Flax)",
+   "photo": "products/food_flax_seeds.png",
+   "checks": [
+    "Omega-3 fats",
+    "1 चम्मच, भून कर",
+    "Healthy fats"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Gajar",
+   "photo": "products/food_carrots.png",
+   "checks": [
+    "Beta-carotene",
+    "रोज़ 1 गाजर, salad",
+    "Skin healthy रहे"
+   ],
+   "pip": 2.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Pimples?"
+}

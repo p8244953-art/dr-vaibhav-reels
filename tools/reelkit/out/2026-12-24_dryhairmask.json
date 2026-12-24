@@ -1,0 +1,40 @@
+{
+ "out": "out/2026-12-24_DryHair_HomeRemedy_Top2.mp4",
+ "title1": "Dry Frizzy बालों के लिए",
+ "title2": "2 घरेलू Hair Mask",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Aloe Vera Gel",
+   "photo": "products/food_aloe_vera_leaf.png",
+   "checks": [
+    "ताज़ा gel, बालों पे",
+    "30 min, फिर shampoo",
+    "पहले patch test करो"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Dahi Mask",
+   "photo": "products/food_dahi.png",
+   "checks": [
+    "2-3 चम्मच सादा दही",
+    "20 min बाद धो लो",
+    "बाल soft, कम उलझें"
+   ],
+   "pip": 20.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Dry बाल?"
+}

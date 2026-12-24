@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-24_Lipstick_LongWear_3Steps.mp4",
+ "title1": "Lipstick टिके, होंठ soft रहें",
+ "title2": "3 आसान Steps",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Lip Balm (पहले)",
+   "photo": "products/minimalist_lip_balm_spf30.png",
+   "checks": [
+    "SPF 30 lip balm",
+    "10 min पहले लगाओ",
+    "फिर tissue से blot"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Lipstick",
+   "photo": "products/lakme_9to5_primer_matte_lipstick.png",
+   "checks": [
+    "Primer वाली matte",
+    "1 coat, blot, 1 और",
+    "ज़्यादा देर टिके"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Remover (रात)",
+   "photo": "products/swissbeauty_biphased_micellar_water.png",
+   "checks": [
+    "Bi-phased micellar",
+    "Cotton 10 sec दबाओ",
+    "रगड़ो मत"
+   ],
+   "pip": 2.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Lipstick टिके?"
+}
