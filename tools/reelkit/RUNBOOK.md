@@ -77,3 +77,6 @@ Do NOT post anything yourself and do not touch the Zapier workflow. Instead add 
 Instagram's "Reels / Friends" bar covers the top ~170 px of the video. Nothing important above y=190 (1080x1920): top headings start at y=200 (build.py ypos). Check the first still for this before rendering.
 - Thumbnails (cover + YouTube) use a calm frame with his hand DOWN (thumb.py default thumb_ss=5.5). Never the raised-hand frame (he asked 22 Dec 10:52).
 - DM texts (dms.json, messages to him): put a BLANK LINE between every line/sentence (he asked 22 Dec 13:20).
+
+## 9. YouTube only 2 reels/day (he asked 24 Dec 13:04)
+YouTube blocked Zapier uploads ("exceeded the number of videos they may upload" / 429) after ~11 uploads on 22 Dec. The workflow now uploads to YouTube ONLY at the 14:15 and 20:15 IST slots (YT_HOURS = [14, 20]); other slots post to Instagram + Facebook only. So put the strongest "Top N Products" reel of the day (Shaadi-style hook, it got 21K) at 14 and 20. A queue entry with "yt": true forces YouTube at another hour (don't exceed 2/day).
