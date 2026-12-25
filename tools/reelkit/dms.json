@@ -1,356 +1,357 @@
 {
- "_note": "Krosspost auto-DM rules. match = start of the Instagram caption's first line. Every reel: follow-first ON, comment-reply delay 5s (Krosspost max), 3 comment replies. DM texts: one blank line between every line (he asked 22 Dec 13:20).",
- "follow_first": {
-  "opener": "Comment ke liye thank you 🙏 Neeche button dabayein 👇",
-  "button": "Link bhejo 👉",
-  "follow_msg": "Bas ek step baaki hai 😊 Pehle @dr_vaibhav_moghariya ko follow karein, phir \"Follow kar liya ✅\" button dabayein, message turant aa jayega 🙏",
-  "visit_button": "Follow karein",
-  "confirm_button": "Follow kar liya ✅"
- },
- "comment_replies": [
-  "Aapke DM mein bhej diya hai 🙏 Message requests bhi check kar lena",
-  "DM check karo, sab bhej diya hai 😊",
-  "DM mein mil gaya hoga 🙏 Follow kar lena aise tips ke liye"
- ],
- "reels": [
-  {
-   "match": "शादी से पहले skin glow",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "status": "done 2026-12-22",
-   "dm": "Namaste 🙏 Shaadi se pehle ke products ke link:\n\n1️⃣ Face Wash: https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n2️⃣ Serum: https://www.nykaa.com/minimalist-10percent-vitamin-c-serum-for-face-for-illuminating-skin-for-beginners/p/15022070\n\n3️⃣ Moisturiser: https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+  "_note": "Krosspost auto-DM rules. match = start of the Instagram caption's first line. Every reel: follow-first ON, comment-reply delay 5s (Krosspost max), 3 comment replies. DM texts: one blank line between every line (he asked 22 Dec 13:20).",
+  "follow_first": {
+    "opener": "Comment ke liye thank you 🙏 Neeche button dabayein 👇",
+    "button": "Link bhejo 👉",
+    "follow_msg": "Bas ek step baaki hai 😊 Pehle @dr_vaibhav_moghariya ko follow karein, phir \"Follow kar liya ✅\" button dabayein, message turant aa jayega 🙏",
+    "visit_button": "Follow karein",
+    "confirm_button": "Follow kar liya ✅"
   },
-  {
-   "match": "Skin glow के लिए महंगा product नहीं",
-   "keywords": [
-    "SKIN GLOW",
-    "skinglow",
-    "glow"
-   ],
-   "dm": "Namaste 🙏 Ye rahi aapki basic Skin Glow routine:\n\n☀️ Subah: gentle face wash → moisturizer → SPF 30+ sunscreen (dhoop mein ho to har 2-3 ghante mein dobara)\n\n🌙 Raat: chehre ki dhool/makeup saaf → gentle face wash → moisturizer\n\n💧 Din mein 2-3 litre paani, 7-8 ghante neend, fruits aur sabzi\n\n❌ Roz scrub, nimbu, bleach ya har hafte naya product mat lagao\n\n👉 Aapki skin type ke hisaab se sahi routine ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-22"
-  },
-  {
-   "match": "झाइयाँ एक तरह की नहीं होतीं",
-   "keywords": [
-    "PIGMENT",
-    "pigmentation",
-    "झाइयाँ"
-   ],
-   "dm": "Namaste 🙏 Ye rahi aapki Pigmentation checklist:\n\n1️⃣ Dhoop wali jhaiyaan: gaal aur naak pe, dhoop mein badhti hain. Roz SPF 30+ sunscreen, har 2-3 ghante mein dobara.\n\n2️⃣ Hormones wali: dono gaal pe ek jaisi, pregnancy ya pills ke baad. Khud se cream mat lagao, doctor se plan banwao.\n\n3️⃣ Pimple ke baad ke daag: pimple wali jagah pe. Pimple mat phodo, pehle pimples control karo.\n\n❌ Steroid wali \"fairness cream\", nimbu, bleach ya ghar ke nuskhe chehre pe mat lagao, isse jhaiyaan aur gehri ho sakti hain.\n\n👉 Sahi pehchaan aur ilaaj ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-23"
-  },
-  {
-   "match": "Pimples के लिए महंगा नहीं, सही treatment",
-   "keywords": [
-    "PIMPLES",
-    "pimple",
-    "acne",
-    "पिंपल"
-   ],
-   "dm": "Namaste 🙏 Pimples ke liye zaroori baatein:\n\n1️⃣ Din mein 2 baar gentle face wash, zyada nahi\n\n2️⃣ Pimple ko phodo ya chhedo mat, daag aur gaddhe reh sakte hain\n\n3️⃣ Oil-free moisturizer aur sunscreen lagao\n\n4️⃣ Takiye ka cover aur phone screen saaf rakho, baar-baar chehra mat chhuo\n\n❌ Doston ke kehne pe ya bina salah ke koi cream/dawai mat lagao, khaaskar steroid wali\n\n👉 Har pimple ka type alag hota hai, sahi treatment ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-23"
-  },
-  {
-   "match": "Oily skin के लिए मेरे Top 4 products",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Oily skin ke products ke link:\n\n1️⃣ Face Wash: https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641\n\n2️⃣ Serum: https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n\n3️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "सर्दी में skin रूखी और खिंची-खिंची",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Sardi mein dry skin ke products ke link:\n\n1️⃣ Face Wash: https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n2️⃣ Moisturiser: https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\n3️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-22"
-  },
-  {
-   "match": "Skin dull और थकी-थकी",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Dull skin ke products ke link:\n\n1️⃣ Morning Serum: https://www.nykaa.com/minimalist-10percent-vitamin-c-serum-for-face-for-illuminating-skin-for-beginners/p/15022070\n\n2️⃣ Night Serum: https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n\n3️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "Boys, skincare complicated नहीं है",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Boys skincare ke products ke link:\n\n1️⃣ Face Wash: https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641\n\n2️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\n3️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "सर्दी में बाल रूखे और frizzy? ये Top 3 p",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Frizzy hair ke products ke link:\n\n1️⃣ https://www.nykaa.com/bare-anatomy-expert-anti-frizz-shampoo/p/4916203\n\n2️⃣ https://www.nykaa.com/bare-anatomy-expert-anti-frizz-leave-in-conditioner/p/7710255\n\n3️⃣ https://www.nykaa.com/bare-anatomy-expert-ultra-smoothing-hair-serum-for-smooth-shiny-hair-with-omega-369-phytosqualan/p/4618535\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-25"
-  },
-  {
-   "match": "Winter में skin dull और dry? रोज़ खाओ ये",
-   "keywords": [
-    "RECIPE",
-    "recipe"
-   ],
-   "dm": "Namaste 🙏 Winter skin ke liye roz ka simple plan:\n\n🥕 Gajar: 1 gajar roz – salad, kachumber ya sabzi mein\n\n🧡 Papita: 1 katori pakka papita – din mein, nashte ke baad ya shaam ko\n\n🌰 Akhrot: 2-3 akhrot roz – raat bhigo ke subah ya seedha\n\n💧 Din mein 2-3 litre paani, nahane ke baad moisturiser\n\n⚠️ Kisi cheez se allergy ho to mat khao. Diabetes ho to fruit ki matra doctor se poochh lo.\n\n👉 Skin bahut dry, khujli ya daag zyada hon to dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-23"
-  },
-  {
-   "match": "Lipstick से होंठ dry या काले हो रहे हैं?",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Lipstick ke products ke link:\n\n1️⃣ https://www.nykaa.com/lakme-9to5-hya-beach-edit-lip-gloss-stain/p/25418004\n\n2️⃣ https://www.nykaa.com/lakme-9-to-5-primer-matte-lipstick/p/1037767\n\n3️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-23"
-  },
-  {
-   "match": "Hair fall हो रहा है? रोज़ खाओ ये 3 चीज़े",
-   "keywords": [
-    "RECIPE",
-    "recipe"
-   ],
-   "dm": "Namaste 🙏 Hair fall ke liye roz ka simple diet plan:\n\n🌰 Badam: 5-6 badam raat ko paani mein bhigo do, subah chhilka utaar ke khao\n\n🥚 Ande: 1-2 uble ande roz (veg ho to 1 katori daal ya 50-100 g paneer)\n\n🎃 Pumpkin seeds: 1 chammach halke bhune – salad, poha ya chaas ke saath\n\n🥗 Saath mein hari sabzi, fal aur 7-8 ghante neend\n\n⚠️ Kisi cheez se allergy ho to mat khao.\n\n👉 3 mahine se zyada hair fall, ganje patch ya bahut patle baal ho to dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-23"
-  },
-  {
-   "match": "सर्दी में एड़ियाँ फट रही हैं? बस ये 2 pr",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Fati edhiyon ke products ke link:\n\n1️⃣ https://innovist.com/products/foot-roll-on\n\n2️⃣ https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "Oily या pimple-prone skin पे makeup? Doc",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Oily skin makeup ke products ke link:\n\n1️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\n2️⃣ https://www.nykaa.com/lakme-absolute-primer/p/12910650\n\n3️⃣ https://www.lakmeindia.com/products/lakme-sun-compact\n\n4️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "मज़बूत बालों के लिए रोज़ खाओ ये 3 चीज़ें",
-   "keywords": [
-    "RECIPE",
-    "recipe"
-   ],
-   "dm": "Namaste 🙏 Majboot baalon ke liye simple diet:\n\n1️⃣ Alsi (flax seeds): 1 chammach alsi halki bhoon kar pees lo. Roz 1 chammach dahi, roti ke aate ya salad mein milao.\n\n2️⃣ Rajma / dal: roz ek katori dal, rajma, chole ya moong. Non-veg ho to ande bhi chalenge.\n\n3️⃣ Dahi: roz dopahar ek katori ghar ka taaza dahi.\n\n2-3 mahine roz karoge tab fark dikhega.\n\nHair fall zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "Lipstick लगाते हो और होंठ काले हो रहे है",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Lipstick ke 3 steps ke products ke link:\n\n1️⃣ https://beminimalist.co/products/lip-balm-spf-30\n\n2️⃣ https://www.nykaa.com/lakme-9to5-hya-beach-edit-lip-gloss-stain/p/25418004\n\n3️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "सर्दी में dandruff बढ़ गया? ये Top 3 pro",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Dandruff ke products ke link:\n\n1️⃣ https://innovist.com/products/expert-anti-dandruff-shampoo\n\n2️⃣ https://www.nykaa.com/minimalist-anti-dandruff-shampoo-3-5percent/p/18956784\n\n3️⃣ https://www.nykaa.com/bare-anatomy-anti-dandruff-conditioner/p/21430358\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "Winter में skin खिंची-खिंची लगती है? ये ",
-   "keywords": [
-    "RECIPE",
-    "recipe"
-   ],
-   "dm": "Namaste 🙏 Winter dry skin ke liye 2 gharelu cheezein:\n\n1️⃣ Aloe vera gel: patte ko dhokar beech se kaato, andar ka saaf gel nikalo. Nahane ke baad halki geeli skin pe patli parat lagao.\n\n2️⃣ Oats pack: 2 chammach oats mixer mein pees lo, thoda doodh milakar paste banao. Chehre ya haath-pair pe 10 min lagao, phir saade paani se dho lo. Hafte mein 2 baar.\n\n⚠️ Pehle patch test karo: haath ke andar thoda lagakar 24 ghante dekho. Jalan ya laali ho to mat lagao.\n\nKate-phate ya zakhm wali skin pe kuch mat lagao.\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24",
-   "status": "skip: IG post missing (deleted?) 2026-12-25"
-  },
-  {
-   "match": "Dry skin पे makeup patchy दिखता है? Doct",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Dry skin makeup ke products ke link:\n\n1️⃣ https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\n2️⃣ https://swissbeauty.in/products/select-high-on-moisture-makeup-primer\n\n3️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24",
-   "status": "done 2026-12-25"
-  },
-  {
-   "match": "Pimple चले गए पर दाग रह गए? ये Top 4 pro",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Pimple ke daag ke products ke link:\n\n1️⃣ https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641\n\n2️⃣ https://www.nykaa.com/minimalist-10percent-vitamin-c-serum-for-face-for-illuminating-skin-for-beginners/p/15022070\n\n3️⃣ https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n\n4️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24",
-   "status": "done 2026-12-25"
-  },
-  {
-   "match": "Skin और hair की ऐसी आसान tips के लिए Subscribe",
-   "keywords": [
-    "ANY COMMENT (Enable on all triggers)"
-   ],
-   "status": "done 2026-12-23",
-   "dm": "Namaste 🙏 Baalon ki dekhbhaal ke 5 aasaan tips:\n\n1️⃣ Hafte mein 2-3 baar mild shampoo, gungune paani se. Bahut garam paani se nahi.\n\n2️⃣ Geele baalon mein kanghi mat karo, chaude daant wali kanghi use karo.\n\n3️⃣ Color, straightening aur heat styling kam se kam karo.\n\n4️⃣ Khane mein protein rakho: daal, paneer, dahi, ande.\n\n5️⃣ 7-8 ghante neend lo aur stress kam rakho.\n\nHair fall ya rusi zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "सर्दी में बाल रूखे और उलझे हुए? घर की ये",
-   "keywords": [
-    "RECIPE",
-    "recipe"
-   ],
-   "dm": "Namaste 🙏 Dry frizzy baalon ke liye 2 gharelu mask:\n\n1️⃣ Aloe vera gel: patte ko dhokar beech se kaato, andar ka saaf gel nikalo. Mixer mein 10 sec chala lo taaki smooth ho jaye. Baalon ki lambai aur siron pe lagao, 30 min baad mild shampoo se dho lo.\n\n2️⃣ Dahi mask: 2-3 chammach saada, taaza dahi (cheeni ya flavour wala nahi). Geele baalon pe lagao, 20 min baad saade paani se dho lo. Hafte mein 1 baar.\n\n⚠️ Pehle patch test karo: haath ke andar thoda lagakar 24 ghante dekho. Jalan ya laali ho to mat lagao.\n\nScalp pe ghaav ya bahut khujli ho to kuch mat lagao.\n\nHair fall ya rusi zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-25",
-   "status": "done 2026-12-25"
-  },
-  {
-   "match": "हर product से skin लाल हो जाती है? Sensi",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Sensitive skin ke products ke link:\n\n1️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n2️⃣ https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\n3️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-25"
-  },
-  {
-   "match": "Lipstick जल्दी उतर जाती है और होंठ dry ह",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Lipstick ke 3 steps ke products ke link:\n\n1️⃣ https://beminimalist.co/products/lip-balm-spf-30\n\n2️⃣ https://www.nykaa.com/lakme-9-to-5-primer-matte-lipstick/p/1037767\n\n3️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-25"
-  },
-  {
-   "match": "सर्दी में बाल ज़्यादा झड़ रहे हैं? Hair ",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Hair fall ke products ke link:\n\n1️⃣ https://www.nykaa.com/minimalist-hair-growth-actives-18percent-hair-serum-for-hair-fall-control-with-redensyl-procapil-more/p/1411967\n\n2️⃣ https://www.nykaa.com/minimalist-anti-dandruff-shampoo-3-5percent/p/18956784\n\n3️⃣ https://www.nykaa.com/bare-anatomy-expert-anti-frizz-leave-in-conditioner/p/7710255\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "बार-बार pimples होते हैं? खाने में रोज़ ",
-   "keywords": [
-    "RECIPE",
-    "recipe"
-   ],
-   "dm": "Namaste 🙏 Pimple-prone skin ke liye simple diet:\n\n1️⃣ Pumpkin seeds (kaddu ke beej): roz 1 chammach, halke bhoon kar snack ki tarah ya salad mein.\n\n2️⃣ Alsi (flax seeds): 1 chammach halki bhoon kar pees lo. Dahi, roti ke aate ya salad mein milao.\n\n3️⃣ Gajar: roz 1 gajar, kachchi salad mein ya sabzi mein (halwa nahi).\n\nSaath mein: meetha, cold drinks aur junk food kam karo, 7-8 ghante neend lo, pimple ko phodo mat.\n\n2-3 mahine roz karoge tab fark dikhega. Diet sirf support hai, ilaaj nahi.\n\nPimples zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "Makeup लगाकर सो जाते हो? Makeup हटाने का",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Makeup hatane ke 3 steps ke products ke link:\n\n1️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\n2️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n3️⃣ https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "शादी में जाना है? Doctor की Makeup Kit",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Shaadi makeup kit ke products ke link:\n\n1️⃣ https://swissbeauty.in/products/select-high-on-moisture-makeup-primer\n\n2️⃣ https://www.lakmeindia.com/products/lakme-sun-compact\n\n3️⃣ https://www.nykaa.com/lakme-9-to-5-primer-matte-lipstick/p/1037767\n\n4️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\nMakeup lagakar kabhi mat sona, naya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "status": "done 2026-12-24"
-  },
-  {
-   "match": "Vitamin c lagane ka sahi tarika",
-   "keywords": [
-    "ANY COMMENT (Enable on all triggers)"
-   ],
-   "dm": "Namaste 🙏 Vitamin C serum lagane ke aasaan tips:\n\n1️⃣ Subah saaf aur sukhe chehre pe 2-3 boond, halke haath se lagao.\n\n2️⃣ Uske baad moisturiser, phir sunscreen zaroor lagao.\n\n3️⃣ Pehli baar lagane se pehle kaan ke peeche patch test karo.\n\n4️⃣ Bottle thandi, andheri jagah rakho. Serum ka rang bhura ho jaye to use mat karo.\n\n5️⃣ Jalan ya laali ho to band karo aur doctor ko dikhayein.\n\nSparsh Skin Clinic, Surendranagar 📞 95123 00444",
-   "pending_notified": "2026-12-24"
-  },
-  {
-   "match": "Lipstick लगाते हो? Doctor के 3 Rules, हो",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Lipstick ke 3 rules ke products ke link:\n\n1️⃣ https://beminimalist.co/products/lip-balm-spf-30\n\n2️⃣ https://www.nykaa.com/lakme-9to5-hya-beach-edit-lip-gloss-stain/p/25418004\n\n3️⃣ https://www.nykaa.com/lakme-9-to-5-primer-matte-lipstick/p/1037767\n\nNaya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "मज़बूत बालों के लिए Protein Breakfast, र",
-   "keywords": [
-    "RECIPE",
-    "recipe"
-   ],
-   "dm": "Namaste 🙏 Majboot baalon ke liye protein breakfast:\n\n1️⃣ Ande: roz 1-2 ubale ande nashte mein.\n\n2️⃣ Oats: 1 katori oats doodh mein pakao, upar thode akhrot daal do.\n\n3️⃣ Akhrot: roz 2 akhrot (raat ko bhigo kar bhi kha sakte ho).\n\nVeg ho to ande ki jagah paneer, moong dal cheela ya sprouts lo.\n\nBaal ek din mein nahi badalte, 2-3 mahine roz karo.\n\nHair fall zyada ho to doctor ko dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "Winter में T-zone oily और cheeks dry? Co",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Combination skin ke products ke link:\n\n1️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n2️⃣ https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n\n3️⃣ https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\n4️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nNaya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "Office/College जाना है? Doctor की Daily ",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Daily office/college makeup ke products ke link:\n\n1️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\n2️⃣ https://www.lakmeindia.com/products/lakme-sun-compact\n\n3️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\nNaya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "Glowing Skin के लिए रोज़ खाओ ये 3 चीज़ें",
-   "keywords": [
-    "RECIPE",
-    "recipe"
-   ],
-   "dm": "Namaste 🙏 Glowing skin ke liye roz ka simple plan:\n\n1️⃣ Subah: 1 katori papita (khali pet ya nashte ke saath).\n\n2️⃣ Raat ko 5 badam paani mein bhigo do, subah chhil kar kha lo.\n\n3️⃣ Dopahar: khane ke saath 1 katori dahi.\n\nSaath mein 8-10 glass paani aur 7-8 ghante neend.\n\nKisi cheez se allergy ho to use mat lo.\n\nProblem zyada ho to doctor ko dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  },
-  {
-   "match": "Boys, बाल rough और frizzy? Doctor के Top",
-   "keywords": [
-    "LINK",
-    "links",
-    "लिंक"
-   ],
-   "dm": "Namaste 🙏 Boys hair care ke products ke link:\n\n1️⃣ https://www.nykaa.com/bare-anatomy-expert-anti-frizz-shampoo/p/4916203\n\n2️⃣ https://www.nykaa.com/bare-anatomy-expert-ultra-smoothing-hair-serum-for-smooth-shiny-hair-with-omega-369-phytosqualan/p/4618535\n\n3️⃣ https://www.nykaa.com/minimalist-hair-growth-actives-18percent-hair-serum-for-hair-fall-control-with-redensyl-procapil-more/p/1411967\n\nNaya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
-  }
- ]
+  "comment_replies": [
+    "Aapke DM mein bhej diya hai 🙏 Message requests bhi check kar lena",
+    "DM check karo, sab bhej diya hai 😊",
+    "DM mein mil gaya hoga 🙏 Follow kar lena aise tips ke liye"
+  ],
+  "reels": [
+    {
+      "match": "शादी से पहले skin glow",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "status": "done 2026-12-22",
+      "dm": "Namaste 🙏 Shaadi se pehle ke products ke link:\n\n1️⃣ Face Wash: https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n2️⃣ Serum: https://www.nykaa.com/minimalist-10percent-vitamin-c-serum-for-face-for-illuminating-skin-for-beginners/p/15022070\n\n3️⃣ Moisturiser: https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "Skin glow के लिए महंगा product नहीं",
+      "keywords": [
+        "SKIN GLOW",
+        "skinglow",
+        "glow"
+      ],
+      "dm": "Namaste 🙏 Ye rahi aapki basic Skin Glow routine:\n\n☀️ Subah: gentle face wash → moisturizer → SPF 30+ sunscreen (dhoop mein ho to har 2-3 ghante mein dobara)\n\n🌙 Raat: chehre ki dhool/makeup saaf → gentle face wash → moisturizer\n\n💧 Din mein 2-3 litre paani, 7-8 ghante neend, fruits aur sabzi\n\n❌ Roz scrub, nimbu, bleach ya har hafte naya product mat lagao\n\n👉 Aapki skin type ke hisaab se sahi routine ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-22"
+    },
+    {
+      "match": "झाइयाँ एक तरह की नहीं होतीं",
+      "keywords": [
+        "PIGMENT",
+        "pigmentation",
+        "झाइयाँ"
+      ],
+      "dm": "Namaste 🙏 Ye rahi aapki Pigmentation checklist:\n\n1️⃣ Dhoop wali jhaiyaan: gaal aur naak pe, dhoop mein badhti hain. Roz SPF 30+ sunscreen, har 2-3 ghante mein dobara.\n\n2️⃣ Hormones wali: dono gaal pe ek jaisi, pregnancy ya pills ke baad. Khud se cream mat lagao, doctor se plan banwao.\n\n3️⃣ Pimple ke baad ke daag: pimple wali jagah pe. Pimple mat phodo, pehle pimples control karo.\n\n❌ Steroid wali \"fairness cream\", nimbu, bleach ya ghar ke nuskhe chehre pe mat lagao, isse jhaiyaan aur gehri ho sakti hain.\n\n👉 Sahi pehchaan aur ilaaj ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-23"
+    },
+    {
+      "match": "Pimples के लिए महंगा नहीं, सही treatment",
+      "keywords": [
+        "PIMPLES",
+        "pimple",
+        "acne",
+        "पिंपल"
+      ],
+      "dm": "Namaste 🙏 Pimples ke liye zaroori baatein:\n\n1️⃣ Din mein 2 baar gentle face wash, zyada nahi\n\n2️⃣ Pimple ko phodo ya chhedo mat, daag aur gaddhe reh sakte hain\n\n3️⃣ Oil-free moisturizer aur sunscreen lagao\n\n4️⃣ Takiye ka cover aur phone screen saaf rakho, baar-baar chehra mat chhuo\n\n❌ Doston ke kehne pe ya bina salah ke koi cream/dawai mat lagao, khaaskar steroid wali\n\n👉 Har pimple ka type alag hota hai, sahi treatment ke liye dikhao: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-23"
+    },
+    {
+      "match": "Oily skin के लिए मेरे Top 4 products",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Oily skin ke products ke link:\n\n1️⃣ Face Wash: https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641\n\n2️⃣ Serum: https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n\n3️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "सर्दी में skin रूखी और खिंची-खिंची",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Sardi mein dry skin ke products ke link:\n\n1️⃣ Face Wash: https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n2️⃣ Moisturiser: https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\n3️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-22"
+    },
+    {
+      "match": "Skin dull और थकी-थकी",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Dull skin ke products ke link:\n\n1️⃣ Morning Serum: https://www.nykaa.com/minimalist-10percent-vitamin-c-serum-for-face-for-illuminating-skin-for-beginners/p/15022070\n\n2️⃣ Night Serum: https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n\n3️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\n4️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "Boys, skincare complicated नहीं है",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Boys skincare ke products ke link:\n\n1️⃣ Face Wash: https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641\n\n2️⃣ Moisturiser: https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\n3️⃣ Sunscreen: https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nPimples ya daag zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "सर्दी में बाल रूखे और frizzy? ये Top 3 p",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Frizzy hair ke products ke link:\n\n1️⃣ https://www.nykaa.com/bare-anatomy-expert-anti-frizz-shampoo/p/4916203\n\n2️⃣ https://www.nykaa.com/bare-anatomy-expert-anti-frizz-leave-in-conditioner/p/7710255\n\n3️⃣ https://www.nykaa.com/bare-anatomy-expert-ultra-smoothing-hair-serum-for-smooth-shiny-hair-with-omega-369-phytosqualan/p/4618535\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-25"
+    },
+    {
+      "match": "Winter में skin dull और dry? रोज़ खाओ ये",
+      "keywords": [
+        "RECIPE",
+        "recipe"
+      ],
+      "dm": "Namaste 🙏 Winter skin ke liye roz ka simple plan:\n\n🥕 Gajar: 1 gajar roz – salad, kachumber ya sabzi mein\n\n🧡 Papita: 1 katori pakka papita – din mein, nashte ke baad ya shaam ko\n\n🌰 Akhrot: 2-3 akhrot roz – raat bhigo ke subah ya seedha\n\n💧 Din mein 2-3 litre paani, nahane ke baad moisturiser\n\n⚠️ Kisi cheez se allergy ho to mat khao. Diabetes ho to fruit ki matra doctor se poochh lo.\n\n👉 Skin bahut dry, khujli ya daag zyada hon to dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-23"
+    },
+    {
+      "match": "Lipstick से होंठ dry या काले हो रहे हैं?",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Lipstick ke products ke link:\n\n1️⃣ https://www.nykaa.com/lakme-9to5-hya-beach-edit-lip-gloss-stain/p/25418004\n\n2️⃣ https://www.nykaa.com/lakme-9-to-5-primer-matte-lipstick/p/1037767\n\n3️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-23"
+    },
+    {
+      "match": "Hair fall हो रहा है? रोज़ खाओ ये 3 चीज़े",
+      "keywords": [
+        "RECIPE",
+        "recipe"
+      ],
+      "dm": "Namaste 🙏 Hair fall ke liye roz ka simple diet plan:\n\n🌰 Badam: 5-6 badam raat ko paani mein bhigo do, subah chhilka utaar ke khao\n\n🥚 Ande: 1-2 uble ande roz (veg ho to 1 katori daal ya 50-100 g paneer)\n\n🎃 Pumpkin seeds: 1 chammach halke bhune – salad, poha ya chaas ke saath\n\n🥗 Saath mein hari sabzi, fal aur 7-8 ghante neend\n\n⚠️ Kisi cheez se allergy ho to mat khao.\n\n👉 3 mahine se zyada hair fall, ganje patch ya bahut patle baal ho to dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-23"
+    },
+    {
+      "match": "सर्दी में एड़ियाँ फट रही हैं? बस ये 2 pr",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Fati edhiyon ke products ke link:\n\n1️⃣ https://innovist.com/products/foot-roll-on\n\n2️⃣ https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "Oily या pimple-prone skin पे makeup? Doc",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Oily skin makeup ke products ke link:\n\n1️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\n2️⃣ https://www.nykaa.com/lakme-absolute-primer/p/12910650\n\n3️⃣ https://www.lakmeindia.com/products/lakme-sun-compact\n\n4️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "मज़बूत बालों के लिए रोज़ खाओ ये 3 चीज़ें",
+      "keywords": [
+        "RECIPE",
+        "recipe"
+      ],
+      "dm": "Namaste 🙏 Majboot baalon ke liye simple diet:\n\n1️⃣ Alsi (flax seeds): 1 chammach alsi halki bhoon kar pees lo. Roz 1 chammach dahi, roti ke aate ya salad mein milao.\n\n2️⃣ Rajma / dal: roz ek katori dal, rajma, chole ya moong. Non-veg ho to ande bhi chalenge.\n\n3️⃣ Dahi: roz dopahar ek katori ghar ka taaza dahi.\n\n2-3 mahine roz karoge tab fark dikhega.\n\nHair fall zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "Lipstick लगाते हो और होंठ काले हो रहे है",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Lipstick ke 3 steps ke products ke link:\n\n1️⃣ https://beminimalist.co/products/lip-balm-spf-30\n\n2️⃣ https://www.nykaa.com/lakme-9to5-hya-beach-edit-lip-gloss-stain/p/25418004\n\n3️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "सर्दी में dandruff बढ़ गया? ये Top 3 pro",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Dandruff ke products ke link:\n\n1️⃣ https://innovist.com/products/expert-anti-dandruff-shampoo\n\n2️⃣ https://www.nykaa.com/minimalist-anti-dandruff-shampoo-3-5percent/p/18956784\n\n3️⃣ https://www.nykaa.com/bare-anatomy-anti-dandruff-conditioner/p/21430358\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "Winter में skin खिंची-खिंची लगती है? ये ",
+      "keywords": [
+        "RECIPE",
+        "recipe"
+      ],
+      "dm": "Namaste 🙏 Winter dry skin ke liye 2 gharelu cheezein:\n\n1️⃣ Aloe vera gel: patte ko dhokar beech se kaato, andar ka saaf gel nikalo. Nahane ke baad halki geeli skin pe patli parat lagao.\n\n2️⃣ Oats pack: 2 chammach oats mixer mein pees lo, thoda doodh milakar paste banao. Chehre ya haath-pair pe 10 min lagao, phir saade paani se dho lo. Hafte mein 2 baar.\n\n⚠️ Pehle patch test karo: haath ke andar thoda lagakar 24 ghante dekho. Jalan ya laali ho to mat lagao.\n\nKate-phate ya zakhm wali skin pe kuch mat lagao.\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24",
+      "status": "skip: IG post missing (deleted?) 2026-12-25"
+    },
+    {
+      "match": "Dry skin पे makeup patchy दिखता है? Doct",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Dry skin makeup ke products ke link:\n\n1️⃣ https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\n2️⃣ https://swissbeauty.in/products/select-high-on-moisture-makeup-primer\n\n3️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24",
+      "status": "done 2026-12-25"
+    },
+    {
+      "match": "Pimple चले गए पर दाग रह गए? ये Top 4 pro",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Pimple ke daag ke products ke link:\n\n1️⃣ https://www.nykaa.com/minimalist-2percent-salicylic-acid-lha-face-cleanser-with-zinc-for-reducing-sebum-acne/p/15797641\n\n2️⃣ https://www.nykaa.com/minimalist-10percent-vitamin-c-serum-for-face-for-illuminating-skin-for-beginners/p/15022070\n\n3️⃣ https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n\n4️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24",
+      "status": "done 2026-12-25"
+    },
+    {
+      "match": "Skin और hair की ऐसी आसान tips के लिए Subscribe",
+      "keywords": [
+        "ANY COMMENT (Enable on all triggers)"
+      ],
+      "status": "done 2026-12-23",
+      "dm": "Namaste 🙏 Baalon ki dekhbhaal ke 5 aasaan tips:\n\n1️⃣ Hafte mein 2-3 baar mild shampoo, gungune paani se. Bahut garam paani se nahi.\n\n2️⃣ Geele baalon mein kanghi mat karo, chaude daant wali kanghi use karo.\n\n3️⃣ Color, straightening aur heat styling kam se kam karo.\n\n4️⃣ Khane mein protein rakho: daal, paneer, dahi, ande.\n\n5️⃣ 7-8 ghante neend lo aur stress kam rakho.\n\nHair fall ya rusi zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "सर्दी में बाल रूखे और उलझे हुए? घर की ये",
+      "keywords": [
+        "RECIPE",
+        "recipe"
+      ],
+      "dm": "Namaste 🙏 Dry frizzy baalon ke liye 2 gharelu mask:\n\n1️⃣ Aloe vera gel: patte ko dhokar beech se kaato, andar ka saaf gel nikalo. Mixer mein 10 sec chala lo taaki smooth ho jaye. Baalon ki lambai aur siron pe lagao, 30 min baad mild shampoo se dho lo.\n\n2️⃣ Dahi mask: 2-3 chammach saada, taaza dahi (cheeni ya flavour wala nahi). Geele baalon pe lagao, 20 min baad saade paani se dho lo. Hafte mein 1 baar.\n\n⚠️ Pehle patch test karo: haath ke andar thoda lagakar 24 ghante dekho. Jalan ya laali ho to mat lagao.\n\nScalp pe ghaav ya bahut khujli ho to kuch mat lagao.\n\nHair fall ya rusi zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-25",
+      "status": "done 2026-12-25"
+    },
+    {
+      "match": "हर product से skin लाल हो जाती है? Sensi",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Sensitive skin ke products ke link:\n\n1️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n2️⃣ https://www.nykaa.com/cetaphil-moisturising-cream/p/392484\n\n3️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-25"
+    },
+    {
+      "match": "Lipstick जल्दी उतर जाती है और होंठ dry ह",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Lipstick ke 3 steps ke products ke link:\n\n1️⃣ https://beminimalist.co/products/lip-balm-spf-30\n\n2️⃣ https://www.nykaa.com/lakme-9-to-5-primer-matte-lipstick/p/1037767\n\n3️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-25"
+    },
+    {
+      "match": "सर्दी में बाल ज़्यादा झड़ रहे हैं? Hair ",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Hair fall ke products ke link:\n\n1️⃣ https://www.nykaa.com/minimalist-hair-growth-actives-18percent-hair-serum-for-hair-fall-control-with-redensyl-procapil-more/p/1411967\n\n2️⃣ https://www.nykaa.com/minimalist-anti-dandruff-shampoo-3-5percent/p/18956784\n\n3️⃣ https://www.nykaa.com/bare-anatomy-expert-anti-frizz-leave-in-conditioner/p/7710255\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-25"
+    },
+    {
+      "match": "बार-बार pimples होते हैं? खाने में रोज़ ",
+      "keywords": [
+        "RECIPE",
+        "recipe"
+      ],
+      "dm": "Namaste 🙏 Pimple-prone skin ke liye simple diet:\n\n1️⃣ Pumpkin seeds (kaddu ke beej): roz 1 chammach, halke bhoon kar snack ki tarah ya salad mein.\n\n2️⃣ Alsi (flax seeds): 1 chammach halki bhoon kar pees lo. Dahi, roti ke aate ya salad mein milao.\n\n3️⃣ Gajar: roz 1 gajar, kachchi salad mein ya sabzi mein (halwa nahi).\n\nSaath mein: meetha, cold drinks aur junk food kam karo, 7-8 ghante neend lo, pimple ko phodo mat.\n\n2-3 mahine roz karoge tab fark dikhega. Diet sirf support hai, ilaaj nahi.\n\nPimples zyada hon to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "Makeup लगाकर सो जाते हो? Makeup हटाने का",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Makeup hatane ke 3 steps ke products ke link:\n\n1️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\n2️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n3️⃣ https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "शादी में जाना है? Doctor की Makeup Kit",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Shaadi makeup kit ke products ke link:\n\n1️⃣ https://swissbeauty.in/products/select-high-on-moisture-makeup-primer\n\n2️⃣ https://www.lakmeindia.com/products/lakme-sun-compact\n\n3️⃣ https://www.nykaa.com/lakme-9-to-5-primer-matte-lipstick/p/1037767\n\n4️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\nMakeup lagakar kabhi mat sona, naya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "status": "done 2026-12-24"
+    },
+    {
+      "match": "Vitamin c lagane ka sahi tarika",
+      "keywords": [
+        "ANY COMMENT (Enable on all triggers)"
+      ],
+      "dm": "Namaste 🙏 Vitamin C serum lagane ke aasaan tips:\n\n1️⃣ Subah saaf aur sukhe chehre pe 2-3 boond, halke haath se lagao.\n\n2️⃣ Uske baad moisturiser, phir sunscreen zaroor lagao.\n\n3️⃣ Pehli baar lagane se pehle kaan ke peeche patch test karo.\n\n4️⃣ Bottle thandi, andheri jagah rakho. Serum ka rang bhura ho jaye to use mat karo.\n\n5️⃣ Jalan ya laali ho to band karo aur doctor ko dikhayein.\n\nSparsh Skin Clinic, Surendranagar 📞 95123 00444",
+      "pending_notified": "2026-12-24"
+    },
+    {
+      "match": "Lipstick लगाते हो? Doctor के 3 Rules, हो",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Lipstick ke 3 rules ke products ke link:\n\n1️⃣ https://beminimalist.co/products/lip-balm-spf-30\n\n2️⃣ https://www.nykaa.com/lakme-9to5-hya-beach-edit-lip-gloss-stain/p/25418004\n\n3️⃣ https://www.nykaa.com/lakme-9-to-5-primer-matte-lipstick/p/1037767\n\nNaya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "मज़बूत बालों के लिए Protein Breakfast, र",
+      "keywords": [
+        "RECIPE",
+        "recipe"
+      ],
+      "dm": "Namaste 🙏 Majboot baalon ke liye protein breakfast:\n\n1️⃣ Ande: roz 1-2 ubale ande nashte mein.\n\n2️⃣ Oats: 1 katori oats doodh mein pakao, upar thode akhrot daal do.\n\n3️⃣ Akhrot: roz 2 akhrot (raat ko bhigo kar bhi kha sakte ho).\n\nVeg ho to ande ki jagah paneer, moong dal cheela ya sprouts lo.\n\nBaal ek din mein nahi badalte, 2-3 mahine roz karo.\n\nHair fall zyada ho to doctor ko dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "Winter में T-zone oily और cheeks dry? Co",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Combination skin ke products ke link:\n\n1️⃣ https://www.nykaa.com/cetaphil-cleansing-lotion/p/22032\n\n2️⃣ https://www.nykaa.com/minimalist-niacinamide-5-serum/p/1068001\n\n3️⃣ https://www.nykaa.com/minimalist-vitamin-b5-10percent-moisturizer/p/18876941\n\n4️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\nNaya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "Office/College जाना है? Doctor की Daily ",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Daily office/college makeup ke products ke link:\n\n1️⃣ https://www.nykaa.com/re-equil-oil-free-aquagel-sunscreen-l-spf-50-pa/p/21969654\n\n2️⃣ https://www.lakmeindia.com/products/lakme-sun-compact\n\n3️⃣ https://swissbeauty.in/products/bi-phased-micellar-water\n\nNaya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "Glowing Skin के लिए रोज़ खाओ ये 3 चीज़ें",
+      "keywords": [
+        "RECIPE",
+        "recipe"
+      ],
+      "dm": "Namaste 🙏 Glowing skin ke liye roz ka simple plan:\n\n1️⃣ Subah: 1 katori papita (khali pet ya nashte ke saath).\n\n2️⃣ Raat ko 5 badam paani mein bhigo do, subah chhil kar kha lo.\n\n3️⃣ Dopahar: khane ke saath 1 katori dahi.\n\nSaath mein 8-10 glass paani aur 7-8 ghante neend.\n\nKisi cheez se allergy ho to use mat lo.\n\nProblem zyada ho to doctor ko dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    },
+    {
+      "match": "Boys, बाल rough और frizzy? Doctor के Top",
+      "keywords": [
+        "LINK",
+        "links",
+        "लिंक"
+      ],
+      "dm": "Namaste 🙏 Boys hair care ke products ke link:\n\n1️⃣ https://www.nykaa.com/bare-anatomy-expert-anti-frizz-shampoo/p/4916203\n\n2️⃣ https://www.nykaa.com/bare-anatomy-expert-ultra-smoothing-hair-serum-for-smooth-shiny-hair-with-omega-369-phytosqualan/p/4618535\n\n3️⃣ https://www.nykaa.com/minimalist-hair-growth-actives-18percent-hair-serum-for-hair-fall-control-with-redensyl-procapil-more/p/1411967\n\nNaya product pehle patch test karo\n\nProblem zyada ho to clinic pe dikhayein: Sparsh Skin Clinic, Surendranagar 📞 95123 00444"
+    }
+  ]
 }
