@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-25_HairProtein_Breakfast_Top3.mp4",
+ "title1": "मज़बूत बालों के लिए",
+ "title2": "Protein Breakfast",
+ "products": [
+  {
+   "cat": "Ande (Eggs)",
+   "photo": "products/food_eggs.png",
+   "checks": [
+    "Protein + biotin",
+    "रोज़ 1-2 उबले अंडे",
+    "बाल protein से बनते"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Oats",
+   "photo": "products/food_oats.png",
+   "checks": [
+    "Protein + iron",
+    "दूध में 1 कटोरी",
+    "सुबह का अच्छा नाश्ता"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Akhrot (Walnut)",
+   "photo": "products/food_walnuts.png",
+   "checks": [
+    "Omega-3 fats",
+    "रोज़ 2 अखरोट",
+    "Scalp healthy रहे"
+   ],
+   "pip": 22.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Hair Breakfast",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

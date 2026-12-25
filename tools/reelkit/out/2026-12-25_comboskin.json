@@ -1,0 +1,60 @@
+{
+ "out": "out/2026-12-25_CombinationSkin_Top4_Products.mp4",
+ "title1": "Combination Skin के लिए",
+ "title2": "Top 4 Products",
+ "products": [
+  {
+   "cat": "Face Wash",
+   "photo": "products/cetaphil_gentle_skin_cleanser.png",
+   "checks": [
+    "Gentle, soap-free",
+    "सुबह-रात 2 बार",
+    "Skin खिंचे नहीं"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Serum",
+   "photo": "products/minimalist_niacinamide_5_serum.png",
+   "checks": [
+    "Niacinamide 5%",
+    "T-zone पे 2-3 बूँद",
+    "Oil + pores कम दिखें"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Moisturiser",
+   "photo": "products/minimalist_vitamin_b5_moisturizer.png",
+   "checks": [
+    "Vitamin B5, oil-free",
+    "पूरे चेहरे पे पतला",
+    "Cheeks dry न हों"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Sunscreen",
+   "photo": "products/reequil_oilfree_aquagel_spf50.png",
+   "checks": [
+    "SPF 50 aquagel",
+    "2 उंगली, हर सुबह",
+    "चिपचिपा नहीं"
+   ],
+   "pip": 20.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Combination Skin?",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

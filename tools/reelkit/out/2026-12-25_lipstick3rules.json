@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-25_Lipstick_3Rules.mp4",
+ "title1": "Lipstick लगाते हो?",
+ "title2": "Doctor के 3 Rules",
+ "products": [
+  {
+   "cat": "Rule 1: Lip Balm",
+   "photo": "products/minimalist_lip_balm_spf30.png",
+   "checks": [
+    "पहले SPF 30 lip balm",
+    "5-10 min रुको",
+    "होंठ dry नहीं होंगे"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Rule 2: SPF वाली",
+   "photo": "products/lakme_9to5_hya_lipstain_spf15.png",
+   "checks": [
+    "SPF 15 lip stain",
+    "दिन में धूप में काम की",
+    "Hyaluronic, कम dry"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Rule 3: Share नहीं",
+   "photo": "products/lakme_9to5_primer_matte_lipstick.png",
+   "checks": [
+    "अपनी lipstick अपनी",
+    "Expiry date देखो",
+    "बदबू आए तो फेंको"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Lipstick Rules",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

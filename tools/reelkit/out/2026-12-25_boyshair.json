@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-25_BoysHairCare_Top3_Products.mp4",
+ "title1": "Boys के बालों के लिए",
+ "title2": "Top 3 Products",
+ "products": [
+  {
+   "cat": "Shampoo",
+   "photo": "products/bareanatomy_antifrizz_shampoo.png",
+   "checks": [
+    "Mild, रोज़ नहीं",
+    "हफ्ते में 2-3 बार",
+    "Scalp साफ, बाल soft"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Hair Serum",
+   "photo": "products/bareanatomy_smoothing_serum.png",
+   "checks": [
+    "Gel की जगह serum",
+    "गीले बालों पे 2 बूँद",
+    "Frizz कम, shine"
+   ],
+   "pip": 22.0
+  },
+  {
+   "cat": "Scalp Serum",
+   "photo": "products/minimalist_hair_growth_actives_18.png",
+   "checks": [
+    "Capixyl + Redensyl",
+    "रात को scalp पे 1 ml",
+    "Hair fall में मदद"
+   ],
+   "pip": 17.2
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Boys Hair Care",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

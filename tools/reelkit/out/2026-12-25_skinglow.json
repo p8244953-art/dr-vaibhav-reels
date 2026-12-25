@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-25_SkinGlow_Breakfast_Top3.mp4",
+ "title1": "Glowing Skin के लिए",
+ "title2": "खाओ ये 3 चीज़ें",
+ "products": [
+  {
+   "cat": "Papita",
+   "photo": "products/food_papaya.png",
+   "checks": [
+    "Vitamin A + C",
+    "सुबह 1 कटोरी",
+    "Skin fresh दिखे"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Bhige Badam",
+   "photo": "products/food_almonds.png",
+   "checks": [
+    "Vitamin E",
+    "रात भिगो, सुबह 5",
+    "Dry skin को support"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Dahi",
+   "photo": "products/food_dahi.png",
+   "checks": [
+    "Probiotic + protein",
+    "दोपहर में 1 कटोरी",
+    "Gut को support"
+   ],
+   "pip": 20.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Skin Glow?",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

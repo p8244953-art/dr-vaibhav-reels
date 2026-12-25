@@ -301,6 +301,85 @@
    "topic": "Shaadi makeup kit top 4 (COSMETIC makeup, Shaadi-style after Shaadi reel 21K)",
    "date": "2026-12-24",
    "file": "out/2026-12-24_Shaadi_MakeupKit_Top4.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Lipstick lagate ho? Doctor ke 3 rules (COSMETIC lipstick)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "minimalist_lip_balm_spf30",
+    "lakme_9to5_hya_lipstain_spf15",
+    "lakme_9to5_primer_matte_lipstick"
+   ],
+   "file": "out/2026-12-25_Lipstick_3Rules.mp4",
+   "queued": "2026-12-26T10"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Strong hair protein breakfast: ande, oats, akhrot (HAIR home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "food_eggs",
+    "food_oats",
+    "food_walnuts"
+   ],
+   "file": "out/2026-12-25_HairProtein_Breakfast_Top3.mp4",
+   "queued": "2026-12-26T12"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Combination skin top 4 products (SKIN product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "cetaphil_gentle_skin_cleanser",
+    "minimalist_niacinamide_5_serum",
+    "minimalist_vitamin_b5_moisturizer",
+    "reequil_oilfree_aquagel_spf50"
+   ],
+   "file": "out/2026-12-25_CombinationSkin_Top4_Products.mp4",
+   "queued": "2026-12-26T14"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Office/College daily makeup top 3 (COSMETIC makeup)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "reequil_oilfree_aquagel_spf50",
+    "lakme_sun_expert_spf40_compact",
+    "swissbeauty_biphased_micellar_water"
+   ],
+   "file": "out/2026-12-25_OfficeMakeup_Top3.mp4",
+   "queued": "2026-12-26T16"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Glowing skin foods: papita, bhige badam, dahi (SKIN home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "food_papaya",
+    "food_almonds",
+    "food_dahi"
+   ],
+   "file": "out/2026-12-25_SkinGlow_Breakfast_Top3.mp4",
+   "queued": "2026-12-26T18"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "Boys hair care top 3 products (HAIR product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool",
+   "products": [
+    "bareanatomy_antifrizz_shampoo",
+    "bareanatomy_smoothing_serum",
+    "minimalist_hair_growth_actives_18"
+   ],
+   "file": "out/2026-12-25_BoysHairCare_Top3_Products.mp4",
+   "queued": "2026-12-26T20"
   }
  ]
 }

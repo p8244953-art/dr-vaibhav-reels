@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-25_OfficeMakeup_Top3.mp4",
+ "title1": "Office/College के लिए",
+ "title2": "Daily Makeup Top 3",
+ "products": [
+  {
+   "cat": "Sunscreen (Base)",
+   "photo": "products/reequil_oilfree_aquagel_spf50.png",
+   "checks": [
+    "Makeup से पहले SPF 50",
+    "2 उंगली, 5 min रुको",
+    "Light, oil-free"
+   ],
+   "pip": 22.0
+  },
+  {
+   "cat": "SPF Compact",
+   "photo": "products/lakme_sun_expert_spf40_compact.png",
+   "checks": [
+    "SPF 40 powder compact",
+    "दोपहर में touch-up",
+    "Shine कम, धूप से बचाव"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Remover (रात)",
+   "photo": "products/swissbeauty_biphased_micellar_water.png",
+   "checks": [
+    "Bi-phased micellar",
+    "सोने से पहले हटाओ",
+    "Pores बंद न हों"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Daily Makeup",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}
