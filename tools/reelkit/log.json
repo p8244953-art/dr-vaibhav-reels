@@ -380,6 +380,86 @@
    ],
    "file": "out/2026-12-25_BoysHairCare_Top3_Products.mp4",
    "queued": "2026-12-26T20"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "Sardi mein lipstick - doctor ke 3 picks (COSMETIC lipstick)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool + New Year party hook (Shaadi-style)",
+   "products": [
+    "minimalist_lip_balm_spf30",
+    "lakme_9to5_hya_lipstain_spf15",
+    "lakme_9to5_primer_matte_lipstick"
+   ],
+   "file": "out/2026-12-26_Lipstick_Winter_3Picks.mp4",
+   "queued": "2026-12-27T10"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "Hair fall iron combo: rajma, kaddu beej, amrood (HAIR home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool + New Year party hook (Shaadi-style)",
+   "products": [
+    "food_rajma",
+    "food_pumpkin_seeds",
+    "food_guava"
+   ],
+   "file": "out/2026-12-26_HairFall_IronCombo_Top3.mp4",
+   "queued": "2026-12-27T12"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "New Year party se pehle skin top 4 products (SKIN product, Shaadi-style hook)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool + New Year party hook (Shaadi-style)",
+   "products": [
+    "cetaphil_gentle_skin_cleanser",
+    "minimalist_vitamin_c_10_serum",
+    "minimalist_vitamin_b5_moisturizer",
+    "reequil_oilfree_aquagel_spf50"
+   ],
+   "file": "out/2026-12-26_NewYear_PartySkin_Top4_Products.mp4",
+   "queued": "2026-12-27T14"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "Party makeup pimple-free top 4 steps (COSMETIC makeup)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool + New Year party hook (Shaadi-style)",
+   "products": [
+    "minimalist_vitamin_b5_moisturizer",
+    "lakme_unreal_blur_primer",
+    "lakme_sun_expert_spf40_compact",
+    "swissbeauty_biphased_micellar_water"
+   ],
+   "file": "out/2026-12-26_NewYear_PartyMakeup_Top4.mp4",
+   "queued": "2026-12-27T16"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "Winter dry skin foods: santra, alsi, bhige badam (SKIN home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool + New Year party hook (Shaadi-style)",
+   "products": [
+    "food_oranges",
+    "food_flax_seeds",
+    "food_almonds"
+   ],
+   "file": "out/2026-12-26_WinterDrySkin_Foods_Top3.mp4",
+   "queued": "2026-12-27T18"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "New Year party se pehle silky hair top 3 products (HAIR product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool + New Year party hook (Shaadi-style)",
+   "products": [
+    "bareanatomy_antifrizz_shampoo",
+    "bareanatomy_antifrizz_leavein",
+    "bareanatomy_smoothing_serum"
+   ],
+   "file": "out/2026-12-26_NewYear_PartyHair_Top3_Products.mp4",
+   "queued": "2026-12-27T20"
   }
  ]
 }

@@ -1,0 +1,60 @@
+{
+ "out": "out/2026-12-26_NewYear_PartyMakeup_Top4.mp4",
+ "title1": "Party Makeup, Pimple नहीं",
+ "title2": "Top 4 Steps",
+ "products": [
+  {
+   "cat": "Moisturiser",
+   "photo": "products/minimalist_vitamin_b5_moisturizer.png",
+   "checks": [
+    "Makeup से पहले",
+    "पतली layer, 2 min",
+    "Makeup patchy न हो"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Primer",
+   "photo": "products/lakme_unreal_blur_primer.png",
+   "checks": [
+    "Pores blur दिखें",
+    "मटर जितना",
+    "T-zone पे पहले"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Compact",
+   "photo": "products/lakme_sun_expert_spf40_compact.png",
+   "checks": [
+    "हल्का touch-up",
+    "Puff साफ रखो",
+    "Cake न बने"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Micellar Water",
+   "photo": "products/swissbeauty_biphased_micellar_water.png",
+   "checks": [
+    "Party के बाद ज़रूर",
+    "Cotton 10 sec दबाओ",
+    "रगड़ो मत"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Party Makeup",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

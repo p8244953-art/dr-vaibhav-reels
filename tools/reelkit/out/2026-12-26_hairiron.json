@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-26_HairFall_IronCombo_Top3.mp4",
+ "title1": "Hair Fall में Iron",
+ "title2": "ये 3 साथ खाओ",
+ "products": [
+  {
+   "cat": "Rajma",
+   "photo": "products/food_rajma.png",
+   "checks": [
+    "Iron + protein",
+    "हफ्ते में 2-3 बार",
+    "बालों को protein"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Kaddu ke Beej",
+   "photo": "products/food_pumpkin_seeds.png",
+   "checks": [
+    "Zinc + iron",
+    "रोज़ 1 चम्मच",
+    "Scalp को support"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Amrood",
+   "photo": "products/food_guava.png",
+   "checks": [
+    "Vitamin C",
+    "रोज़ 1 अमरूद",
+    "Iron absorb होने में मदद"
+   ],
+   "pip": 2.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Hair Fall? Iron",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

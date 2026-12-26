@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-26_Lipstick_Winter_3Picks.mp4",
+ "title1": "सर्दी में Lipstick?",
+ "title2": "Doctor के 3 Picks",
+ "products": [
+  {
+   "cat": "Lip Balm SPF 30",
+   "photo": "products/minimalist_lip_balm_spf30.png",
+   "checks": [
+    "सबसे पहले balm",
+    "Lipstick से 5 min पहले",
+    "होंठ फटें नहीं"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Lip Stain",
+   "photo": "products/lakme_9to5_hya_lipstain_spf15.png",
+   "checks": [
+    "Hyaluronic + SPF 15",
+    "दिन में हल्की layer",
+    "सर्दी में comfortable"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Matte Lipstick",
+   "photo": "products/lakme_9to5_primer_matte_lipstick.png",
+   "checks": [
+    "शाम / party के लिए",
+    "Balm के ऊपर 1 coat",
+    "रात को ज़रूर हटाओ"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Winter Lipstick?",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-26_NewYear_PartyHair_Top3_Products.mp4",
+ "title1": "New Year Party से पहले",
+ "title2": "Silky बाल: Top 3",
+ "products": [
+  {
+   "cat": "Shampoo",
+   "photo": "products/bareanatomy_antifrizz_shampoo.png",
+   "checks": [
+    "Anti-frizz, mild",
+    "Party से 1 दिन पहले",
+    "बाल soft"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Leave-in Conditioner",
+   "photo": "products/bareanatomy_antifrizz_leavein.png",
+   "checks": [
+    "गीले बालों के सिरों पे",
+    "धोना नहीं",
+    "Frizz कम"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Hair Serum",
+   "photo": "products/bareanatomy_smoothing_serum.png",
+   "checks": [
+    "2 बूँद सिरों पे",
+    "Styling से पहले",
+    "Shine, tangles कम"
+   ],
+   "pip": 22.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Party Hair",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-26_WinterDrySkin_Foods_Top3.mp4",
+ "title1": "Dry Skin अंदर से",
+ "title2": "खाओ ये 3 चीज़ें",
+ "products": [
+  {
+   "cat": "Santra",
+   "photo": "products/food_oranges.png",
+   "checks": [
+    "Vitamin C",
+    "रोज़ 1 संतरा",
+    "Skin fresh दिखे"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Alsi",
+   "photo": "products/food_flax_seeds.png",
+   "checks": [
+    "Omega-3 fats",
+    "रोज़ 1 चम्मच भुनी",
+    "Dryness में मदद"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Bhige Badam",
+   "photo": "products/food_almonds.png",
+   "checks": [
+    "Vitamin E",
+    "रात भिगो, सुबह 5",
+    "Skin soft रहे"
+   ],
+   "pip": 22.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Dry Skin? खाओ",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}

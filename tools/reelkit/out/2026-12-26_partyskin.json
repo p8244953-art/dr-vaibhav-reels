@@ -1,0 +1,60 @@
+{
+ "out": "out/2026-12-26_NewYear_PartySkin_Top4_Products.mp4",
+ "title1": "New Year Party से पहले",
+ "title2": "Top 4 Products",
+ "products": [
+  {
+   "cat": "Face Wash",
+   "photo": "products/cetaphil_gentle_skin_cleanser.png",
+   "checks": [
+    "Soap-free, gentle",
+    "सुबह-रात",
+    "Skin खिंचे नहीं"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Vitamin C Serum",
+   "photo": "products/minimalist_vitamin_c_10_serum.png",
+   "checks": [
+    "Vitamin C 10%",
+    "सुबह 2-3 बूँद",
+    "Dullness कम दिखे"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Moisturiser",
+   "photo": "products/minimalist_vitamin_b5_moisturizer.png",
+   "checks": [
+    "Vitamin B5",
+    "हल्की layer",
+    "Skin smooth दिखे"
+   ],
+   "pip": 22.0
+  },
+  {
+   "cat": "Sunscreen",
+   "photo": "products/reequil_oilfree_aquagel_spf50.png",
+   "checks": [
+    "SPF 50, oil-free",
+    "हर सुबह 2 उंगली",
+    "Tan से बचाव"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Party Glow",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ }
+}
