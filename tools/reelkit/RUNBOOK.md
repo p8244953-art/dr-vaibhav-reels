@@ -83,3 +83,7 @@ YouTube blocked Zapier uploads ("exceeded the number of videos they may upload" 
 
 ## 10. Music (he asked 24 Dec 19:30-19:40)
 build.py now puts one of 5 OWN songs (made on ElevenLabs, no copyright) under every reel instead of the synth piano: tools/reelkit/assets/music/bw1, bw3, bw4, bw6, bw7, bw8 (romantic pop, Punjabi groove, chill pop + 2nd versions; he approved all 6 on 24 Dec 20:26; bw2 party dance and bw5 wedding were rejected, never use), rotating so two reels in a row never share a song (assets/music/last.txt). He rejected sad / bhajan-like music (assets/music/rejected/, never use). Do not set "music" in configs unless he asks for a specific song.
+
+## 11. 3 reels/day only at 10:15, 12:15, 20:15 IST (he chose 27 Dec 12:37)
+Data 22-25 Dec: 10/12/20 slots got ~3,100-3,400 avg views, 14/16/18 only ~1,700-1,900. Topics: skin "Top N products" best (~3,700 avg), makeup with shaadi/party hook ~2,800, hair home remedy (RECIPE) ~2,350; lipstick (~1,700), hair products (~1,450) and cracked heels (~770) weak, so make those rarely.
+Daily mix now: 10:15 hair home remedy (RECIPE) or skin product; 12:15 skin products Top N; 20:15 skin products Top N (or makeup with occasion hook). YouTube gets the 12:15 and 20:15 reels (YT_HOURS = [12, 20]). Only queue slots 10/12/20; never 14/16/18/19.
