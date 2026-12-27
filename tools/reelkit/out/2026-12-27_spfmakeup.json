@@ -1,0 +1,60 @@
+{
+ "out": "out/2026-12-27_Sunscreen_Makeup_4Steps.mp4",
+ "title1": "Makeup के नीचे Sunscreen?",
+ "title2": "सही Order: 4 Steps",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Moisturiser",
+   "photo": "products/minimalist_vitamin_b5_moisturizer.png",
+   "checks": [
+    "सबसे पहले",
+    "पतली layer",
+    "1-2 min रुको"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Sunscreen",
+   "photo": "products/reequil_oilfree_aquagel_spf50.png",
+   "checks": [
+    "2 उंगली जितना",
+    "Makeup से पहले",
+    "3-5 min सूखने दो"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Primer",
+   "photo": "products/lakme_unreal_blur_primer.png",
+   "checks": [
+    "मटर जितना",
+    "T-zone पर",
+    "Makeup देर तक टिके"
+   ],
+   "pip": 22.0
+  },
+  {
+   "cat": "Compact SPF 40",
+   "photo": "products/lakme_sun_expert_spf40_compact.png",
+   "checks": [
+    "हल्का press करो",
+    "दोपहर touch-up",
+    "Sunscreen की जगह नहीं"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Sunscreen + Makeup"
+}

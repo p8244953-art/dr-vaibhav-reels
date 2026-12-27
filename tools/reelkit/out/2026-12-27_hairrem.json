@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-27_DryHair_Omega_Top3.mp4",
+ "title1": "Dry बाल अंदर से",
+ "title2": "खाओ ये 3 चीज़ें",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Akhrot",
+   "photo": "products/food_walnuts.png",
+   "checks": [
+    "Omega-3",
+    "रोज़ 2 अखरोट",
+    "बालों में नमी"
+   ],
+   "pip": 5.5
+  },
+  {
+   "cat": "Alsi",
+   "photo": "products/food_flax_seeds.png",
+   "checks": [
+    "Omega-3 + fibre",
+    "रोज़ 1 चम्मच भुनी",
+    "Dry scalp को support"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Bhige Badam",
+   "photo": "products/food_almonds.png",
+   "checks": [
+    "Vitamin E",
+    "रात को 5 भिगोओ",
+    "बालों में shine"
+   ],
+   "pip": 2.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Dry Hair Food"
+}

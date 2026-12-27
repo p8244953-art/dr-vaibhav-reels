@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-27_Lipstick_Remove_3Steps.mp4",
+ "title1": "Lipstick लगाकर सोते हो?",
+ "title2": "Doctor के 3 Steps",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Micellar Water",
+   "photo": "products/swissbeauty_biphased_micellar_water.png",
+   "checks": [
+    "Cotton 10 sec दबाओ",
+    "फिर हल्के से पोंछो",
+    "रगड़ो मत"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Lip Balm",
+   "photo": "products/minimalist_lip_balm_spf30.png",
+   "checks": [
+    "रात को पतली layer",
+    "होंठ soft रहें",
+    "सुबह भी पहले balm"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Lip Stain",
+   "photo": "products/lakme_9to5_hya_lipstain_spf15.png",
+   "checks": [
+    "अगले दिन हल्का tint",
+    "Hyaluronic + SPF 15",
+    "रोज़ matte की जगह"
+   ],
+   "pip": 22.0
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Lipstick Rule"
+}

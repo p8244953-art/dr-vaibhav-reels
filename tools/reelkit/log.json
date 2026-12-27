@@ -460,6 +460,85 @@
    ],
    "file": "out/2026-12-26_NewYear_PartyHair_Top3_Products.mp4",
    "queued": "2026-12-27T20"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Skin repair protein foods: ande, rajma, dahi (SKIN home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool, existing real product photos",
+   "products": [
+    "food_eggs",
+    "food_rajma",
+    "food_dahi"
+   ],
+   "file": "out/2026-12-27_SkinRepair_Protein_Top3.mp4",
+   "queued": "2026-12-28T10"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Lipstick lagakar mat so - remove ke 3 steps (COSMETIC lipstick)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool, existing real product photos",
+   "products": [
+    "swissbeauty_biphased_micellar_water",
+    "minimalist_lip_balm_spf30",
+    "lakme_9to5_hya_lipstain_spf15"
+   ],
+   "file": "out/2026-12-27_Lipstick_Remove_3Steps.mp4",
+   "queued": "2026-12-28T12"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Open pores top 3 products (SKIN product, wedding-season hook)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool, existing real product photos",
+   "products": [
+    "minimalist_salicylic_lha_cleanser",
+    "minimalist_niacinamide_5_serum",
+    "reequil_oilfree_aquagel_spf50"
+   ],
+   "file": "out/2026-12-27_OpenPores_Top3_Products.mp4",
+   "queued": "2026-12-28T14"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Dry hair foods: akhrot, alsi, bhige badam (HAIR home remedy)",
+   "keyword": "RECIPE",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool, existing real product photos",
+   "products": [
+    "food_walnuts",
+    "food_flax_seeds",
+    "food_almonds"
+   ],
+   "file": "out/2026-12-27_DryHair_Omega_Top3.mp4",
+   "queued": "2026-12-28T16"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Makeup ke neeche sunscreen - sahi order 4 steps (COSMETIC makeup)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool, existing real product photos",
+   "products": [
+    "minimalist_vitamin_b5_moisturizer",
+    "reequil_oilfree_aquagel_spf50",
+    "lakme_unreal_blur_primer",
+    "lakme_sun_expert_spf40_compact"
+   ],
+   "file": "out/2026-12-27_Sunscreen_Makeup_4Steps.mp4",
+   "queued": "2026-12-28T18"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Sardi mein hair wash ka sahi tarika - 3 steps (HAIR product)",
+   "keyword": "LINK",
+   "inspired_by": "trending check nahi ho paya (cloud mode, no Chrome; WebSearch showed no verified 500K+ view count) - seasonal topic pool, existing real product photos",
+   "products": [
+    "bareanatomy_antifrizz_shampoo",
+    "bareanatomy_antidandruff_conditioner",
+    "bareanatomy_smoothing_serum"
+   ],
+   "file": "out/2026-12-27_HairWash_3Steps.mp4",
+   "queued": "2026-12-28T20"
   }
  ]
 }

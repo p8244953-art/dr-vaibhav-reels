@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-27_HairWash_3Steps.mp4",
+ "title1": "सर्दी में Hair Wash",
+ "title2": "सही तरीका: 3 Steps",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Shampoo",
+   "photo": "products/bareanatomy_antifrizz_shampoo.png",
+   "checks": [
+    "गुनगुना पानी, गरम नहीं",
+    "सिर्फ scalp पर",
+    "हफ्ते में 2-3 बार"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Conditioner",
+   "photo": "products/bareanatomy_antidandruff_conditioner.png",
+   "checks": [
+    "सिर्फ लंबाई पर",
+    "2-3 min बाद धो लो",
+    "Dandruff हो तो ये वाला"
+   ],
+   "pip": 20.5
+  },
+  {
+   "cat": "Hair Serum",
+   "photo": "products/bareanatomy_smoothing_serum.png",
+   "checks": [
+    "Damp बालों पर",
+    "2-3 बूँद ends पर",
+    "Frizz कम दिखे"
+   ],
+   "pip": 17.2
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Hair Wash Rule"
+}

@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-27_SkinRepair_Protein_Top3.mp4",
+ "title1": "Skin Repair के लिए",
+ "title2": "रोज़ खाओ ये 3",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Ande",
+   "photo": "products/food_eggs.png",
+   "checks": [
+    "Protein + biotin",
+    "रोज़ 1-2 उबले",
+    "Skin repair में मदद"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Rajma",
+   "photo": "products/food_rajma.png",
+   "checks": [
+    "Protein + zinc",
+    "हफ्ते में 2-3 बार",
+    "Skin healthy रहे"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Dahi",
+   "photo": "products/food_dahi.png",
+   "checks": [
+    "Probiotic + protein",
+    "रोज़ 1 कटोरी",
+    "Gut अच्छा, skin अच्छी"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "पूरी जानकारी चाहिए?",
+  "keyword": "RECIPE",
+  "heading": "bottom"
+ },
+ "thumb_text": "Skin Repair Food"
+}

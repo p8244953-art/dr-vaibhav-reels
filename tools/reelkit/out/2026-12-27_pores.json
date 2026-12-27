@@ -1,0 +1,50 @@
+{
+ "out": "out/2026-12-27_OpenPores_Top3_Products.mp4",
+ "title1": "Open Pores के लिए",
+ "title2": "Top 3 Products",
+ "intro": {
+  "ss": 9.4,
+  "dur": 3.0,
+  "heading": "top"
+ },
+ "products": [
+  {
+   "cat": "Face Wash",
+   "photo": "products/minimalist_salicylic_lha_cleanser.png",
+   "checks": [
+    "Salicylic 2% + LHA",
+    "रात को 1 बार",
+    "Pores साफ़ रहें"
+   ],
+   "pip": 2.0
+  },
+  {
+   "cat": "Niacinamide Serum",
+   "photo": "products/minimalist_niacinamide_5_serum.png",
+   "checks": [
+    "Niacinamide 5%",
+    "सुबह 2-3 बूँद",
+    "Pores कम दिखें"
+   ],
+   "pip": 17.2
+  },
+  {
+   "cat": "Sunscreen",
+   "photo": "products/reequil_oilfree_aquagel_spf50.png",
+   "checks": [
+    "SPF 50, oil-free",
+    "हर सुबह 2 उंगली",
+    "Skin oily न लगे"
+   ],
+   "pip": 5.5
+  }
+ ],
+ "cta": {
+  "ss": 13.4,
+  "dur": 2.8,
+  "line": "Products के Link चाहिए?",
+  "keyword": "LINK",
+  "heading": "bottom"
+ },
+ "thumb_text": "Open Pores?"
+}
