@@ -39,6 +39,9 @@ def bigcard(l1,l2=None):
     else: d.text((490,hh//2-10),l1,font=fitf(l1,92,880),fill=YEL+(255,),anchor='mm')
     return im.resize((int(im.width*0.85),int(im.height*0.85)),Image.LANCZOS)
 def cta_card(kw):
+    if isinstance(kw,list):  # share/follow card: [small line, big line]
+        im=Image.new('RGBA',(900,260),(0,0,0,0)); sh=Image.new('RGBA',im.size,(0,0,0,0)); ImageDraw.Draw(sh).rounded_rectangle((20,30,880,250),40,fill=(0,0,0,120)); im=Image.alpha_composite(im,sh.filter(ImageFilter.GaussianBlur(12)))
+        d=ImageDraw.Draw(im); d.rounded_rectangle((20,20,880,240),40,fill=YEL+(255,)); d.text((450,78),kw[0],font=fitf(kw[0],56,820),fill=(18,18,22,255),anchor='mm'); d.text((450,170),kw[1],font=fitf(kw[1],92,820),fill=(18,18,22,255),anchor='mm'); return im
     im=Image.new('RGBA',(900,260),(0,0,0,0)); sh=Image.new('RGBA',im.size,(0,0,0,0)); ImageDraw.Draw(sh).rounded_rectangle((20,30,880,250),40,fill=(0,0,0,120)); im=Image.alpha_composite(im,sh.filter(ImageFilter.GaussianBlur(12)))
     d=ImageDraw.Draw(im); d.rounded_rectangle((20,20,880,240),40,fill=YEL+(255,)); d.text((450,82),'Comment करो',font=F(64),fill=(18,18,22,255),anchor='mm'); d.text((450,175),f'"{kw}"',font=fitf(f'"{kw}"',100,820),fill=(18,18,22,255),anchor='mm'); return im
 def clip(src,ss,dur,speed=1.0,w=W,h=H):
@@ -138,7 +141,7 @@ names=[os.path.basename(x) for x in SONGS]; i=(names.index(lastn)+1)%len(SONGS) 
 song=SONGS[i]; open(lastf,'w').write(names[i])
 subprocess.run(['ffmpeg','-v','error','-y','-stream_loop','-1','-i',song,'-t',f'{D:.3f}','-af',f'afade=t=in:d=0.3,afade=t=out:st={max(D-1.5,0):.3f}:d=1.5','-ar','48000','-ac','2',os.path.join(d,'piano.wav')],check=True)
 tick_wav(cuts+[TOT],D,os.path.join(d,'tick.wav'))
-subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-i',P(C['vo']),'-filter_complex','[3:a]aresample=48000,apad,loudnorm=I=-15:TP=-1.5[v];[1:a]volume=0.05[m];[2:a]volume=0.15[t];[v][m][t]amix=inputs=3:normalize=0:duration=shortest,alimiter=limit=0.9[a]','-map','0:v','-map','[a]','-t',f'{D:.3f}','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-i',P(C['vo']),'-filter_complex','[3:a]aresample=48000,highpass=f=120,lowpass=f=12000,afftdn=nr=30:nf=-45:tn=1,agate=threshold=0.02:ratio=10:range=0.03:attack=3:release=150,loudnorm=I=-15:TP=-1.5:linear=true,apad[v];[1:a]volume=0.05[m];[2:a]volume=0.15[t];[v][m][t]amix=inputs=3:normalize=0:duration=shortest,alimiter=limit=0.9[a]','-map','0:v','-map','[a]','-t',f'{D:.3f}','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
 os.remove(tmp)
 small=out_path[:-4]+'_3MB.mp4'; vb=int(2.75*8*1024*1024/D/1000-96)
 subprocess.run(['ffmpeg','-v','error','-y','-i',out_path,'-c:v','libx264','-preset','slow','-b:v',f'{vb}k','-pass','1','-passlogfile',small+'.log','-an','-f','null','/dev/null'],check=True)
