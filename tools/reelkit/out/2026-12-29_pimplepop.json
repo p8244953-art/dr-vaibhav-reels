@@ -1,0 +1,119 @@
+{
+ "out": "out/2026-12-29_PimplePhodna_VoiceOver.mp4",
+ "heading": "Pimple फोड़ने से क्या होता है?",
+ "vo": "assets/vo_2026-12-29_pimplepop.wav",
+ "segs": [
+  {
+   "src": "/home/claude/pimple/clips/5588091.mp4",
+   "ss": 0.0,
+   "dur": 2.5,
+   "speed": 0.65,
+   "zoom": 0.12,
+   "big": [
+    "Pimple फोड़ते हो?",
+    "रुको, पहले ये सुनो"
+   ],
+   "pip": 0.5
+  },
+  {
+   "src": "/home/claude/pimple/clips/6278848.mp4",
+   "ss": 2.0,
+   "dur": 4.4,
+   "cap": [
+    [
+     0.15,
+     "Pus + bacteria और गहरे"
+    ],
+    [
+     2.2,
+     "Skin के अंदर फैलते हैं"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/pimple/clips/7477550.mp4",
+   "ss": 1.0,
+   "dur": 3.55,
+   "cap": [
+    [
+     0.15,
+     "सूजन बढ़ती है"
+    ],
+    [
+     1.7,
+     "आस-पास नए दाने"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/pimple/clips/6278878.mp4",
+   "ss": 1.0,
+   "dur": 5.45,
+   "cap": [
+    [
+     0.15,
+     "सबसे बड़ा नुकसान"
+    ],
+    [
+     1.6,
+     "काला दाग / गड्ढे वाला निशान"
+    ],
+    [
+     3.8,
+     "महीनों तक रह सकता है"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/pimple/clips/7597957.mp4",
+   "ss": 1.0,
+   "dur": 4.45,
+   "cap": [
+    [
+     0.15,
+     "तो क्या करें?"
+    ],
+    [
+     1.1,
+     "हाथ मत लगाओ"
+    ],
+    [
+     2.3,
+     "दिन में 2 बार हल्का face wash"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/pimple/clips/6278873.mp4",
+   "ss": 0.0,
+   "dur": 3.85,
+   "cap": [
+    [
+     0.15,
+     "बड़ा या दर्द वाला दाना?"
+    ],
+    [
+     1.9,
+     "खुद मत छेड़ो, doctor को दिखाओ"
+    ]
+   ],
+   "pip": 17.0
+  },
+  {
+   "src": "/home/claude/pimple/clips/7191199.mp4",
+   "ss": 3.0,
+   "dur": 3.4,
+   "cap": "पूरी Pimple Care Routine चाहिए?",
+   "cta": "TIPS",
+   "pip": 13.4
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/pimple/clips/5588091.mp4",
+  "ss": 0.8,
+  "l1": "Pimple फोड़ते हो?",
+  "l2": "ये नुकसान जान लो"
+ }
+}

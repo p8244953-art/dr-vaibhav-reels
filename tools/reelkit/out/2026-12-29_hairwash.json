@@ -1,0 +1,125 @@
+{
+ "out": "out/2026-12-29_RozBaalDhona_VoiceOver.mp4",
+ "heading": "रोज़ बाल धोना: सही या गलत?",
+ "vo": "assets/vo_2026-12-29_hairwash.wav",
+ "segs": [
+  {
+   "src": "/home/claude/wash/clips/5240831.mp4",
+   "ss": 1.0,
+   "dur": 2.8,
+   "zoom": 0.12,
+   "big": [
+    "रोज़ बाल धोते हो?",
+    "क्या इससे बाल झड़ते हैं?"
+   ],
+   "pip": 0.5
+  },
+  {
+   "src": "/home/claude/wash/clips/7451421.mp4",
+   "ss": 5.0,
+   "dur": 3.8,
+   "cap": [
+    [
+     0.1,
+     "रोज़ धोने से बाल नहीं झड़ते"
+    ],
+    [
+     2.0,
+     "गलत तरीका नुकसान करता है"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/wash/clips/4178354.mp4",
+   "ss": 3.0,
+   "dur": 3.5,
+   "cap": [
+    [
+     0.1,
+     "Oily scalp / रोज़ पसीना?"
+    ],
+    [
+     2.4,
+     "रोज़ धो सकते हो"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/wash/clips/6662977.mp4",
+   "ss": 2.0,
+   "dur": 2.95,
+   "cap": [
+    [
+     0.1,
+     "Dry scalp?"
+    ],
+    [
+     1.1,
+     "हफ्ते में 2-3 बार काफी"
+    ]
+   ],
+   "pip": 6.0
+  },
+  {
+   "src": "/home/claude/wash/clips/7424083.mp4",
+   "ss": 1.0,
+   "dur": 3.05,
+   "cap": [
+    [
+     0.1,
+     "गुनगुना पानी"
+    ],
+    [
+     1.2,
+     "Shampoo सिर्फ scalp पर"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/wash/clips/6664280.mp4",
+   "ss": 12.0,
+   "dur": 2.8,
+   "cap": [
+    [
+     0.1,
+     "Conditioner सिर्फ लंबाई पर"
+    ],
+    [
+     1.7,
+     "जड़ों पर नहीं"
+    ]
+   ],
+   "pip": 17.0
+  },
+  {
+   "src": "/home/claude/wash/clips/7383839.mp4",
+   "ss": 1.0,
+   "dur": 3.55,
+   "cap": [
+    [
+     0.1,
+     "तौलिये से रगड़ो मत"
+    ],
+    [
+     1.8,
+     "हल्के से दबाकर सुखाओ"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/wash/clips/8467529.mp4",
+   "ss": 5.0,
+   "dur": 3.55,
+   "cap": "अपने scalp के हिसाब से routine?",
+   "cta": "HAIR",
+   "pip": 13.4
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/wash/clips/5240831.mp4",
+  "ss": 2.0,
+  "l1": "रोज़ बाल धोते हो?",
+  "l2": "सच जान लो"
+ }
+}

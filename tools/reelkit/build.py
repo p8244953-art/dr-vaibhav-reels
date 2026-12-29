@@ -88,11 +88,13 @@ def tick_wav(cuts,dur,path):
     for c in cuts:
         i=int(c*SR); e=min(i+len(tk),N); s[i:e]+=tk[:e-i]
     st=np.stack([s,s],1); w=wave.open(path,'w'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((st/ max(1,np.abs(st).max())*0.8*32767).astype(np.int16).tobytes()); w.close()
-I=C['intro']; PR=C['products']; CT=C['cta']; SD=2.6; NS=len(PR)
-TOT=I['dur']+SD*NS+CT['dur']; cuts=[I['dur']+SD*i for i in range(NS+1)]
+I=C['intro']; PR=C['products']; CT=C['cta']; NS=len(PR)
+SDS=[float(p.get('dur',2.6)) for p in PR]  # per-slide duration (voice-over reels set it from the narration)
+ST=[I['dur']+sum(SDS[:i]) for i in range(NS+1)]; SD=max(SDS); PEND=ST[-1]
+TOT=PEND+CT['dur']; cuts=ST[:]
 tc=title_card(C['title1'],C['title2']); c1=pill(CT['line'],F(FB,60),(255,255,255,255),(18,18,22,235)); c2=cta_card(CT['keyword'])
 def ypos(where,h): return 200 if where=='top' else 1300  # top kept below Instagram's 'Reels / Friends' bar (he asked 22 Dec)
-intro=rawclip(I['ss'],I['dur']); cta=rawclip(CT['ss'],CT['dur']); slides=[slide(i+1,p) for i,p in enumerate(PR)]; pipc=[rawclip(p.get('pip',2.0+i*3.5),SD) for i,p in enumerate(PR)]
+intro=rawclip(I['ss'],I['dur']); cta=rawclip(CT['ss'],CT['dur']); slides=[slide(i+1,p) for i,p in enumerate(PR)]; pipc=[rawclip(p.get('pip',2.0+i*3.5),min(SDS[i],3.8)) for i,p in enumerate(PR)]
 out_path=P(C['out']); tmp=out_path+'.video.mp4'
 enc=None if STILLS else subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','24000/1001','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',tmp],stdin=subprocess.PIPE)
 for n in range(int(TOT*FPS)):
@@ -101,12 +103,12 @@ for n in range(int(TOT*FPS)):
     if t<I['dur']:
         hy=ypos(I.get('heading','top'),tc.height); hdy=1720 if I.get('heading','top')=='top' else 110
         im=anim(Image.fromarray(intro[min(n,len(intro)-1)]).convert('RGBA'),[(tc,W//2-tc.width//2,hy,0.2,'pop'),(HANDLE,W//2-HANDLE.width//2,hdy,0,'fade')],t)
-    elif t<I['dur']+SD*NS:
-        k=min(int((t-I['dur'])/SD),NS-1); tt=t-I['dur']-k*SD; base,L=slides[k]; im=anim(base.copy(),L,tt)
-        pc=pipc[k]; pf=pip(pc[min(int(tt*FPS),len(pc)-1)]); a=ease((tt-0.6)/0.3)
+    elif t<PEND:
+        k=max(i for i in range(NS) if ST[i]<=t); tt=t-ST[k]; base,L=slides[k]; im=anim(base.copy(),L,tt)
+        pc=pipc[k]; pf=pip(pc[int(tt*FPS)%len(pc)]); a=ease((tt-0.6)/0.3)
         if a>0: im.alpha_composite(pf,(W-pf.width-30,1000))
     else:
-        tt=t-I['dur']-SD*NS; bot=CT.get('heading','bottom')=='bottom'
+        tt=t-PEND; bot=CT.get('heading','bottom')=='bottom'
         y1,y2,hdy=(1260,1420,110) if bot else (200,360,1720)
         im=anim(Image.fromarray(cta[min(int(tt*FPS),len(cta)-1)]).convert('RGBA'),[(HANDLE,W//2-HANDLE.width//2,hdy,0,'fade'),(c1,W//2-c1.width//2,y1,0.1,'up'),(c2,W//2-c2.width//2,y2,0.4,'pop')],tt)
     out=np.array(im.convert('RGB')); dl=min(abs(t-c) for c in cuts)
@@ -138,7 +140,11 @@ if song:
 else:
     subprocess.run(['python3',P('piano.py'),f'{D:.3f}'],cwd=d,check=True)
 tick_wav(cuts+[TOT],D,os.path.join(d,'tick.wav'))
-subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-filter_complex','[1:a]volume=0.8[m];[2:a]volume=0.3[t];[m][t]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5[a]','-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
+VO=C.get('vo')  # his own voice (ElevenLabs clone "Vaibhav voice"), 29 Dec: wav aligned to t=0
+if VO:
+    subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-i',P(VO),'-filter_complex','[3:a]aresample=48000,apad,loudnorm=I=-15:TP=-1.5[v];[1:a]volume=0.16[m];[2:a]volume=0.15[t];[v][m][t]amix=inputs=3:normalize=0:duration=shortest,alimiter=limit=0.9[a]','-map','0:v','-map','[a]','-t',f'{D:.3f}','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
+else:
+    subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-filter_complex','[1:a]volume=0.8[m];[2:a]volume=0.3[t];[m][t]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5[a]','-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
 os.remove(tmp)
 # also a <3 MB copy (he asked 21 Dec): 2-pass x264 to ~2.75 MB
 small=out_path[:-4]+'_3MB.mp4'; vb=int(2.75*8*1024*1024/D/1000-96)

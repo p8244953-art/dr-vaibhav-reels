@@ -1,0 +1,15 @@
+{
+ "out": "out/2026-12-30_HairDye_Allergy_VoiceOver.mp4",
+ "heading": "Hair Dye से Allergy",
+ "vo": "assets/vo_2026-12-30_hairdye.wav",
+ "segs": [
+  {"src": "/home/claude/dye/clips/3996898.mp4", "ss": 2.0, "dur": 4.35, "zoom": 0.12, "big": ["बाल रंगने के बाद खुजली?", "ये allergy हो सकती है"], "pip": 0.5},
+  {"src": "/home/claude/dye/clips/8467539.mp4", "ss": 1.0, "dur": 5.7, "cap": [[0.15, "ज़्यादातर hair dye में PPD"], [2.8, "इसी से कई लोगों को allergy"]], "pip": 2.0},
+  {"src": "/home/claude/dye/clips/7924517.mp4", "ss": 0.0, "dur": 5.35, "cap": [[0.15, "निशानी पहचानो"], [1.4, "खुजली, लाली या सूजन"], [3.2, "सिर, माथे या कान के पास"]]},
+  {"src": "/home/claude/dye/clips/8467540.mp4", "ss": 2.0, "dur": 4.5, "cap": [[0.15, "Herbal / काली मेहंदी?"], [2.0, "उसमें भी PPD हो सकता है"]], "pip": 6.0},
+  {"src": "/home/claude/dye/clips/3996898.mp4", "ss": 14.0, "dur": 5.8, "cap": [[0.15, "बचाव: Patch Test"], [1.6, "हर बार, 48 घंटे पहले"], [3.6, "कान के पीछे थोड़ा लगाओ"]]},
+  {"src": "/home/claude/dye/clips/7924956.mp4", "ss": 3.0, "dur": 3.9, "cap": [[0.15, "चेहरा या आँखें सूजें?"], [1.7, "तुरंत doctor को दिखाओ"]], "pip": 17.0},
+  {"src": "/home/claude/dye/clips/8467540.mp4", "ss": 9.0, "dur": 3.1, "cap": "Patch Test का सही तरीका चाहिए?", "cta": "DYE", "pip": 13.4}
+ ],
+ "thumb": {"src": "/home/claude/dye/clips/3996898.mp4", "ss": 3.0, "l1": "Hair Dye से Allergy?", "l2": "ये निशानी पहचानो"}
+}

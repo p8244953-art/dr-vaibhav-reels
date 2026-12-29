@@ -91,3 +91,12 @@ Daily mix now: 10:15 hair home remedy (RECIPE) or skin product; 12:15 skin produ
 
 ## 12. 1 reel/day + story (28 Dec 2026)
 He asked "ab daily 1 hi reel dalna and wo story pe bhi lagana". From 29 Dec only one slot: 10:15 IST (T10). The Zapier workflow posts IG reel, FB, YouTube, and the same video as an IG story. Queue only T10 slots.
+
+## 13. Voice-over reels, 2/day at 12:00 + 19:00 (29 Dec 2026)
+He asked: "ab ak reel 12 pm and ak reel 7 pm pe dalna hai daily iss tarah ki, old vali band kr de". Only voice-over B-roll reels now; old product reels paused (queue_old_products_paused.json).
+- Topic: viral India-wide (Hindi). Research Instagram reels of skin/hair doctors (big + Gujarati small creators), pick topics far above the creator's median views. Not product lists.
+- Voice: his ElevenLabs clone "Vaibhav voice" (voice_id aCZs9kcM0QUhu7FFQqAY), model eleven_multilingual_v2, 1 take, then ffmpeg atempo=1.12 (he said take A was slightly slow). ~25-32 s, Devanagari Hindi with English words, hook question first, CTA "Comment करो <WORD>".
+- Timing: transcribe the speech node with creative_transcribe_audio (free) for word times, divide by 1.12, cut segments at sentence starts.
+- Visuals: real Pexels clips full screen (find via Chrome on pexels.com search, mp4 from videos.pexels.com). Eye-catching hook clip with zoom. His raw clip NEVER full screen (no lip-sync): small box bottom-right ("pip") in hook + every other segment + CTA.
+- Build: python3 tools/reelkit/broll.py <config.json> [stills...] (see 2026-12-30_hairdye.json). Check stills, then full render.
+- Queue slots T12 and T19 with "yt": true; dms.json entry with keyword + DM (no products unless asked).
