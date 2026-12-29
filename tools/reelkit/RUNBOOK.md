@@ -87,3 +87,7 @@ build.py now puts one of 5 OWN songs (made on ElevenLabs, no copyright) under ev
 ## 11. 3 reels/day only at 10:15, 12:15, 20:15 IST (he chose 27 Dec 12:37)
 Data 22-25 Dec: 10/12/20 slots got ~3,100-3,400 avg views, 14/16/18 only ~1,700-1,900. Topics: skin "Top N products" best (~3,700 avg), makeup with shaadi/party hook ~2,800, hair home remedy (RECIPE) ~2,350; lipstick (~1,700), hair products (~1,450) and cracked heels (~770) weak, so make those rarely.
 Daily mix now: 10:15 hair home remedy (RECIPE) or skin product; 12:15 skin products Top N; 20:15 skin products Top N (or makeup with occasion hook). YouTube gets the 12:15 and 20:15 reels (YT_HOURS = [12, 20]). Only queue slots 10/12/20; never 14/16/18/19.
+
+
+## 12. 1 reel/day + story (28 Dec 2026)
+He asked "ab daily 1 hi reel dalna and wo story pe bhi lagana". From 29 Dec only one slot: 10:15 IST (T10). The Zapier workflow posts IG reel, FB, YouTube, and the same video as an IG story. Queue only T10 slots.
