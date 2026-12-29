@@ -1,0 +1,119 @@
+{
+ "out": "out/trial/Trial_FaceWash_5Galtiyan.mp4",
+ "heading": "Face Wash की 5 गलतियाँ",
+ "vo": "assets/vo_t5_wash.wav",
+ "segs": [
+  {
+   "src": "/home/claude/t5/clips/7593911.mp4",
+   "ss": 0.0,
+   "dur": 3.85,
+   "cap": [
+    [
+     2.1,
+     "कहीं ये 5 गलतियाँ तो नहीं?"
+    ]
+   ],
+   "pip": 0.5,
+   "zoom": 0.12,
+   "big": [
+    "दिन में कितनी बार",
+    "face wash करते हो?"
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7597957.mp4",
+   "ss": 0.5,
+   "dur": 4.0,
+   "cap": [
+    [
+     0.1,
+     "1. दिन में 4-5 बार धोना"
+    ],
+    [
+     2.7,
+     "2 बार काफ़ी है"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/t5/clips/8563625.mp4",
+   "ss": 2.0,
+   "dur": 2.05,
+   "cap": [
+    [
+     0.1,
+     "2. बहुत गरम पानी"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/5927789.mp4",
+   "ss": 3.0,
+   "dur": 3.75,
+   "cap": [
+    [
+     0.1,
+     "3. ज़ोर से रगड़ना"
+    ],
+    [
+     2.1,
+     "और रोज़ scrub करना"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7593989.mp4",
+   "ss": 1.0,
+   "dur": 3.9,
+   "cap": [
+    [
+     0.1,
+     "4. Towel से रगड़ कर पोंछना"
+    ],
+    [
+     2.35,
+     "हल्के से थपथपाओ"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/t5/clips/8996171.mp4",
+   "ss": 0.5,
+   "dur": 3.05,
+   "cap": [
+    [
+     0.1,
+     "5. धोने के बाद moisturizer नहीं"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6000606.mp4",
+   "ss": 1.0,
+   "dur": 4.2,
+   "cap": [
+    [
+     0.1,
+     "जो दिन भर मुँह धोता रहता है"
+    ],
+    [
+     3.0,
+     "Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/t5/clips/7593911.mp4",
+  "ss": 3.0,
+  "l1": "Face Wash की",
+  "l2": "5 गलतियाँ"
+ }
+}

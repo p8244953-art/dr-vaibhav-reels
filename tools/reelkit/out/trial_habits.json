@@ -1,0 +1,116 @@
+{
+ "out": "out/trial/Trial_Skin_5Aadatein.mp4",
+ "heading": "अच्छी Skin की 5 आदतें",
+ "vo": "assets/vo_t5_habits.wav",
+ "segs": [
+  {
+   "src": "/home/claude/t5/clips/10198572.mp4",
+   "ss": 1.0,
+   "dur": 3.4,
+   "pip": 0.5,
+   "zoom": 0.1,
+   "big": [
+    "अच्छी skin चाहिए?",
+    "ये 5 आदतें शुरू करो"
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/9441278.mp4",
+   "ss": 2.0,
+   "dur": 3.35,
+   "cap": [
+    [
+     0.1,
+     "1. Makeup हटाए बिना मत सोना"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7467138.mp4",
+   "ss": 0.5,
+   "dur": 3.0,
+   "cap": [
+    [
+     0.1,
+     "2. रोज़ sunscreen, घर में भी"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/t5/clips/17041569.mp4",
+   "ss": 1.0,
+   "dur": 3.8,
+   "cap": [
+    [
+     0.1,
+     "3. तकिये का cover हर हफ्ते बदलो"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/8946986.mp4",
+   "ss": 2.0,
+   "dur": 4.2,
+   "cap": [
+    [
+     0.1,
+     "4. Phone screen साफ़ रखो"
+    ],
+    [
+     1.9,
+     "वो रोज़ गाल को छूता है"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/t5/clips/9035661.mp4",
+   "ss": 1.0,
+   "dur": 1.55,
+   "cap": [
+    [
+     0.1,
+     "5. पूरी नींद लो"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7117441.mp4",
+   "ss": 3.0,
+   "dur": 1.6,
+   "cap": [
+    [
+     0.05,
+     "और पानी पीते रहो"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6000606.mp4",
+   "ss": 1.0,
+   "dur": 3.46,
+   "cap": [
+    [
+     0.1,
+     "अपने दोस्त को भेजो"
+    ],
+    [
+     1.5,
+     "ऐसे tips के लिए Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/t5/clips/10198572.mp4",
+  "ss": 3.0,
+  "l1": "अच्छी Skin की",
+  "l2": "5 आदतें"
+ }
+}

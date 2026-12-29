@@ -1,0 +1,124 @@
+{
+ "out": "out/trial/Trial_PimpleNishan_DaagYaGaddha.mp4",
+ "heading": "Pimple के निशान: दाग या गड्ढा?",
+ "vo": "assets/vo_t5_scars.wav",
+ "segs": [
+  {
+   "src": "/home/claude/t5/clips/7477535.mp4",
+   "ss": 0.5,
+   "dur": 4.45,
+   "cap": [
+    [
+     1.85,
+     "पहले ये समझो"
+    ]
+   ],
+   "pip": 0.5,
+   "zoom": 0.12,
+   "big": [
+    "Pimple के निशान?",
+    "दाग या गड्ढा?"
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7477545.mp4",
+   "ss": 0.5,
+   "dur": 3.4,
+   "cap": [
+    [
+     0.1,
+     "काले / भूरे दाग = flat"
+    ],
+    [
+     2.1,
+     "ये skin का रंग है"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7467138.mp4",
+   "ss": 0.5,
+   "dur": 3.6,
+   "cap": [
+    [
+     0.1,
+     "धूप से बचाओ, sunscreen लगाओ"
+    ],
+    [
+     1.9,
+     "समय के साथ हल्के होते हैं"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/pimple/clips/6278878.mp4",
+   "ss": 1.0,
+   "dur": 4.3,
+   "cap": [
+    [
+     0.1,
+     "गड्ढे = skin अंदर दबी"
+    ],
+    [
+     2.95,
+     "ये cream से नहीं भरते"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6925816.mp4",
+   "ss": 3.0,
+   "dur": 1.6,
+   "cap": [
+    [
+     0.1,
+     "इनके लिए doctor को दिखाओ"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/pimple/clips/5588091.mp4",
+   "ss": 0.0,
+   "dur": 3.1,
+   "cap": [
+    [
+     0.05,
+     "Pimple फोड़ना बंद करो"
+    ],
+    [
+     1.7,
+     "निशान वहीं से शुरू होते हैं"
+    ]
+   ],
+   "pip": 5.0,
+   "speed": 0.5
+  },
+  {
+   "src": "/home/claude/t5/clips/6000606.mp4",
+   "ss": 1.0,
+   "dur": 3.31,
+   "cap": [
+    [
+     0.1,
+     "जिसे pimple के निशान हैं"
+    ],
+    [
+     2.3,
+     "Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/t5/clips/7477535.mp4",
+  "ss": 1.0,
+  "l1": "Pimple के निशान",
+  "l2": "दाग या गड्ढा?"
+ }
+}

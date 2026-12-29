@@ -1,0 +1,119 @@
+{
+ "out": "out/trial/Trial_RiceWater_SachYaMyth.mp4",
+ "heading": "Rice Water: सच या Myth?",
+ "vo": "assets/vo_t5_rice.wav",
+ "segs": [
+  {
+   "src": "/home/claude/t5/clips/8107930.mp4",
+   "ss": 1.0,
+   "dur": 3.6,
+   "cap": [
+    [
+     2.45,
+     "सच जान लो"
+    ]
+   ],
+   "pip": 0.5,
+   "zoom": 0.12,
+   "big": [
+    "Rice water से",
+    "बाल लंबे होते हैं?"
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6501452.mp4",
+   "ss": 1.0,
+   "dur": 3.2,
+   "cap": [
+    [
+     0.1,
+     "बाल थोड़े smooth और shiny"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7306720.mp4",
+   "ss": 2.0,
+   "dur": 2.35,
+   "cap": [
+    [
+     0.1,
+     "पर बाल झड़ना नहीं रुकता"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/t5/clips/7575519.mp4",
+   "ss": 1.0,
+   "dur": 4.4,
+   "cap": [
+    [
+     0.1,
+     "रोज़ लगाया या घंटों छोड़ा?"
+    ],
+    [
+     2.0,
+     "बाल रूखे और सख्त"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7754481.mp4",
+   "ss": 2.0,
+   "dur": 3.15,
+   "cap": [
+    [
+     0.1,
+     "हफ्ते में 1 बार, 15-20 min"
+    ],
+    [
+     2.1,
+     "फिर धो लो"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/t5/clips/6663332.mp4",
+   "ss": 2.0,
+   "dur": 3.15,
+   "cap": [
+    [
+     0.1,
+     "बाल ज़्यादा झड़ रहे हैं?"
+    ],
+    [
+     1.45,
+     "वजह doctor से पता करो"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/5975279.mp4",
+   "ss": 1.0,
+   "dur": 3.83,
+   "cap": [
+    [
+     0.1,
+     "जो रोज़ rice water लगाता है"
+    ],
+    [
+     2.7,
+     "Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/t5/clips/8107930.mp4",
+  "ss": 3.0,
+  "l1": "Rice Water",
+  "l2": "सच या Myth?"
+ }
+}

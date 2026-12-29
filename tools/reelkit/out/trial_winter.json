@@ -1,0 +1,128 @@
+{
+ "out": "out/trial/Trial_WinterSkin_BadBetterBest.mp4",
+ "heading": "सर्दी Skin Care: Bad / Better / Best",
+ "vo": "assets/vo_t5_winter.wav",
+ "segs": [
+  {
+   "src": "/home/claude/t5/clips/6613136.mp4",
+   "ss": 0.5,
+   "dur": 2.6,
+   "pip": 0.5,
+   "zoom": 0.12,
+   "big": [
+    "सर्दी में skin dry?",
+    "Bad / Better / Best"
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6925816.mp4",
+   "ss": 0.5,
+   "dur": 2.6,
+   "cap": [
+    [
+     0.1,
+     "Bad, Better और Best सुन लो"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7597957.mp4",
+   "ss": 1.0,
+   "dur": 3.95,
+   "cap": [
+    [
+     0.1,
+     "BAD: गरम पानी से मुँह धोना"
+    ],
+    [
+     1.95,
+     "Skin और dry होती है"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/t5/clips/7593911.mp4",
+   "ss": 0.5,
+   "dur": 3.45,
+   "cap": [
+    [
+     0.1,
+     "BETTER: गुनगुना पानी"
+    ],
+    [
+     1.9,
+     "हल्का soap-free face wash"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/8995578.mp4",
+   "ss": 2.0,
+   "dur": 4.1,
+   "cap": [
+    [
+     0.1,
+     "BEST: हल्की गीली skin पर"
+    ],
+    [
+     1.6,
+     "तुरंत moisturizer लगाओ"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/t5/clips/7467138.mp4",
+   "ss": 0.5,
+   "dur": 1.95,
+   "cap": [
+    [
+     0.1,
+     "दिन में sunscreen ज़रूर"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/8995588.mp4",
+   "ss": 1.0,
+   "dur": 3.75,
+   "cap": [
+    [
+     0.1,
+     "होंठ फटते हैं?"
+    ],
+    [
+     1.2,
+     "चाटना बंद, lip balm लगाओ"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6000606.mp4",
+   "ss": 1.0,
+   "dur": 5.3,
+   "cap": [
+    [
+     0.1,
+     "जिसकी skin सर्दी में फटती है"
+    ],
+    [
+     3.3,
+     "ऐसे tips के लिए Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/t5/clips/6613136.mp4",
+  "ss": 2.0,
+  "l1": "सर्दी में Skin Dry?",
+  "l2": "Bad / Better / Best"
+ }
+}
