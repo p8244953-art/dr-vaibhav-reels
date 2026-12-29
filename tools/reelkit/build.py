@@ -142,7 +142,7 @@ else:
 tick_wav(cuts+[TOT],D,os.path.join(d,'tick.wav'))
 VO=C.get('vo')  # his own voice (ElevenLabs clone "Vaibhav voice"), 29 Dec: wav aligned to t=0
 if VO:
-    subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-i',P(VO),'-filter_complex','[3:a]aresample=48000,apad,loudnorm=I=-15:TP=-1.5[v];[1:a]volume=0.16[m];[2:a]volume=0.15[t];[v][m][t]amix=inputs=3:normalize=0:duration=shortest,alimiter=limit=0.9[a]','-map','0:v','-map','[a]','-t',f'{D:.3f}','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-i',P(VO),'-filter_complex','[3:a]aresample=48000,apad,loudnorm=I=-15:TP=-1.5[v];[1:a]volume=0.05[m];[2:a]volume=0.15[t];[v][m][t]amix=inputs=3:normalize=0:duration=shortest,alimiter=limit=0.9[a]','-map','0:v','-map','[a]','-t',f'{D:.3f}','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
 else:
     subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',os.path.join(d,'piano.wav'),'-i',os.path.join(d,'tick.wav'),'-filter_complex','[1:a]volume=0.8[m];[2:a]volume=0.3[t];[m][t]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5[a]','-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out_path],check=True)
 os.remove(tmp)
