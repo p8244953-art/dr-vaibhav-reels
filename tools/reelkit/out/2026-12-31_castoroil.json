@@ -1,0 +1,111 @@
+{
+ "out": "out/2026-12-31_CastorOil_Baal_VoiceOver.mp4",
+ "heading": "Castor Oil: सच या Myth?",
+ "vo": "assets/vo_2026-12-31_castoroil.wav",
+ "segs": [
+  {
+   "src": "/home/claude/w31/clips/14527415.mp4",
+   "ss": 0.0,
+   "dur": 5.63,
+   "zoom": 0.12,
+   "big": [
+    "Castor oil से बाल घने?",
+    "Viral है, सच जान लो"
+   ],
+   "pip": 0.5
+  },
+  {
+   "src": "/home/claude/w31/clips/7451423.mp4",
+   "ss": 6.0,
+   "dur": 3.71,
+   "cap": [
+    [
+     0.15,
+     "कोई पक्का सबूत नहीं"
+    ],
+    [
+     1.73,
+     "कि ये नए बाल उगाता है"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/w31/clips/7451430.mp4",
+   "ss": 1.0,
+   "dur": 3.23,
+   "cap": "बालों को चिकना बना सकता है",
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/w31/clips/7525920.mp4",
+   "ss": 3.0,
+   "dur": 3.38,
+   "cap": [
+    [
+     0.15,
+     "बहुत गाढ़ा होता है"
+    ],
+    [
+     1.36,
+     "नारियल तेल में मिलाकर लगाओ"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/w31/clips/6925815.mp4",
+   "ss": 1.0,
+   "dur": 3.91,
+   "cap": [
+    [
+     0.15,
+     "पहले Patch Test करो"
+    ],
+    [
+     2.05,
+     "Allergy हो सकती है"
+    ]
+   ],
+   "pip": 10.0
+  },
+  {
+   "src": "/home/claude/w31/clips/7198065.mp4",
+   "ss": 3.5,
+   "dur": 1.8,
+   "cap": "आँखों में बिलकुल नहीं"
+  },
+  {
+   "src": "/home/claude/w31/clips/7451421.mp4",
+   "ss": 20.0,
+   "dur": 4.17,
+   "cap": [
+    [
+     0.15,
+     "बाल बहुत झड़ रहे हैं?"
+    ],
+    [
+     1.74,
+     "तेल बदलना हल नहीं"
+    ],
+    [
+     2.88,
+     "Doctor को दिखाओ"
+    ]
+   ],
+   "pip": 15.0
+  },
+  {
+   "src": "/home/claude/w31/clips/6925815.mp4",
+   "ss": 5.0,
+   "dur": 3.85,
+   "cap": "Oil लगाने का सही तरीका चाहिए?",
+   "cta": "OIL",
+   "pip": 19.0
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/w31/clips/14527415.mp4",
+  "ss": 2.5,
+  "l1": "Castor Oil से बाल घने?",
+  "l2": "सच जान लो"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "out": "out/2026-12-31_GaramPaani_Nahana_VoiceOver.mp4",
+ "heading": "सर्दी में गरम पानी से नहाना",
+ "vo": "assets/vo_2026-12-31_hotbath.wav",
+ "segs": [
+  {"src": "/home/claude/w31/clips/854690.mp4", "ss": 0.3, "dur": 4.75, "zoom": 0.15, "big": ["गरम पानी से नहाते हो?", "Skin dry हो सकती है"], "pip": 0.5},
+  {"src": "/home/claude/w31/clips/9166287.mp4", "ss": 3.0, "dur": 2.70, "cap": [[0.15, "गरम पानी skin का"], [1.2, "natural oil धो देता है"]]},
+  {"src": "/home/claude/w31/clips/5979935.mp4", "ss": 2.0, "dur": 4.74, "cap": [[0.15, "गुनगुने पानी से नहाओ"], [2.77, "10 मिनट से ज़्यादा नहीं"]], "pip": 5.0},
+  {"src": "/home/claude/w31/clips/7615780.mp4", "ss": 1.0, "dur": 3.67, "cap": [[0.15, "साबुन हल्का रखो"], [1.27, "बार-बार मत रगड़ो"]]},
+  {"src": "/home/claude/w31/clips/7467141.mp4", "ss": 0.5, "dur": 4.30, "cap": [[0.15, "नहाने के 3 मिनट के अंदर"], [1.83, "गीली skin पर moisturizer"]], "pip": 10.0},
+  {"src": "/home/claude/w31/clips/5240831.mp4", "ss": 4.0, "dur": 3.93, "cap": [[0.15, "बाल भी गरम पानी से नहीं"], [2.25, "Scalp dry होता है"]]},
+  {"src": "/home/claude/w31/clips/10973444.mp4", "ss": 1.0, "dur": 3.86, "cap": [[0.15, "खुजली या फटी skin?"], [2.33, "Doctor को दिखाओ"]], "pip": 15.0},
+  {"src": "/home/claude/w31/clips/4215477.mp4", "ss": 2.0, "dur": 4.1, "cap": "सर्दी की पूरी skin routine चाहिए?", "cta": "WINTER", "pip": 19.0}
+ ],
+ "thumb": {"src": "/home/claude/w31/clips/854690.mp4", "ss": 2.0, "l1": "गरम पानी से नहाना?", "l2": "Skin के लिए सही या गलत"}
+}

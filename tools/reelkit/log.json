@@ -539,6 +539,24 @@
    ],
    "file": "out/2026-12-27_HairWash_3Steps.mp4",
    "queued": "2026-12-28T20"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Sardi mein garam paani se nahana - dry/itchy skin (voice-over B-roll)",
+   "keyword": "WINTER",
+   "inspired_by": "Winter hot-shower dry skin is a trending doctor topic (Dec 2026 news on viral skin trends + hot shower doctor videos); live Instagram view counts could not be checked (no Chrome in cloud run)",
+   "file": "out/2026-12-31_GaramPaani_Nahana_VoiceOver.mp4",
+   "config": "out/2026-12-31_hotbath.json",
+   "queued": "2026-12-31T12"
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Castor oil se baal ghane? Myth vs sach (voice-over B-roll)",
+   "keyword": "OIL",
+   "inspired_by": "Castor oil hair/eyebrow growth viral trend (WTOP Dec 2026: castor oil among viral trends doctors warn about); live Instagram view counts could not be checked (no Chrome in cloud run)",
+   "file": "out/2026-12-31_CastorOil_Baal_VoiceOver.mp4",
+   "config": "out/2026-12-31_castoroil.json",
+   "queued": "2026-12-31T19"
   }
  ]
 }
