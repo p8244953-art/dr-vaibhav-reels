@@ -1,0 +1,108 @@
+{
+ "out": "out/trial2/Trial_Glow_ShaadiSePehle.mp4",
+ "heading": "शादी से पहले Glow: ये गलतियाँ नहीं",
+ "vo": "assets/vo_g5_shaadi.wav",
+ "segs": [
+  {
+   "src": "/home/claude/g5/clips/8750554.mp4",
+   "ss": 1,
+   "dur": 3.6,
+   "cap": [
+    [
+     2.1,
+     "ये गलतियाँ मत करना"
+    ]
+   ],
+   "pip": 0.5,
+   "zoom": 0.12,
+   "big": [
+    "शादी से पहले",
+    "glow चाहिए?"
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/9335905.mp4",
+   "ss": 1,
+   "dur": 3.7,
+   "cap": [
+    [
+     0.1,
+     "1 दिन पहले, पहली बार"
+    ],
+    [
+     1.0,
+     "bleach / नया facial नहीं"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6925816.mp4",
+   "ss": 10,
+   "dur": 2.4,
+   "cap": [
+    [
+     0.1,
+     "जलन, लाल चकत्ते हो सकते हैं"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/g5/clips/7614789.mp4",
+   "ss": 1,
+   "dur": 2.75,
+   "cap": [
+    [
+     0.1,
+     "आखिरी हफ्ते नई cream नहीं"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/8802295.mp4",
+   "ss": 1,
+   "dur": 5.0,
+   "cap": [
+    [
+     0.1,
+     "2 हफ्ते पहले से रोज़"
+    ],
+    [
+     1.5,
+     "पूरी नींद, पानी"
+    ],
+    [
+     3.3,
+     "moisturizer + sunscreen"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/g5/clips/11544626.mp4",
+   "ss": 1,
+   "dur": 4.25,
+   "cap": [
+    [
+     0.1,
+     "जिसकी शादी आने वाली है"
+    ],
+    [
+     2.9,
+     "Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/g5/clips/8750554.mp4",
+  "ss": 2.0,
+  "l1": "शादी से पहले Glow?",
+  "l2": "ये गलतियाँ नहीं"
+ }
+}

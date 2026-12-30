@@ -1,0 +1,122 @@
+{
+ "out": "out/trial2/Trial_Glow_LadkonKeLiye.mp4",
+ "heading": "Glow सिर्फ लड़कियों के लिए नहीं",
+ "vo": "assets/vo_g5_men.wav",
+ "segs": [
+  {
+   "src": "/home/claude/g5/clips/12322700.mp4",
+   "ss": 1,
+   "dur": 4.15,
+   "cap": [
+    [
+     3.2,
+     "ये गलती है"
+    ]
+   ],
+   "pip": 0.5,
+   "zoom": 0.12,
+   "big": [
+    "भाई, सिर्फ साबुन से",
+    "चेहरा धोते हो?"
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/12322699.mp4",
+   "ss": 1,
+   "dur": 2.45,
+   "cap": [
+    [
+     0.1,
+     "साबुन skin को रूखा करता है"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/6724726.mp4",
+   "ss": 1,
+   "dur": 2.15,
+   "cap": [
+    [
+     0.05,
+     "चेहरे के लिए हल्का face wash"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/g5/clips/13875070.mp4",
+   "ss": 3,
+   "dur": 1.8,
+   "cap": [
+    [
+     0.05,
+     "Shave के बाद moisturizer"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/4922700.mp4",
+   "ss": 1,
+   "dur": 2.7,
+   "cap": [
+    [
+     0.05,
+     "Bike पे धूप?"
+    ],
+    [
+     1.25,
+     "Sunscreen ज़रूर"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/7450416.mp4",
+   "ss": 2,
+   "dur": 2.35,
+   "cap": [
+    [
+     0.05,
+     "रात को चेहरा धो के सोना"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/g5/clips/12322699.mp4",
+   "ss": 7,
+   "dur": 1.9,
+   "cap": [
+    [
+     0.05,
+     "Glow सिर्फ लड़कियों के लिए नहीं"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/8166023.mp4",
+   "ss": 1,
+   "dur": 3.15,
+   "cap": [
+    [
+     0.1,
+     "अपने भाई या दोस्त को भेजो"
+    ],
+    [
+     2.0,
+     "Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/g5/clips/12322700.mp4",
+  "ss": 4.0,
+  "l1": "भाई, सिर्फ साबुन?",
+  "l2": "ये गलती है"
+ }
+}

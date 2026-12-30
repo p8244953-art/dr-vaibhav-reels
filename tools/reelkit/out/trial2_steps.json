@@ -1,0 +1,102 @@
+{
+ "out": "out/trial2/Trial_Glow_Bas3Steps.mp4",
+ "heading": "Glow के लिए बस 3 Steps",
+ "vo": "assets/vo_g5_steps.wav",
+ "segs": [
+  {
+   "src": "/home/claude/g5/clips/4612266.mp4",
+   "ss": 2,
+   "dur": 4.15,
+   "pip": 0.5,
+   "zoom": 0.1,
+   "big": [
+    "हज़ारों के products?",
+    "बस ये 3 steps काफ़ी"
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7593911.mp4",
+   "ss": 0.5,
+   "dur": 2.7,
+   "cap": [
+    [
+     0.1,
+     "1. सुबह-रात हल्का face wash"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/g5/clips/4151823.mp4",
+   "ss": 1,
+   "dur": 3.65,
+   "cap": [
+    [
+     0.1,
+     "2. Moisturizer"
+    ],
+    [
+     1.4,
+     "oily skin पे भी, हल्का gel"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7467138.mp4",
+   "ss": 0.5,
+   "dur": 4.1,
+   "cap": [
+    [
+     0.1,
+     "3. दिन में sunscreen"
+    ],
+    [
+     1.7,
+     "धूप में 2-3 घंटे में दोबारा"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/g5/clips/7316967.mp4",
+   "ss": 1,
+   "dur": 3.5,
+   "cap": [
+    [
+     0.1,
+     "एक साथ 10 नए products नहीं"
+    ],
+    [
+     1.9,
+     "skin खराब हो सकती है"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/5975279.mp4",
+   "ss": 1,
+   "dur": 4.28,
+   "cap": [
+    [
+     0.1,
+     "जो हर महीने नया cream खरीदता है"
+    ],
+    [
+     2.9,
+     "Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/g5/clips/4612266.mp4",
+  "ss": 3.0,
+  "l1": "Glow के लिए",
+  "l2": "बस 3 Steps"
+ }
+}

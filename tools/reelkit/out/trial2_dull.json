@@ -1,0 +1,135 @@
+{
+ "out": "out/trial2/Trial_Glow_DullSkin_5Karan.mp4",
+ "heading": "Dull Skin के 5 कारण",
+ "vo": "assets/vo_g5_dull.wav",
+ "segs": [
+  {
+   "src": "/home/claude/g5/clips/6658334.mp4",
+   "ss": 1,
+   "dur": 2.8,
+   "pip": 0.5,
+   "zoom": 0.12,
+   "big": [
+    "चेहरा हमेशा dull?",
+    "थका-थका लगता है?"
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/6032135.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "cap": [
+    [
+     0.1,
+     "ये 5 कारण हो सकते हैं"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/7033439.mp4",
+   "ss": 2,
+   "dur": 2.1,
+   "cap": [
+    [
+     0.1,
+     "1. नींद पूरी नहीं"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/t5/clips/7117441.mp4",
+   "ss": 3,
+   "dur": 1.6,
+   "cap": [
+    [
+     0.05,
+     "2. पानी कम पीना"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/7467138.mp4",
+   "ss": 0.5,
+   "dur": 3.55,
+   "cap": [
+    [
+     0.1,
+     "3. Sunscreen नहीं"
+    ],
+    [
+     1.8,
+     "धूप से tan जमता है"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/5927789.mp4",
+   "ss": 3,
+   "dur": 2.95,
+   "cap": [
+    [
+     0.1,
+     "4. रोज़ scrub"
+    ],
+    [
+     1.7,
+     "skin छिल जाती है"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/t5/clips/9441278.mp4",
+   "ss": 2,
+   "dur": 2.7,
+   "cap": [
+    [
+     0.1,
+     "5. Makeup लगा के सोना"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/10198572.mp4",
+   "ss": 1,
+   "dur": 2.7,
+   "cap": [
+    [
+     0.1,
+     "इन्हें ठीक करो"
+    ],
+    [
+     1.0,
+     "skin खुद बेहतर दिखेगी"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6000606.mp4",
+   "ss": 1,
+   "dur": 4.27,
+   "cap": [
+    [
+     0.1,
+     "जिसका चेहरा थका-थका लगता है"
+    ],
+    [
+     3.2,
+     "Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/g5/clips/6658334.mp4",
+  "ss": 3.0,
+  "l1": "चेहरा Dull क्यों?",
+  "l2": "ये 5 कारण"
+ }
+}

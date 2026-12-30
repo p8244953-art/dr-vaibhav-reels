@@ -1,0 +1,123 @@
+{
+ "out": "out/trial2/Trial_Glow_ChehrePeNimbu.mp4",
+ "heading": "चेहरे पर नींबू? रुको!",
+ "vo": "assets/vo_g5_nimbu.wav",
+ "segs": [
+  {
+   "src": "/home/claude/g5/clips/5944940.mp4",
+   "ss": 1,
+   "dur": 4.3,
+   "cap": [
+    [
+     2.4,
+     "रुको, पहले ये सुनो"
+    ]
+   ],
+   "pip": 0.5,
+   "zoom": 0.12,
+   "big": [
+    "Glow के लिए चेहरे पे",
+    "नींबू लगाते हो?"
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/5876044.mp4",
+   "ss": 2,
+   "dur": 1.0,
+   "cap": [
+    [
+     0.05,
+     "नींबू"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/7593909.mp4",
+   "ss": 1,
+   "dur": 3.1,
+   "cap": [
+    [
+     0.05,
+     "Baking soda, toothpaste"
+    ],
+    [
+     1.4,
+     "चेहरे पर मत लगाओ"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/t5/clips/6925816.mp4",
+   "ss": 3,
+   "dur": 3.6,
+   "cap": [
+    [
+     0.1,
+     "जलन, लाल चकत्ते"
+    ],
+    [
+     1.2,
+     "और काले दाग हो सकते हैं"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/g5/clips/8347564.mp4",
+   "ss": 1,
+   "dur": 5.2,
+   "cap": [
+    [
+     0.1,
+     "Aloe vera gel ठीक है"
+    ],
+    [
+     2.1,
+     "पहले कान के पीछे test करो"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/g5/clips/8802295.mp4",
+   "ss": 1,
+   "dur": 4.7,
+   "cap": [
+    [
+     0.1,
+     "असली glow का राज़?"
+    ],
+    [
+     1.7,
+     "नींद + moisturizer + sunscreen"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/t5/clips/6000606.mp4",
+   "ss": 1,
+   "dur": 4.6,
+   "cap": [
+    [
+     0.1,
+     "जो चेहरे पे नींबू रगड़ता है"
+    ],
+    [
+     3.3,
+     "Follow करो"
+    ]
+   ],
+   "pip": 13.4,
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/g5/clips/5944940.mp4",
+  "ss": 2.0,
+  "l1": "चेहरे पे नींबू?",
+  "l2": "रुको!"
+ }
+}
