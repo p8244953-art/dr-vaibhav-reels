@@ -557,6 +557,24 @@
    "file": "out/2026-12-31_CastorOil_Baal_VoiceOver.mp4",
    "config": "out/2026-12-31_castoroil.json",
    "queued": "2026-12-31T19"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "Sardi mein sunscreen zaroori? (voice-over B-roll)",
+   "keyword": "SUN",
+   "inspired_by": "Seasonal winter topic (viral every Dec-Jan on Indian doctor reels); live Instagram view counts could not be checked (no Chrome in cloud run)",
+   "file": "out/2027-01-01_WinterSunscreen_VoiceOver.mp4",
+   "config": "out/2027-01-01_sunscreen.json",
+   "queued": "2027-01-01T12"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "Fate hoth - hoth chaatna band karo (voice-over B-roll)",
+   "keyword": "LIPS",
+   "inspired_by": "Seasonal winter topic (viral every Dec-Jan on Indian doctor reels); live Instagram view counts could not be checked (no Chrome in cloud run)",
+   "file": "out/2027-01-01_FateHoth_VoiceOver.mp4",
+   "config": "out/2027-01-01_lips.json",
+   "queued": "2027-01-01T19"
   }
  ]
 }

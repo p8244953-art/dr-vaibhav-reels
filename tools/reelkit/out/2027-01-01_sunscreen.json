@@ -1,0 +1,104 @@
+{
+ "out": "out/2027-01-01_WinterSunscreen_VoiceOver.mp4",
+ "heading": "सर्दी में Sunscreen?",
+ "vo": "assets/vo_2027-01-01_sunscreen.wav",
+ "segs": [
+  {
+   "src": "/home/claude/w01/clips/7467138.mp4",
+   "ss": 0.3,
+   "dur": 4.7,
+   "zoom": 0.12,
+   "big": [
+    "सर्दी में Sunscreen नहीं?",
+    "ये सबसे बड़ी गलती"
+   ],
+   "pip": 0.5
+  },
+  {
+   "src": "/home/claude/w01/clips/1123434.mp4",
+   "ss": 2.0,
+   "dur": 5.1,
+   "cap": [
+    [
+     0.15,
+     "सर्दी में भी UV rays"
+    ],
+    [
+     1.45,
+     "skin तक पहुँचती हैं"
+    ],
+    [
+     2.81,
+     "Tanning, झाइयाँ बढ़ती हैं"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/w01/clips/8925266.mp4",
+   "ss": 5.0,
+   "dur": 2.85,
+   "cap": [
+    [
+     0.15,
+     "बाहर जाने से"
+    ],
+    [
+     1.0,
+     "15 मिनट पहले लगाओ"
+    ]
+   ],
+   "pip": 5.0
+  },
+  {
+   "src": "/home/claude/w01/clips/8621328.mp4",
+   "ss": 2.0,
+   "dur": 2.67,
+   "cap": "चेहरा, गर्दन और कान भी"
+  },
+  {
+   "src": "/home/claude/w01/clips/4922700.mp4",
+   "ss": 1.0,
+   "dur": 3.1,
+   "cap": [
+    [
+     0.15,
+     "धूप में हो?"
+    ],
+    [
+     1.05,
+     "2-3 घंटे में दोबारा"
+    ]
+   ],
+   "pip": 10.0
+  },
+  {
+   "src": "/home/claude/w01/clips/8996171.mp4",
+   "ss": 2.0,
+   "dur": 3.49,
+   "cap": [
+    [
+     0.15,
+     "Dry skin?"
+    ],
+    [
+     1.1,
+     "पहले moisturizer, फिर sunscreen"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/w01/clips/8995578.mp4",
+   "ss": 10.0,
+   "dur": 3.75,
+   "cap": "सही sunscreen जानना है?",
+   "cta": "SUN",
+   "pip": 15.0
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/w01/clips/7467138.mp4",
+  "ss": 3.0,
+  "l1": "सर्दी में Sunscreen?",
+  "l2": "ज़रूरी है या नहीं"
+ }
+}
