@@ -1,0 +1,90 @@
+{
+ "out": "out/2027-01-02_NightGlow_VoiceOver.mp4",
+ "heading": "रात के 4 काम = सुबह Glow",
+ "vo": "assets/vo_2027-01-02_nightglow.wav",
+ "segs": [
+  {
+   "src": "/home/claude/j02/clips/6278848.mp4",
+   "ss": 1,
+   "dur": 4.46,
+   "zoom": 0.12,
+   "big": [
+    "सुबह चेहरा dull लगता है?",
+    "रात को ये 4 काम करो"
+   ],
+   "pip": 0.5
+  },
+  {
+   "src": "/home/claude/j02/clips/8802295.mp4",
+   "ss": 1,
+   "dur": 2.94,
+   "cap": "1. Makeup/धूल के साथ मत सोना"
+  },
+  {
+   "src": "/home/claude/j02/clips/7597957.mp4",
+   "ss": 2,
+   "dur": 2.06,
+   "cap": "हल्के face wash से धो लो",
+   "pip": 3.0
+  },
+  {
+   "src": "/home/claude/j02/clips/7010919.mp4",
+   "ss": 1,
+   "dur": 4.33,
+   "cap": [
+    [
+     0.1,
+     "2. हल्का moisturizer लगाओ"
+    ],
+    [
+     2.19,
+     "रात में skin repair होती है"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/j02/clips/7413263.mp4",
+   "ss": 2,
+   "dur": 2.58,
+   "cap": "3. सोने से 1 घंटा पहले phone कम",
+   "pip": 6.0
+  },
+  {
+   "src": "/home/claude/j02/clips/9035661.mp4",
+   "ss": 1,
+   "dur": 2.58,
+   "cap": "7-8 घंटे की नींद"
+  },
+  {
+   "src": "/home/claude/j02/clips/17041569.mp4",
+   "ss": 1,
+   "dur": 2.73,
+   "cap": "4. तकिये का cover हर हफ्ते बदलो",
+   "pip": 13.4
+  },
+  {
+   "src": "/home/claude/j02/clips/3763029.mp4",
+   "ss": 4,
+   "dur": 2.93,
+   "cap": "जिसे सुबह glow चाहिए",
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  },
+  {
+   "src": "/home/claude/j02/clips/5927936.mp4",
+   "ss": 2,
+   "dur": 3.95,
+   "cap": "Night routine चाहिए?",
+   "cta": "GLOW",
+   "pip": 15.0
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/j02/clips/3763029.mp4",
+  "ss": 6.0,
+  "l1": "सुबह Glow चाहिए?",
+  "l2": "रात को ये 4 काम करो"
+ }
+}

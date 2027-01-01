@@ -1,0 +1,103 @@
+{
+ "out": "out/2027-01-02_PimpleGaltiyan_VoiceOver.mp4",
+ "heading": "Pimple की 5 गलतियाँ",
+ "vo": "assets/vo_2027-01-02_pimplemistakes.wav",
+ "segs": [
+  {
+   "src": "/home/claude/j02/clips/7477535.mp4",
+   "ss": 0.5,
+   "dur": 3.89,
+   "zoom": 0.14,
+   "big": [
+    "बार-बार Pimple?",
+    "ये 5 गलतियाँ बंद करो"
+   ],
+   "pip": 0.5
+  },
+  {
+   "src": "/home/claude/j02/clips/6278848.mp4",
+   "ss": 3,
+   "dur": 2.61,
+   "cap": "1. बार-बार चेहरे को हाथ लगाना"
+  },
+  {
+   "src": "/home/claude/j02/clips/5927789.mp4",
+   "ss": 2,
+   "dur": 3.69,
+   "cap": [
+    [
+     0.1,
+     "2. दिन में 4-5 बार face wash"
+    ],
+    [
+     2.49,
+     "या scrub से रगड़ना"
+    ]
+   ],
+   "pip": 2.0
+  },
+  {
+   "src": "/home/claude/j02/clips/7597957.mp4",
+   "ss": 6,
+   "dur": 2.35,
+   "cap": "Skin और irritate होती है"
+  },
+  {
+   "src": "/home/claude/j02/clips/7593909.mp4",
+   "ss": 1,
+   "dur": 2.74,
+   "cap": "3. Pimple पर toothpaste / नींबू",
+   "pip": 6.0
+  },
+  {
+   "src": "/home/claude/j02/clips/7477550.mp4",
+   "ss": 1,
+   "dur": 2.15,
+   "cap": "जलन और दाग हो सकते हैं"
+  },
+  {
+   "src": "/home/claude/j02/clips/17041569.mp4",
+   "ss": 3,
+   "dur": 1.78,
+   "cap": "4. गंदा तकिया cover"
+  },
+  {
+   "src": "/home/claude/j02/clips/7413263.mp4",
+   "ss": 5,
+   "dur": 1.53,
+   "cap": "और phone की screen",
+   "pip": 10.0
+  },
+  {
+   "src": "/home/claude/j02/clips/7316967.mp4",
+   "ss": 1,
+   "dur": 2.64,
+   "cap": "5. हर हफ्ते नई cream try करना"
+  },
+  {
+   "src": "/home/claude/j02/clips/6278873.mp4",
+   "ss": 0.5,
+   "dur": 3.08,
+   "cap": "जिसे बार-बार pimple आते हैं",
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ],
+   "pip": 13.4
+  },
+  {
+   "src": "/home/claude/j02/clips/7191199.mp4",
+   "ss": 2,
+   "dur": 3.4,
+   "cap": "अपने pimple के लिए tips?",
+   "cta": "PIMPLE",
+   "pip": 17.0
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/j02/clips/6278848.mp4",
+  "ss": 2.0,
+  "l1": "बार-बार Pimple?",
+  "l2": "ये 5 गलतियाँ बंद करो"
+ }
+}

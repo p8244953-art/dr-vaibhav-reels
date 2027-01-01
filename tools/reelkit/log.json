@@ -575,6 +575,24 @@
    "file": "out/2027-01-01_FateHoth_VoiceOver.mp4",
    "config": "out/2027-01-01_lips.json",
    "queued": "2027-01-01T19"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Raat ke 4 kaam = subah glow (night glow routine, voice-over B-roll)",
+   "keyword": "GLOW",
+   "inspired_by": "Topic from his own best reels (13b, views he gave 1 Jan 2027); live reels page not re-checked (no Chrome in cloud run): skin glow routine 147K",
+   "file": "out/2027-01-02_NightGlow_VoiceOver.mp4",
+   "config": "out/2027-01-02_nightglow.json",
+   "queued": "2027-01-02T12"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Pimple ki 5 galtiyan (voice-over B-roll)",
+   "keyword": "PIMPLE",
+   "inspired_by": "Topic from his own best reels (13b, views he gave 1 Jan 2027); live reels page not re-checked (no Chrome in cloud run): '5 galtiyan' format 10.5K + pimple topics most comments",
+   "file": "out/2027-01-02_PimpleGaltiyan_VoiceOver.mp4",
+   "config": "out/2027-01-02_pimplemistakes.json",
+   "queued": "2027-01-02T19"
   }
  ]
 }
