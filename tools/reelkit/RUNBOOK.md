@@ -100,3 +100,8 @@ He asked: "ab ak reel 12 pm and ak reel 7 pm pe dalna hai daily iss tarah ki, ol
 - Visuals: real Pexels clips full screen (find via Chrome on pexels.com search, mp4 from videos.pexels.com). Eye-catching hook clip with zoom. His raw clip NEVER full screen (no lip-sync): small box bottom-right ("pip") in hook + every other segment + CTA.
 - Build: python3 tools/reelkit/broll.py <config.json> [stills...] (see 2026-12-30_hairdye.json). Check stills, then full render.
 - Queue slots T12 and T19 with "yt": true; dms.json entry with keyword + DM (no products unless asked).
+
+### 13b. Topic choice (he asked 1 Jan 2027: "jo reel achi chalti hai ese hi topics le")
+His own best reels (views, 1 Jan 2027): Skin glow routine 147K · Shaadi se pehle glow 25.2K · Face wash ki 5 galtiyan 10.5K · Glowing skin foods 3.2K · New Year glow 3.2K · Sardi garam paani 3.1K · Protein breakfast hair 3.1K · Boys frizzy hair 3.0K · Dry baal foods 2.8K.
+Most comments: pimple / daag / jhaiyan topics. Weak: lipstick/makeup (~1K), castor oil 865, hair dye 969, hair fall iron 1.1K.
+Rule: at least one glow-angle reel a day; prefer "5 galtiyan", "roz khao 3 cheezein", season problems, boys, pimple/daag. Re-check his reels page view counts before choosing.
