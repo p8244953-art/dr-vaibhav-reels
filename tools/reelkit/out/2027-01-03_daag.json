@@ -1,0 +1,105 @@
+{
+ "out": "out/2027-01-03_PimpleDaag_VoiceOver.mp4",
+ "heading": "Pimple के दाग: 4 बातें",
+ "vo": "assets/vo_2027-01-03_daag.wav",
+ "segs": [
+  {
+   "src": "/home/claude/j03/clips/6278878.mp4",
+   "ss": 1,
+   "dur": 2.778,
+   "zoom": 0.12,
+   "big": [
+    "Pimple चला गया,",
+    "पर दाग नहीं जा रहा?"
+   ],
+   "pip": 0.5
+  },
+  {
+   "src": "/home/claude/j03/clips/6278873.mp4",
+   "ss": 1,
+   "dur": 1.514,
+   "cap": "ये 4 बातें ध्यान रखो"
+  },
+  {
+   "src": "/home/claude/j03/clips/5588091.mp4",
+   "ss": 0,
+   "dur": 1.7,
+   "cap": "1. Pimple मत फोड़ो",
+   "pip": 3.0
+  },
+  {
+   "src": "/home/claude/j03/clips/7477535.mp4",
+   "ss": 2,
+   "dur": 1.534,
+   "cap": "इससे दाग गहरा होता है"
+  },
+  {
+   "src": "/home/claude/j03/clips/7467138.mp4",
+   "ss": 1,
+   "dur": 4.581,
+   "cap": [
+    [
+     0,
+     "2. रोज़ sunscreen लगाओ"
+    ],
+    [
+     2.07,
+     "धूप से दाग और काला होता है"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/j03/clips/7593909.mp4",
+   "ss": 1,
+   "dur": 3.422,
+   "cap": "3. नींबू / toothpaste सीधा मत लगाओ",
+   "pip": 6.0
+  },
+  {
+   "src": "/home/claude/j03/clips/7191199.mp4",
+   "ss": 2,
+   "dur": 3.627,
+   "cap": [
+    [
+     0,
+     "4. सब्र रखो"
+    ],
+    [
+     1.42,
+     "हल्के दाग धीरे-धीरे कम होते हैं"
+    ]
+   ]
+  },
+  {
+   "src": "/home/claude/j03/clips/7477545.mp4",
+   "ss": 2,
+   "dur": 2.302,
+   "cap": "गड्ढे वाले दाग? Doctor को दिखाओ",
+   "pip": 13.4
+  },
+  {
+   "src": "/home/claude/j03/clips/5927936.mp4",
+   "ss": 4,
+   "dur": 2.674,
+   "cap": "जिसे pimple के दाग हैं",
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  },
+  {
+   "src": "/home/claude/j03/clips/3763029.mp4",
+   "ss": 2,
+   "dur": 2.868,
+   "cap": "दाग के लिए सही routine?",
+   "cta": "DAAG",
+   "pip": 15.0
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/j03/clips/6278878.mp4",
+  "ss": 3.0,
+  "l1": "Pimple के दाग?",
+  "l2": "ये 4 बातें ध्यान रखो"
+ }
+}

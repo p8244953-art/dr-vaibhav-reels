@@ -1,0 +1,87 @@
+{
+ "out": "out/2027-01-03_GlowGaltiyan_VoiceOver.mp4",
+ "heading": "Skin Glow की 5 गलतियाँ",
+ "vo": "assets/vo_2027-01-03_glowmistakes.wav",
+ "segs": [
+  {
+   "src": "/home/claude/j03/clips/6658334.mp4",
+   "ss": 2,
+   "dur": 3.535,
+   "zoom": 0.12,
+   "big": [
+    "Glow के लिए सब किया,",
+    "फिर भी चेहरा dull?"
+   ],
+   "pip": 0.5
+  },
+  {
+   "src": "/home/claude/j03/clips/5927936.mp4",
+   "ss": 8,
+   "dur": 2.301,
+   "cap": "कहीं ये 5 गलतियाँ तो नहीं?"
+  },
+  {
+   "src": "/home/claude/j03/clips/7597957.mp4",
+   "ss": 1,
+   "dur": 2.633,
+   "cap": "1. दिन में 3-4 बार face wash",
+   "pip": 3.0
+  },
+  {
+   "src": "/home/claude/j03/clips/7316967.mp4",
+   "ss": 1,
+   "dur": 2.985,
+   "cap": "2. हर हफ्ते नया product"
+  },
+  {
+   "src": "/home/claude/j03/clips/5876044.mp4",
+   "ss": 2,
+   "dur": 3.173,
+   "cap": "3. नींबू / baking soda सीधा चेहरे पर",
+   "pip": 6.0
+  },
+  {
+   "src": "/home/claude/j03/clips/7117441.mp4",
+   "ss": 3,
+   "dur": 1.543,
+   "cap": "4. पानी कम पीना"
+  },
+  {
+   "src": "/home/claude/j03/clips/9035661.mp4",
+   "ss": 1,
+   "dur": 1.733,
+   "cap": "और नींद पूरी न लेना"
+  },
+  {
+   "src": "/home/claude/j03/clips/7467138.mp4",
+   "ss": 1,
+   "dur": 3.13,
+   "cap": "5. Sunscreen सिर्फ बाहर जाते समय",
+   "pip": 13.4
+  },
+  {
+   "src": "/home/claude/j03/clips/3763029.mp4",
+   "ss": 4,
+   "dur": 2.456,
+   "cap": "जिसे glow चाहिए",
+   "cta": [
+    "उसे ये reel",
+    "SHARE करो"
+   ]
+  },
+  {
+   "src": "/home/claude/j03/clips/7010919.mp4",
+   "ss": 2,
+   "dur": 2.884,
+   "cap": "पूरा glow routine चाहिए?",
+   "cta": "SKIN",
+   "pip": 15.0
+  }
+ ],
+ "thumb": {
+  "src": "/home/claude/j03/clips/3763029.mp4",
+  "ss": 6.0,
+  "l1": "Glow नहीं आ रहा?",
+  "l2": "ये 5 गलतियाँ छोड़ो"
+ }
+}

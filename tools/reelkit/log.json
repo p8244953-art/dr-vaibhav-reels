@@ -593,6 +593,24 @@
    "file": "out/2027-01-02_PimpleGaltiyan_VoiceOver.mp4",
    "config": "out/2027-01-02_pimplemistakes.json",
    "queued": "2027-01-02T19"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "Skin glow ki 5 galtiyan (voice-over B-roll)",
+   "keyword": "SKIN",
+   "inspired_by": "Topic from his own best reels (13b, views he gave 1 Jan 2027); live reels page not re-checked (no Chrome in cloud run): skin glow 147K + '5 galtiyan' format 10.5K",
+   "file": "out/2027-01-03_GlowGaltiyan_VoiceOver.mp4",
+   "config": "out/2027-01-03_glowmistakes.json",
+   "queued": "2027-01-03T12"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "Pimple ke daag - 4 baatein (voice-over B-roll)",
+   "keyword": "DAAG",
+   "inspired_by": "Topic from his own best reels (13b, views he gave 1 Jan 2027); live reels page not re-checked (no Chrome in cloud run): pimple/daag topics get the most comments",
+   "file": "out/2027-01-03_PimpleDaag_VoiceOver.mp4",
+   "config": "out/2027-01-03_daag.json",
+   "queued": "2027-01-03T19"
   }
  ]
 }
